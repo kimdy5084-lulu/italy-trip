@@ -1,0 +1,1259 @@
+<!doctype html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>최은경 님 이탈리아 &amp; 영국 여행 책자</title>
+<style>
+  :root{
+    --paper:#f7f1e5;
+    --paper-2:#fdfaf3;
+    --card:#fffdf7;
+    --ink:#221c16;
+    --ink-soft:#463d33;
+    --muted:#7a6d5c;
+    --line:#e2d7c3;
+    --line-2:#cdbda2;
+    --terra:#a8442a;
+    --terra-soft:#f3e0d8;
+    --olive:#4f5b3c;
+    --olive-soft:#e7ebdb;
+    --gold:#a8802f;
+    --ticket:#2a241d;
+    --ticket-ink:#f6efe1;
+    --ticket-muted:#c3b7a1;
+    --fs:1;
+    --shadow:0 1px 2px rgba(70,52,30,.06), 0 10px 26px -22px rgba(70,52,30,.55);
+    --on-terra:#fff9f2;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --paper:#12110e;
+      --paper-2:#191712;
+      --card:#1d1a15;
+      --ink:#f2ebdc;
+      --ink-soft:#d3c9b7;
+      --muted:#a0947f;
+      --line:#332e25;
+      --line-2:#4a4234;
+      --terra:#e57b5b;
+      --terra-soft:#2b1c16;
+      --olive:#a3b184;
+      --olive-soft:#1e241a;
+      --gold:#d3aa5d;
+      --ticket:#efe7d6;
+      --ticket-ink:#221c16;
+      --ticket-muted:#6b5f4c;
+      --shadow:0 1px 2px rgba(0,0,0,.5), 0 12px 30px -22px rgba(0,0,0,.95);
+      --on-terra:#1a0f0b;
+    }
+  }
+  *{box-sizing:border-box}
+  html{font-size:17.5px; -webkit-text-size-adjust:100%}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", system-ui, sans-serif;
+    font-size:1rem;
+    line-height:1.72;
+    letter-spacing:-0.003em;
+    -webkit-tap-highlight-color:transparent;
+  }
+  h1,h2,h3,h4{font-family:"Hahmlet", "Pretendard", serif; font-weight:700; letter-spacing:-0.02em; margin:0}
+  p{margin:0}
+  .wrap{max-width:660px;margin:0 auto;padding:0 18px calc(40px + env(safe-area-inset-bottom))}
+  @media (min-width:900px){
+    .wrap{max-width:860px;padding-left:32px;padding-right:32px}
+  }
+
+  /* ---------- cover ---------- */
+  .cover{padding:34px 0 6px}
+  .eyebrow{
+    font-family:"Barlow Condensed","Pretendard",sans-serif;
+    font-size:.78rem;letter-spacing:.26em;text-transform:uppercase;
+    color:var(--terra);font-weight:600;
+  }
+  .cover h1{
+    font-size:2.55rem;line-height:1.12;margin:.35rem 0 .2rem;
+  }
+  .cover h1 .amp{color:var(--terra);font-family:"Bodoni Moda",serif;font-weight:400;font-style:italic}
+  .cover .for{
+    font-family:"Hahmlet",serif;font-size:1.06rem;color:var(--ink-soft);
+    padding-bottom:.9rem;border-bottom:1px solid var(--line);
+  }
+  .cover .dates{margin-top:.9rem;font-size:.95rem;color:var(--muted)}
+  .cover .lede{margin-top:.85rem;font-size:.98rem;color:var(--ink-soft)}
+
+  .ribbon{
+    margin:18px -18px 0;padding:6px 18px 14px;
+    display:flex;gap:0;overflow-x:auto;scrollbar-width:none;
+  }
+  .ribbon::-webkit-scrollbar{display:none}
+  .stop{
+    flex:0 0 auto;position:relative;padding:0 16px 0 0;min-width:96px;
+  }
+  .stop .dot{
+    width:11px;height:11px;border-radius:50%;background:var(--paper);
+    border:2px solid var(--terra);display:block;margin-bottom:7px;
+  }
+  .stop::after{
+    content:"";position:absolute;left:12px;top:5px;right:-2px;height:1px;background:var(--line-2);
+  }
+  .stop:last-child::after{display:none}
+  .stop .nm{font-size:.84rem;font-weight:600;color:var(--ink);white-space:nowrap}
+  .stop .nt{font-size:.78rem;color:var(--muted);white-space:nowrap}
+
+  /* ---------- sticky bar ---------- */
+  .bar{
+    position:sticky;top:0;z-index:20;
+    background:var(--paper);
+    border-bottom:1px solid var(--line);
+    margin:0 -18px;padding:8px 12px 8px 14px;
+  }
+  @media (min-width:900px){.bar{margin:0 -32px;padding-left:28px;padding-right:26px}}
+  .bar-inner{display:flex;align-items:center;gap:8px;max-width:660px;margin:0 auto}
+  @media (min-width:900px){.bar-inner{max-width:860px}}
+  .tabs{
+    display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;
+    flex:1 1 auto;min-width:0;padding:2px 0;
+  }
+  .tabs::-webkit-scrollbar{display:none}
+  .tab{
+    flex:0 0 auto;appearance:none;border:1px solid var(--line-2);
+    background:transparent;color:var(--ink-soft);
+    font:inherit;font-size:.9rem;font-weight:600;
+    padding:9px 14px;border-radius:999px;min-height:44px;
+    cursor:pointer;white-space:nowrap;
+    transition:background .16s, color .16s, border-color .16s;
+  }
+  .tab[aria-selected="true"]{
+    background:var(--terra);border-color:var(--terra);color:#fff9f2;
+  }
+  @media (prefers-color-scheme: dark){
+    .tab[aria-selected="true"]{color:#1a0f0b}
+  }
+
+  /* ---------- panels ---------- */
+  .panel{padding-top:26px;animation:fade .22s ease}
+  @keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+  .panel[hidden]{display:none}
+
+  .chapter{display:flex;align-items:baseline;gap:12px;margin-bottom:.2rem}
+  .num{
+    font-family:"Bodoni Moda",serif;font-size:2.6rem;line-height:1;
+    color:var(--terra);font-weight:500;
+  }
+  .chapter h2{font-size:1.95rem;line-height:1.2}
+  .chapter .lat{
+    font-family:"Bodoni Moda",serif;font-style:italic;font-size:1rem;color:var(--muted);
+    margin-left:4px;
+  }
+  .when{
+    font-size:.92rem;color:var(--muted);margin:0 0 1.1rem;
+    padding-bottom:.9rem;border-bottom:1px solid var(--line);
+  }
+  .when.badges{display:flex;flex-wrap:wrap;align-items:center;gap:7px 8px}
+  .badge{
+    background:var(--terra);color:#fff9f2;font-size:.84rem;font-weight:700;
+    padding:5px 11px;border-radius:9px;letter-spacing:.01em;
+  }
+  @media (prefers-color-scheme: dark){.badge{color:#1a0f0b}}
+  .badge.night{background:transparent;color:var(--terra);border:1px solid var(--terra);padding:4px 10px}
+
+
+  .lede-line{
+    font-family:"Hahmlet",serif;font-size:1.08rem;line-height:1.62;
+    color:var(--ink);margin-bottom:1.2rem;
+  }
+
+  h3.sec{
+    font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;
+    font-family:"Barlow Condensed","Pretendard",sans-serif;font-weight:700;
+    color:var(--olive);margin:1.9rem 0 .7rem;
+    display:flex;align-items:center;gap:9px;
+  }
+  h3.sec::after{content:"";flex:1 1 auto;height:1px;background:var(--line)}
+  @media (prefers-color-scheme: dark){h3.sec{color:var(--gold)}}
+
+  .stay,.move{
+    background:var(--card);border:1px solid var(--line);border-radius:16px;
+    padding:15px 16px;box-shadow:var(--shadow);
+  }
+  .stay + .move{margin-top:10px}
+  .row{display:flex;gap:10px;font-size:.95rem;line-height:1.6}
+  .row + .row{margin-top:7px}
+  .row .k{
+    flex:0 0 62px;color:var(--muted);font-size:.86rem;font-weight:600;
+    padding-top:.12rem;letter-spacing:.02em;
+  }
+  .row .v{flex:1 1 auto;min-width:0}
+  .row .v b{font-weight:700}
+  .addr{font-family:"JetBrains Mono",monospace;font-size:.82rem;line-height:1.5;color:var(--ink-soft);overflow-wrap:anywhere}
+
+  ul.plain{list-style:none;margin:0;padding:0}
+  ul.plain > li{
+    padding:13px 0;border-bottom:1px dashed var(--line);
+  }
+  ul.plain > li:last-child{border-bottom:0}
+  .item-name{font-weight:700;font-size:1.03rem;color:var(--ink)}
+  .item-name .tag{
+    font-family:"Pretendard",sans-serif;font-size:.74rem;font-weight:700;
+    color:var(--terra);background:var(--terra-soft);
+    padding:2px 8px;border-radius:999px;margin-left:7px;vertical-align:2px;
+  }
+  .item-desc{font-size:.96rem;color:var(--ink-soft);margin-top:3px}
+
+  .tipbox{
+    margin-top:1.2rem;background:var(--olive-soft);border-radius:16px;
+    padding:14px 16px;border:1px solid var(--line);
+  }
+  .tipbox h4{
+    font-family:"Barlow Condensed","Pretendard",sans-serif;font-size:.78rem;
+    letter-spacing:.14em;text-transform:uppercase;color:var(--olive);margin-bottom:.35rem;
+  }
+  .tipbox p{font-size:.94rem;color:var(--ink-soft)}
+  .tipbox p + p{margin-top:.45rem}
+
+  .fix{
+    margin-top:1.2rem;font-size:.9rem;color:var(--muted);
+    border-left:2px solid var(--line-2);padding-left:12px;
+  }
+
+  /* ---------- tickets ---------- */
+  .tcard{
+    position:relative;background:var(--ticket);color:var(--ticket-ink);
+    border-radius:18px;padding:18px 20px;margin-bottom:14px;
+    box-shadow:0 14px 30px -24px rgba(0,0,0,.7);
+  }
+  .tcard::before,.tcard::after{
+    content:"";position:absolute;width:22px;height:22px;border-radius:50%;
+    background:var(--paper);top:calc(50% - 11px);
+  }
+  .tcard::before{left:-11px}
+  .tcard::after{right:-11px}
+  .tcard .tk-top{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+  .tcard .tk-kind{
+    font-family:"Barlow Condensed","Pretendard",sans-serif;font-size:.78rem;
+    letter-spacing:.2em;text-transform:uppercase;color:var(--ticket-muted);
+  }
+  .tcard .tk-code{font-family:"JetBrains Mono",monospace;font-size:.84rem;color:var(--ticket-muted)}
+  .flight{display:flex;align-items:center;gap:10px;margin:.7rem 0 .2rem;flex-wrap:wrap}
+  .pt{flex:0 0 auto}
+  .pt .t{font-family:"Bodoni Moda",serif;font-size:1.6rem;line-height:1.1}
+  .pt .c{font-size:.84rem;color:var(--ticket-muted);letter-spacing:.06em}
+  .arrow{flex:1 1 30px;min-width:26px;color:var(--ticket-muted);text-align:center;font-size:.9rem}
+  .tk-line{
+    margin-top:12px;padding-top:11px;
+    border-top:1px dashed rgba(130,120,103,.5);
+    display:grid;grid-template-columns:1fr 1fr;gap:8px 14px;font-size:.9rem;
+  }
+  .tk-line .lab{color:var(--ticket-muted);font-size:.78rem;display:block;letter-spacing:.04em}
+  .tk-line .val{font-weight:600}
+  .mono{font-family:"JetBrains Mono",monospace;letter-spacing:.02em}
+  .tcard .tn{
+    margin-top:11px;font-size:.86rem;color:var(--ticket-muted);
+  }
+
+  .trlist{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shadow)}
+  .tr{display:flex;gap:12px;padding:13px 15px;border-bottom:1px dashed var(--line)}
+  .tr:last-child{border-bottom:0}
+  .tr .d{
+    flex:0 0 66px;font-family:"Barlow Condensed","Pretendard",sans-serif;
+    font-weight:700;font-size:.86rem;letter-spacing:.04em;color:var(--terra);
+    padding-top:.15rem;
+  }
+  .tr .b{flex:1 1 auto;min-width:0}
+  .tr .leg{font-size:.98rem;font-weight:700}
+  .tr .meta{font-size:.86rem;color:var(--muted);margin-top:2px}
+  .tr .meta .mono{color:var(--ink-soft)}
+
+
+  /* ---------- boarding pass cards (senior view) ---------- */
+  :root{
+    --bp-muted:var(--ticket-muted);
+    --bp-line:rgba(122,109,92,.42);
+    --bp-badge-bg:var(--ticket-ink);
+    --bp-badge-ink:var(--ticket);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bp-line:rgba(34,28,22,.26); }
+  }
+  .bp{
+    position:relative;
+    background:var(--ticket);color:var(--ticket-ink);
+    border-radius:22px;margin:0 0 18px;overflow:hidden;
+    box-shadow:0 18px 36px -28px rgba(0,0,0,.85);
+  }
+  .bp-hd{
+    display:flex;align-items:center;justify-content:space-between;gap:10px;
+    padding:12px 18px;background:var(--terra);color:var(--on-terra);
+  }
+  .bp-hd .bp-date{font-size:1.06rem;font-weight:800;letter-spacing:-.01em}
+  .bp-hd .bp-no{font-family:"JetBrains Mono",monospace;font-size:1.16rem;font-weight:700;letter-spacing:.03em}
+  .bp-body{padding:16px 18px 4px}
+  .bp-end .bp-port{font-size:1.08rem;font-weight:700;color:var(--bp-muted);letter-spacing:.01em}
+  .bp-end .bp-term{
+    display:inline-block;margin:7px 0 4px;
+    font-size:1.42rem;font-weight:900;letter-spacing:.01em;line-height:1.2;
+    padding:6px 14px;border-radius:11px;
+    background:var(--bp-badge-bg);color:var(--bp-badge-ink);
+  }
+  .bp-end .bp-time{
+    display:block;font-size:3.15rem;line-height:1.02;font-weight:800;
+    letter-spacing:-.03em;font-variant-numeric:tabular-nums;margin-top:4px;
+  }
+  .bp-connect{
+    display:flex;align-items:center;gap:10px;margin:12px 0;
+    color:var(--bp-muted);font-size:1rem;font-weight:600;
+  }
+  .bp-connect::before,.bp-connect::after{content:"";height:1px;flex:1 1 auto;background:currentColor;opacity:.35}
+  .bp-connect .ico{font-size:1.1rem;line-height:1}
+  .bp-foot{
+    display:grid;grid-template-columns:1fr 1fr;gap:12px 16px;
+    padding:15px 18px;border-top:2px dashed var(--bp-line);
+  }
+  .bp-foot .k{display:block;font-size:.82rem;font-weight:700;letter-spacing:.06em;color:var(--bp-muted);margin-bottom:2px}
+  .bp-foot .v{display:block;font-size:1.24rem;font-weight:800;letter-spacing:.02em;line-height:1.25;overflow-wrap:anywhere}
+  .bp-foot .v.mono{font-family:"JetBrains Mono",monospace;font-size:1.2rem;letter-spacing:.06em}
+  .bp-sub{
+    padding:0 18px 14px;font-size:.94rem;line-height:1.55;color:var(--bp-muted);
+  }
+  .bp-sub b{color:var(--ticket-ink)}
+  @media (min-width:640px){
+    .bp-body{display:grid;grid-template-columns:1fr auto 1fr;gap:0 16px;align-items:center;padding:18px 22px 8px}
+    .bp-connect{flex-direction:column;margin:0;gap:6px;min-width:108px;text-align:center}
+    .bp-connect::before,.bp-connect::after{width:100%;height:1px;flex:0 0 auto}
+    .bp-end:last-child{text-align:right}
+    .bp-end:last-child .bp-term{margin-left:auto;margin-right:0}
+  }
+  .bp-now{
+    display:block;background:var(--olive);color:#fff8ec;
+    font-size:.98rem;font-weight:800;letter-spacing:.04em;padding:7px 18px;
+  }
+  @media (prefers-color-scheme: dark){ .bp-now{color:#131a0d} }
+  .bp.is-next{box-shadow:0 0 0 3px var(--terra), 0 18px 36px -28px rgba(0,0,0,.85)}
+
+  .trlist .tr .leg{font-size:1.04rem;line-height:1.45}
+  .trlist .tr .meta{font-size:.92rem;line-height:1.6}
+  .trlist .tr .d{font-size:.92rem}
+
+  /* ---------- nav footer ---------- */
+  .pager{display:flex;gap:10px;margin-top:2rem}
+  .pager button{
+    flex:1 1 0;appearance:none;border:1px solid var(--line-2);background:var(--card);
+    color:var(--ink);font:inherit;font-weight:600;font-size:.96rem;
+    padding:14px 12px;border-radius:14px;min-height:52px;cursor:pointer;
+  }
+  .pager button.next{background:var(--terra);border-color:var(--terra);color:#fff9f2}
+  @media (prefers-color-scheme: dark){.pager button.next{color:#1a0f0b}}
+
+  .endnote{
+    margin-top:2.4rem;padding-top:1.2rem;border-top:1px solid var(--line);
+    font-size:.84rem;color:var(--muted);line-height:1.65;
+  }
+  .sign{
+    font-family:"Hahmlet",serif;font-size:1rem;color:var(--ink-soft);margin-top:1rem;
+  }
+  @media (min-width:900px){
+    .cols2{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
+    .cols2 > div{min-width:0}
+  }
+
+  /* ---------- trip dates on cover ---------- */
+  .cover .dates b{font-size:1.14rem;letter-spacing:.02em;color:var(--ink)}
+  .cover .dates-sub{display:block;font-size:.92rem;color:var(--ink-soft);margin-top:3px}
+
+  /* ---------- original ticket buttons ---------- */
+  .tkview{
+    display:flex;align-items:center;justify-content:center;gap:8px;width:100%;
+    margin-top:12px;padding:12px 14px;border-radius:12px;
+    border:1px dashed rgba(246,239,225,.42);
+    background:rgba(255,255,255,.07);color:var(--ticket-ink);
+    font:inherit;font-size:.98rem;font-weight:700;letter-spacing:.01em;cursor:pointer;
+  }
+  .tkview:active{background:rgba(255,255,255,.18)}
+  .bp .tkview{border-color:var(--bp-line);background:transparent}
+  .mini-view{
+    margin-top:9px;padding:8px 13px;border-radius:999px;border:1px solid var(--line-2);
+    background:var(--paper-2);color:var(--terra);font:inherit;font-size:.88rem;font-weight:700;cursor:pointer;
+  }
+  .tr .b .mini-view{display:inline-block}
+
+  /* ---------- dolomites guest pass card ---------- */
+  .gpcard{
+    position:relative;margin:6px 0 16px;border-radius:18px;overflow:hidden;
+    background:linear-gradient(145deg,#0f5132,#177245 62%,#1f8a52);
+    color:#f4fff8;box-shadow:0 16px 34px -26px rgba(15,81,50,.9);
+  }
+  .gp-top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 18px 0}
+  .gp-badge{font-family:"Barlow Condensed",sans-serif;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;opacity:.92}
+  .gp-free{background:#f4fff8;color:#0f5132;border-radius:999px;padding:3px 10px;font-size:.78rem;font-weight:800;white-space:nowrap}
+  .gpcard h4{font-size:1.34rem;margin:6px 18px 4px;color:#fff}
+  .gpcard p{margin:0 18px;font-size:.95rem;line-height:1.62;color:#dcf3e5}
+  .gpcard .tkview{margin:14px 18px 18px;width:calc(100% - 36px);border-color:rgba(255,255,255,.55);background:rgba(255,255,255,.12);color:#fff}
+  .gpcard .tkview:active{background:rgba(255,255,255,.26)}
+
+  /* ---------- day plan ---------- */
+  .plan{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shadow)}
+  .plan .day{display:flex;gap:12px;padding:13px 15px;border-bottom:1px dashed var(--line)}
+  .plan .day:last-child{border-bottom:0}
+  .plan .d{flex:0 0 76px;font-family:"Barlow Condensed","Pretendard",sans-serif;font-weight:700;font-size:.92rem;letter-spacing:.03em;color:var(--terra);padding-top:.1rem}
+  .plan .b{flex:1 1 auto;min-width:0;font-size:.97rem;line-height:1.62}
+  .plan .b b{font-weight:800}
+
+  /* ---------- full screen original ticket lightbox ---------- */
+  .lb{position:fixed;inset:0;z-index:120;background:rgba(14,12,9,.97);display:flex;flex-direction:column}
+  .lb[hidden]{display:none}
+  .lb-bar{flex:0 0 auto;display:flex;align-items:center;gap:10px;padding:calc(10px + env(safe-area-inset-top)) 14px 10px;color:#f6efe1;border-bottom:1px solid rgba(246,239,225,.18)}
+  .lb-title{flex:1 1 auto;min-width:0;font-size:.98rem;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .lb-x{flex:0 0 auto;width:44px;height:44px;border-radius:50%;border:1px solid rgba(246,239,225,.35);background:transparent;color:#f6efe1;font-size:1.2rem;font-weight:700;cursor:pointer}
+  .lb-z{flex:0 0 auto;height:44px;padding:0 14px;border-radius:999px;border:1px solid rgba(246,239,225,.35);background:transparent;color:#f6efe1;font:inherit;font-size:.9rem;font-weight:700;cursor:pointer}
+  .lb.zoomed .lb-img{width:190%;max-width:none;margin:0}
+  .lb-scroll{flex:1 1 auto;overflow:auto;-webkit-overflow-scrolling:touch;padding:12px 10px calc(20px + env(safe-area-inset-bottom))}
+  .lb-img{display:block;width:100%;max-width:980px;margin:0 auto;background:#fff;border-radius:6px;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+  .lb-hint{flex:0 0 auto;text-align:center;color:#b7ab97;font-size:.82rem;padding:0 14px calc(10px + env(safe-area-inset-bottom))}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="cover">
+    <div class="eyebrow">Travel Book &nbsp;·&nbsp; 2026–2027</div>
+    <h1>이탈리아 <span class="amp">&amp;</span><br>영국 여행</h1>
+    <p class="for">최은경 님의 23일 여행 책자</p>
+    <p class="dates"><b>2026.12.19 ~ 2027.01.10</b><span class="dates-sub">한국 도착 01.11 (월) · 23일간</span></p>
+    <p class="lede">밀라노에서 시작해 알프스와 돌로미테를 지나 베네치아·피렌체·로마, 마지막은 런던에서. 도시마다 잠잘 곳과 가볼 곳, 먹어볼 것을 한 장에 모았어요.</p>
+
+    <div class="ribbon" aria-label="여행 경로">
+      <div class="stop"><span class="dot"></span><div class="nm">밀라노</div><div class="nt">1박</div></div>
+      <div class="stop"><span class="dot"></span><div class="nm">티라노</div><div class="nt">2박</div></div>
+      <div class="stop"><span class="dot"></span><div class="nm">오르티세이</div><div class="nt">4박</div></div>
+      <div class="stop"><span class="dot"></span><div class="nm">베네치아</div><div class="nt">3박</div></div>
+      <div class="stop"><span class="dot"></span><div class="nm">피렌체</div><div class="nt">2박</div></div>
+      <div class="stop"><span class="dot"></span><div class="nm">로마</div><div class="nt">2박</div></div>
+      <div class="stop"><span class="dot"></span><div class="nm">런던</div><div class="nt">8박</div></div>
+    </div>
+  </header>
+
+  <nav class="bar" aria-label="도시 선택">
+    <div class="bar-inner">
+      <div class="tabs" role="tablist">
+        <button class="tab" role="tab" id="tb-0" aria-controls="p-0" aria-selected="true">내 표</button>
+        <button class="tab" role="tab" id="tb-1" aria-controls="p-1" aria-selected="false">밀라노</button>
+        <button class="tab" role="tab" id="tb-2" aria-controls="p-2" aria-selected="false">티라노</button>
+        <button class="tab" role="tab" id="tb-3" aria-controls="p-3" aria-selected="false">돌로미테</button>
+        <button class="tab" role="tab" id="tb-4" aria-controls="p-4" aria-selected="false">베네치아</button>
+        <button class="tab" role="tab" id="tb-5" aria-controls="p-5" aria-selected="false">피렌체</button>
+        <button class="tab" role="tab" id="tb-6" aria-controls="p-6" aria-selected="false">로마</button>
+        <button class="tab" role="tab" id="tb-7" aria-controls="p-7" aria-selected="false">런던</button>
+        <button class="tab" role="tab" id="tb-8" aria-controls="p-8" aria-selected="false">여행 팁</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============ 내 표 ============ -->
+  <section class="panel" role="tabpanel" id="p-0" aria-labelledby="tb-0">
+    <div class="chapter"><span class="num">✦</span><h2>내 표 한눈에</h2></div>
+    <p class="when"><b>최은경</b> 님 표만 모았어요 · 이 화면을 그대로 보여주시면 됩니다</p>
+
+    <h3 class="sec">비행기</h3>
+
+    <article class="bp" data-dt="2026-12-19T12:15:00">
+      <div class="bp-hd">
+        <span class="bp-date">12월 19일 토요일</span>
+        <span class="bp-no">KE 927</span>
+      </div>
+      <div class="bp-body">
+        <div class="bp-end">
+          <div class="bp-port">인천공항</div>
+          <div class="bp-term">T2 출발</div>
+          <div class="bp-time">12:15</div>
+        </div>
+        <div class="bp-connect"><span class="ico">✈</span><span>13시간 50분</span></div>
+        <div class="bp-end">
+          <div class="bp-port">밀라노 말펜사</div>
+          <div class="bp-term">T1 도착</div>
+          <div class="bp-time">18:05</div>
+        </div>
+      </div>
+      <div class="bp-foot">
+        <div><span class="k">예약번호</span><span class="v mono">FKAVXZ</span></div>
+        <div><span class="k">위탁 수하물</span><span class="v">1개</span></div>
+      </div>
+      <div class="bp-sub">대한항공 · 항공권 1802253249143 · 좌석은 체크인할 때 정해져요<br><b>09:45까지 인천공항 T2에 도착</b>하세요</div>
+
+      <button class="tkview" data-img="tickets/ke.png" data-label="대한항공 e-티켓 원본 (KE 927 · KE 910)">원본 티켓 보기</button>
+    </article>
+
+    <article class="bp" data-dt="2027-01-02T10:25:00">
+      <div class="bp-hd">
+        <span class="bp-date">1월 2일 토요일</span>
+        <span class="bp-no">FR 2673</span>
+      </div>
+      <div class="bp-body">
+        <div class="bp-end">
+          <div class="bp-port">로마 참피노</div>
+          <div class="bp-term">출발</div>
+          <div class="bp-time">10:25</div>
+        </div>
+        <div class="bp-connect"><span class="ico">✈</span><span>1시간 40분</span></div>
+        <div class="bp-end">
+          <div class="bp-port">런던 스탠스테드</div>
+          <div class="bp-term">도착</div>
+          <div class="bp-time">12:05</div>
+        </div>
+      </div>
+      <div class="bp-foot">
+        <div><span class="k">예약번호</span><span class="v mono">A2Q8FM</span></div>
+        <div><span class="k">좌석</span><span class="v">22B</span></div>
+      </div>
+      <div class="bp-sub">라이언에어 · 위탁 20kg 1개 · 기내 작은 가방 1개 · <b>탑승권은 라이언에어 앱에서만</b> 나와요<br><b>08:20까지 참피노 공항에 도착</b>하세요</div>
+
+      <button class="tkview" data-img="tickets/fr2673.png" data-label="라이언에어 예약 확인 원본 (FR 2673)">원본 티켓 보기</button>
+    </article>
+
+    <article class="bp" data-dt="2027-01-10T17:40:00">
+      <div class="bp-hd">
+        <span class="bp-date">1월 10일 일요일</span>
+        <span class="bp-no">KE 910</span>
+      </div>
+      <div class="bp-body">
+        <div class="bp-end">
+          <div class="bp-port">런던 히드로</div>
+          <div class="bp-term">T4 출발</div>
+          <div class="bp-time">17:40</div>
+        </div>
+        <div class="bp-connect"><span class="ico">✈</span><span>12시간 30분 · 다음 날 도착</span></div>
+        <div class="bp-end">
+          <div class="bp-port">인천공항 (1월 11일 월요일)</div>
+          <div class="bp-term">T2 도착</div>
+          <div class="bp-time">15:10</div>
+        </div>
+      </div>
+      <div class="bp-foot">
+        <div><span class="k">예약번호</span><span class="v mono">FKAVXZ</span></div>
+        <div><span class="k">위탁 수하물</span><span class="v">1개</span></div>
+      </div>
+      <div class="bp-sub">대한항공 · 항공권 1802253249143 · <b>14:30까지 T4에 도착</b>하세요</div>
+
+      <button class="tkview" data-img="tickets/ke.png" data-label="대한항공 e-티켓 원본 (KE 927 · KE 910)">원본 티켓 보기</button>
+    </article>
+
+    <h3 class="sec">기차</h3>
+
+    <article class="bp" data-dt="2026-12-22T10:04:00">
+      <div class="bp-hd">
+        <span class="bp-date">12월 22일 화요일</span>
+        <span class="bp-no">EC 41</span>
+      </div>
+      <div class="bp-body">
+        <div class="bp-end">
+          <div class="bp-port">밀라노 중앙역</div>
+          <div class="bp-term">출발</div>
+          <div class="bp-time">10:04</div>
+        </div>
+        <div class="bp-connect"><span class="ico">🚆</span><span>1시간 24분 · 베로나에서 갈아타요</span></div>
+        <div class="bp-end">
+          <div class="bp-port">베로나 포르타 누오바</div>
+          <div class="bp-term">도착</div>
+          <div class="bp-time">11:28</div>
+        </div>
+      </div>
+      <div class="bp-foot">
+        <div><span class="k">PNR</span><span class="v mono">GHMA2N</span></div>
+        <div><span class="k">자리</span><span class="v">5호차 34번</span></div>
+      </div>
+      <div class="bp-sub">이어서 <b>11:50 베로나 → 폰테 가르데나</b> 기차(자유석)로 갈아타요</div>
+
+      <button class="tkview" data-img="tickets/tt-ec41.png" data-label="트레니탈리아 원본 (EC 41 + RV 3758)">원본 티켓 보기</button>
+    </article>
+
+    <article class="bp" data-dt="2026-12-26T13:00:00">
+      <div class="bp-hd">
+        <span class="bp-date">12월 26일 토요일</span>
+        <span class="bp-no">FR 9723</span>
+      </div>
+      <div class="bp-body">
+        <div class="bp-end">
+          <div class="bp-port">베로나 포르타 누오바</div>
+          <div class="bp-term">출발</div>
+          <div class="bp-time">13:00</div>
+        </div>
+        <div class="bp-connect"><span class="ico">🚆</span><span>1시간</span></div>
+        <div class="bp-end">
+          <div class="bp-port">베네치아 메스트레</div>
+          <div class="bp-term">도착</div>
+          <div class="bp-time">14:00</div>
+        </div>
+      </div>
+      <div class="bp-foot">
+        <div><span class="k">PNR</span><span class="v mono">GHFVLN</span></div>
+        <div><span class="k">자리</span><span class="v">5호차 6B</span></div>
+      </div>
+      <div class="bp-sub">그 전에 <b>볼차노 10:31 → 베로나 12:19</b> 기차를 타고 와요</div>
+
+      <button class="tkview" data-img="tickets/tt-fr9723.png" data-label="트레니탈리아 원본 (R 16039 + FR 9723)">원본 티켓 보기</button>
+    </article>
+
+    <article class="bp" data-dt="2026-12-29T05:38:00">
+      <div class="bp-hd">
+        <span class="bp-date">12월 29일 화요일</span>
+        <span class="bp-no">FR 9401</span>
+      </div>
+      <div class="bp-body">
+        <div class="bp-end">
+          <div class="bp-port">베네치아 메스트레</div>
+          <div class="bp-term">출발</div>
+          <div class="bp-time">05:38</div>
+        </div>
+        <div class="bp-connect"><span class="ico">🚆</span><span>2시간 1분</span></div>
+        <div class="bp-end">
+          <div class="bp-port">피렌체 산타 마리아 노벨라</div>
+          <div class="bp-term">도착</div>
+          <div class="bp-time">07:39</div>
+        </div>
+      </div>
+      <div class="bp-foot">
+        <div><span class="k">PNR</span><span class="v mono">GFB6KN</span></div>
+        <div><span class="k">자리</span><span class="v">9호차 9C</span></div>
+      </div>
+      <div class="bp-sub"><b>새벽 기차예요 — 05:10에 숙소를 나서세요</b></div>
+
+      <button class="tkview" data-img="tickets/tt-fr9401.png" data-label="트레니탈리아 원본 (FR 9401)">원본 티켓 보기</button>
+    </article>
+
+    <article class="bp" data-dt="2026-12-31T07:05:00">
+      <div class="bp-hd">
+        <span class="bp-date">12월 31일 목요일</span>
+        <span class="bp-no">FR 9591</span>
+      </div>
+      <div class="bp-body">
+        <div class="bp-end">
+          <div class="bp-port">피렌체 산타 마리아 노벨라</div>
+          <div class="bp-term">출발</div>
+          <div class="bp-time">07:05</div>
+        </div>
+        <div class="bp-connect"><span class="ico">🚆</span><span>1시간 33분</span></div>
+        <div class="bp-end">
+          <div class="bp-port">로마 테르미니</div>
+          <div class="bp-term">도착</div>
+          <div class="bp-time">08:38</div>
+        </div>
+      </div>
+      <div class="bp-foot">
+        <div><span class="k">PNR</span><span class="v mono">GF6755</span></div>
+        <div><span class="k">자리</span><span class="v">6호차 10C</span></div>
+      </div>
+      <div class="bp-sub"><b>06:40에 숙소를 나서면 넉넉해요</b></div>
+
+      <button class="tkview" data-img="tickets/tt-fr9591.png" data-label="트레니탈리아 원본 (FR 9591)">원본 티켓 보기</button>
+    </article>
+
+    <h3 class="sec">그 밖의 기차표</h3>
+    <div class="trlist">
+      <div class="tr"><div class="d">12/21<br>월</div><div class="b"><div class="leg">티라노 ↔ 생모리츠 왕복 · 3명</div><div class="meta">날짜가 정해진 표 · 역에서 시간 확인 (베르니나선)</div><button class="mini-view" data-img="tickets/rhb.png" data-label="베르니나 왕복 원본 (3명)">원본 보기</button></div></div>
+      <div class="tr"><div class="d">12/22<br>화</div><div class="b"><div class="leg">베로나 11:50 → 폰테 가르데나 13:47</div><div class="meta">RV 3758 · 자유석 (표는 핸드폰에)</div><button class="mini-view" data-img="tickets/tt-ec41.png" data-label="RV 3758 원본">원본 보기</button></div></div>
+      <div class="tr"><div class="d">12/26<br>토</div><div class="b"><div class="leg">볼차노 10:31 → 베로나 12:19</div><div class="meta">R 16039 · 자유석 (표는 핸드폰에)</div><button class="mini-view" data-img="tickets/tt-fr9723.png" data-label="R 16039 원본">원본 보기</button></div></div>
+      <div class="tr"><div class="d">1/2<br>토</div><div class="b"><div class="leg">스탠스테드 13:11 → 토트넘 헤일 13:45</div><div class="meta">오프피크 데이 단일권 · 3명 · 마운트피쳇에 서는 열차</div><button class="mini-view" data-img="tickets/tl-0102.png" data-label="트레인라인 1/2 원본">원본 보기</button></div></div>
+      <div class="tr"><div class="d">1/4<br>월</div><div class="b"><div class="leg">클래펌 정션 09:12 → 사우스햄프턴 10:22</div><div class="meta">지정 열차 · 3명</div><button class="mini-view" data-img="tickets/tl-0104a.png" data-label="트레인라인 1/4 가는 표">원본 보기</button></div></div>
+      <div class="tr"><div class="d">1/4<br>월</div><div class="b"><div class="leg">사우스햄프턴 21:00 → 클래펌 정션 22:15</div><div class="meta">지정 열차 · 두 분만 (동영은 사우스햄프턴에)</div><button class="mini-view" data-img="tickets/tl-0104b.png" data-label="트레인라인 1/4 오는 표">원본 보기</button></div></div>
+    </div>
+
+    <h3 class="sec">돌로미테 무료 버스 패스</h3>
+    <article class="gpcard">
+      <div class="gp-top"><span class="gp-badge">Südtirol · Val Gardena</span><span class="gp-free">숙박 기간 무료</span></div>
+      <h4>🚌 돌로미테 무료 버스 패스</h4>
+      <p>12/22~12/26 오르티세이에 머무는 동안 남티롤 시내버스·기차와 발 가르데나 스키버스가 무료예요. 버스에 탈 때 기사에게 이 QR을 보여주세요.</p>
+      <button class="tkview" data-img="tickets/guestpass.png" data-label="발 가르데나 게스트 패스 QR">무료 버스 패스 QR 열기</button>
+    </article>
+
+    <div class="tipbox">
+      <h4>표 쓸 때</h4>
+      <p>대한항공은 카운터에서 여권만 내면 돼요. 예약번호 <b>FKAVXZ</b>로도 찾을 수 있어요.</p>
+      <p>라이언에어는 종이 탑승권을 받지 않아요. 출발 전에 앱에서 체크인하고 QR을 띄워 두세요.</p>
+      <p>이탈리아 기차는 차 안에서 <b>PNR</b>을 보여주면 돼요. 역 개찰구 QR은 동영이 표를 띄워 드려요.</p>
+      <p>12/21 베르니나 열차는 날짜가 정해진 왕복표예요. 역에서 표에 적힌 시간을 한 번 확인하고 타세요.</p>
+    </div>
+
+    <div class="pager"><button class="next" data-goto="1">밀라노부터 보기 →</button></div>
+  </section>
+
+  <!-- ============ 01 밀라노 ============ -->
+  <section class="panel" role="tabpanel" id="p-1" aria-labelledby="tb-1" hidden>
+    <div class="chapter"><span class="num">01</span><h2>밀라노<span class="lat">Milano</span></h2></div>
+    <p class="when badges"><span class="badge">12월 19일 (토) – 20일 (일)</span><span class="badge night">1박</span>이탈리아 여행의 첫 밤</p>
+
+    <p class="lede-line">밤에 도착해 하루 아침을 쓰는 도시예요. 두오모 앞에서 커피 한 잔, 점심까지 여유롭게 즐기고 <b>오후 3시 19분 기차</b>로 알프스 쪽 티라노로 내려갑니다.</p>
+
+    <div class="stay">
+      <div class="row"><div class="k">숙소</div><div class="v"><b>호텔 터미널 (Hotel Terminal)</b></div></div>
+      <div class="row"><div class="k">주소</div><div class="v addr">Via Ponte Seveso 38, 20125 Milano</div></div>
+      <div class="row"><div class="k">체크인</div><div class="v">12/19 14:00부터 · 밤 10시쯤 도착해도 괜찮아요</div></div>
+      <div class="row"><div class="k">체크아웃</div><div class="v">12/20 11:30 · 중앙역까지 걸어서 5분</div></div>
+      <div class="row"><div class="k">현장 결제</div><div class="v">세금·기타 요금 €21을 숙소에서</div></div>
+    </div>
+    <div class="move">
+      <div class="row"><div class="k">도착</div><div class="v">12/19 18:05 말펜사 1터미널 → 말펜사 익스프레스로 중앙역까지 약 50분 → 호텔까지 도보</div></div>
+      <div class="row"><div class="k">마중</div><div class="v">동영이는 12/17부터 밀라노에 있어요. 공항이나 호텔에서 만나요.</div></div>
+      <div class="row"><div class="k">다음날</div><div class="v">12/20 <b>15:19 중앙역 → 티라노 17:52</b> (직통 2시간 33분 · 표는 역에서 사요)<br>다음 기차는 16:19 → 18:52 · <b>티라노 열쇠 수령은 20:00까지</b>예요</div></div>
+    </div>
+
+    <h3 class="sec">꼭 가볼 곳</h3>
+    <ul class="plain">
+      <li>
+        <div class="item-name">두오모 대성당 <span class="tag">밀라노의 얼굴</span></div>
+        <div class="item-desc">600년에 걸쳐 완성한 밀라노의 상징. 옥상 테라스에 올라가면 첨탑 사이로 도시가 내려다보여요. 어깨와 무릎은 가려야 들어갈 수 있습니다.</div>
+      </li>
+      <li>
+        <div class="item-name">갈레리아 비토리오 에마누엘레 2세</div>
+        <div class="item-desc">두오모 바로 옆 유리 지붕 아케이드. 1877년부터 이어진 ‘밀라노의 응접실’이에요. 바닥 황소 모자이크를 발뒤꿈치로 돌리면 다시 온다는 이야기가 있습니다.</div>
+      </li>
+      <li>
+        <div class="item-name">산타 마리아 델레 그라치에</div>
+        <div class="item-desc">레오나르도 다빈치의 「최후의 만찬」이 있는 곳. 예약이 있어야 15분씩 들어갈 수 있어요 — 표가 없으면 붉은 벽돌 성당만 보고 와도 좋습니다.</div>
+      </li>
+    </ul>
+
+    <h3 class="sec">입에 넣어볼 것</h3>
+    <ul class="plain">
+      <li><div class="item-name">루이니 파니노</div><div class="item-desc">1885년부터 두오모 뒤 골목에서 파는 튀긴 빵 파니노. 줄이 길어 보여도 금방 빠져요.</div></li>
+      <li><div class="item-name">리소토 알라 밀라네제</div><div class="item-desc">사프란으로 노랗게 물들인 밀라노 리소토. 송아지 뼈 스튜(오소부코)와 함께 먹는 게 이 지역 방식입니다.</div></li>
+      <li><div class="item-name">파네토네</div><div class="item-desc">밀라노가 고향인 크리스마스 빵. 카페에서 에스프레소와 함께 한 조각.</div></li>
+    </ul>
+
+    <div class="tipbox">
+      <h4>이 도시에서</h4>
+      <p>12/20은 일요일이라 오전 미사 시간에는 두오모 관람이 잠시 제한될 수 있어요. 두오모·갈레리아를 보고 점심을 먹은 뒤 <b>14:30까지 호텔로 돌아와 짐을 챙기고, 14:45에는 중앙역으로</b> 가요 (호텔에서 도보 5분). 티라노 열쇠는 <b>20:00까지</b> 마르지 바에서 받아요.</p>
+      <p>이탈리아 카페는 앉아서 마시면 값이 더 비싸요. 서서 마시는 것이 현지 방식입니다.</p>
+    </div>
+
+    <div class="pager">
+      <button data-goto="0">← 내 표</button>
+      <button class="next" data-goto="2">티라노 →</button>
+    </div>
+  </section>
+
+  <!-- ============ 02 티라노 ============ -->
+  <section class="panel" role="tabpanel" id="p-2" aria-labelledby="tb-2" hidden>
+    <div class="chapter"><span class="num">02</span><h2>티라노<span class="lat">Tirano</span></h2></div>
+    <p class="when badges"><span class="badge">12월 20일 (일) – 22일 (화)</span><span class="badge night">2박</span>베르니나 열차의 출발역</p>
+
+    <p class="lede-line">알프스로 들어가는 관문 마을. 하루는 온전히 베르니나선 기차를 타고 스위스 생모리츠까지 다녀오는 날입니다.</p>
+
+    <div class="stay">
+      <div class="row"><div class="k">숙소</div><div class="v"><b>베르니나 뷰 B (Bernina View B)</b> · 아파트 한 채</div></div>
+      <div class="row"><div class="k">주소</div><div class="v addr">Viale Italia 101, 23037 Tirano</div></div>
+      <div class="row"><div class="k">체크인</div><div class="v">12/20 15:00부터<br>열쇠는 <b>역 앞 ‘마르지 바(Margy Bar)’</b>에서 저녁 8시까지 받아요</div></div>
+      <div class="row"><div class="k">체크아웃</div><div class="v">12/22 11:00</div></div>
+    </div>
+    <div class="move">
+      <div class="row"><div class="k">오는 길</div><div class="v">12/20 <b>15:19 밀라노 중앙역 → 티라노 17:52</b> (직통) · 역 앞 <b>마르지 바에서 20:00까지 열쇠</b> 수령</div></div>
+      <div class="row"><div class="k">12/21</div><div class="v"><b>베르니나선 왕복</b> 티라노 ↔ 생모리츠 · 3명 표 발권 완료 · 날짜가 정해진 표 (역에서 시간 확인)</div></div>
+      <div class="row"><div class="k">12/22</div><div class="v">05:50 숙소 출발 → <b>06:10 기차</b> → 밀라노 08:41 (돌로미테로 이어짐)</div></div>
+    </div>
+
+    <h3 class="sec">꼭 가볼 곳</h3>
+    <ul class="plain">
+      <li>
+        <div class="item-name">브루지오 나선 철교 <span class="tag">기차에서</span></div>
+        <div class="item-desc">기차가 360도 돌며 고도를 올리는 1908년의 다리. 유네스코 세계유산 베르니나선에서 가장 유명한 장면이에요. 지나갈 때 잠깐이니 카메라를 미리 켜 두세요.</div>
+      </li>
+      <li>
+        <div class="item-name">알프 그륌 · 오스피치오 베르니나</div>
+        <div class="item-desc">해발 2,253m, 빙하가 눈앞에 있는 역. 여기서 내려 눈 풍경을 보고 다음 기차로 이어 타면 됩니다.</div>
+      </li>
+      <li>
+        <div class="item-name">생모리츠 호수와 마을</div>
+        <div class="item-desc">옛 귀족들의 겨울 휴양지. 호숫가 산책로를 30분만 걸어도 여행이 됩니다.</div>
+      </li>
+    </ul>
+
+    <h3 class="sec">입에 넣어볼 것</h3>
+    <ul class="plain">
+      <li><div class="item-name">피초케리 (Pizzoccheri)</div><div class="item-desc">발텔리나 지방의 메밀 파스타에 감자·치즈·버터를 버무린 것. 티라노에서 꼭 먹어야 할 한 접시예요.</div></li>
+      <li><div class="item-name">브레자올라</div><div class="item-desc">발텔리나에서 나는 소고기 육포. 올리브유와 레몬을 뿌려 안티파스토로 나옵니다.</div></li>
+      <li><div class="item-name">생모리츠에서 뢰스티</div><div class="item-desc">감자와 치즈를 구운 스위스 대표 요리. 마을에 초콜릿 가게도 많아요.</div></li>
+    </ul>
+
+    <div class="tipbox">
+      <h4>이 도시에서</h4>
+      <p>스위스는 유로가 아니라 프랑(CHF)을 써요. 카드 결제가 잘 되지만, 여권은 꼭 챙기세요 — 국경을 넘습니다.</p>
+      <p>산 위는 서울 한겨울보다 춥고 해가 16:40쯤 지므로, 9~10시에 출발해 15시 전후로 돌아오는 일정이 좋아요. 장갑·모자 필수.</p>
+      <p>12/22는 06:10 기차라 05:50에 숙소를 나서요. 전날 밤에 아침거리를 미리 사 두세요.</p>
+    </div>
+
+    <div class="pager">
+      <button data-goto="1">← 밀라노</button>
+      <button class="next" data-goto="3">돌로미테 →</button>
+    </div>
+  </section>
+
+  <!-- ============ 03 돌로미테 ============ -->
+  <section class="panel" role="tabpanel" id="p-3" aria-labelledby="tb-3" hidden>
+    <div class="chapter"><span class="num">03</span><h2>돌로미테<span class="lat">Ortisei</span></h2></div>
+    <p class="when badges"><span class="badge">12월 22일 (화) – 26일 (토)</span><span class="badge night">4박</span>크리스마스를 보내는 산속 마을</p>
+
+    <p class="lede-line">이 여행에서 가장 오래 머무는 곳. 부엌이 있는 아파트라 크리스마스 아침도 내 방식대로 보낼 수 있어요.</p>
+
+    <div class="stay">
+      <div class="row"><div class="k">숙소</div><div class="v"><b>아파트먼츠 솔라리아 (Apartments Solaria)</b> · 부엌 있는 아파트</div></div>
+      <div class="row"><div class="k">주소</div><div class="v addr">Streda Resciesa 84, 39046 Ortisei (Val Gardena)</div></div>
+      <div class="row"><div class="k">체크인</div><div class="v">12/22 오후 · 셀프 체크인 (번호는 예약 메일 참고)</div></div>
+      <div class="row"><div class="k">결제</div><div class="v">도착하면 카드로 <b>€900 + 관광세 €36</b> (선금 없음)</div></div>
+      <div class="row"><div class="k">체크아웃</div><div class="v">12/26 아침</div></div>
+    </div>
+    <div class="move">
+      <div class="row"><div class="k">오는 길</div><div class="v">12/22 06:10 티라노 → 밀라노 08:41 · 10:04 EC41 → 베로나 11:28 · 11:50 RV3758 → 폰테 가르데나 13:47 · 버스 350으로 오르티세이 약 25분</div></div>
+      <div class="row"><div class="k">12/26</div><div class="v">09:10까지 버스 350으로 볼차노 → 10:31 기차 (베네치아로)</div></div>
+      <div class="row"><div class="k">무료 버스</div><div class="v">숙박 기간 <b>게스트 패스</b>로 남티롤 버스·기차 무료 (아래 QR)</div></div>
+    </div>
+
+    <h3 class="sec">무료 버스 패스</h3>
+    <article class="gpcard">
+      <div class="gp-top"><span class="gp-badge">Südtirol · Val Gardena</span><span class="gp-free">숙박 기간 무료</span></div>
+      <h4>🚌 돌로미테 무료 버스 패스</h4>
+      <p>12/22~12/26 오르티세이에 머무는 동안 남티롤 시내버스·기차와 발 가르데나 스키버스가 무료예요. 버스에 탈 때 기사에게 이 QR을 보여주세요.</p>
+      <button class="tkview" data-img="tickets/guestpass.png" data-label="발 가르데나 게스트 패스 QR">무료 버스 패스 QR 열기</button>
+    </article>
+
+    <h3 class="sec">꼭 가볼 곳</h3>
+    <ul class="plain">
+      <li>
+        <div class="item-name">세첼다 능선 <span class="tag">사진 명소</span></div>
+        <div class="item-desc">오르티세이 케이블카로 올라가는 비스듬한 능선. 돌로미테에서 가장 유명한 사진이 여기서 나와요. 정상 카페에서 따뜻한 것 한 잔.</div>
+      </li>
+      <li>
+        <div class="item-name">알페 디 시우시 고원</div>
+        <div class="item-desc">유럽에서 가장 넓은 고원 목초지. 케이블카로 올라가 눈 덮인 들판을 천천히 걸어 보세요. 스키장과 눈썰매장도 있습니다.</div>
+      </li>
+      <li>
+        <div class="item-name">오르티세이 마을</div>
+        <div class="item-desc">발 가르데나의 중심 마을. 12/24에는 마켓(11~17시)과 저녁 6시 남성합창단 공연이 있어요 — 크리스마스 이브 분위기를 제대로 느낄 수 있습니다.</div>
+      </li>
+    </ul>
+
+    <h3 class="sec">입에 넣어볼 것</h3>
+    <ul class="plain">
+      <li><div class="item-name">카네데를리</div><div class="item-desc">빵·훈제 햄·치즈를 뭉쳐 만든 남티롤식 만두. 맑은 수프에 띄워 나옵니다.</div></li>
+      <li><div class="item-name">슈펙 (Speck)</div><div class="item-desc">남티롤의 훈제 햄. 치즈·호밀빵과 함께 안티파스토로 나와요.</div></li>
+      <li><div class="item-name">아펠슈트루델</div><div class="item-desc">사과를 넣은 파이. 산책하고 돌아와 카페에서 따뜻하게.</div></li>
+    </ul>
+
+    <div class="tipbox">
+      <h4>이 도시에서</h4>
+      <p><b>12/25 크리스마스는 마트와 상점이 모두 문을 닫아요.</b> 12/23까지 장을 봐 두고, 12/25 식사는 미리 예약하거나 아파트에서 해 먹는 편이 안전합니다. 12/24은 오후에 상점이 일찍 닫아요.</p>
+      <p>발 가르데나 게스트 패스가 세 분 앞으로 발급돼 있어요. 폰에 저장해 두면 남티롤의 버스와 기차를 무료로 탈 수 있습니다.</p>
+      <p>케이블카는 날씨에 따라 멈출 수 있으니, 타기 전날 저녁에 운행 여부를 확인하세요.</p>
+    </div>
+
+    <div class="pager">
+      <button data-goto="2">← 티라노</button>
+      <button class="next" data-goto="4">베네치아 →</button>
+    </div>
+  </section>
+
+  <!-- ============ 04 베네치아 ============ -->
+  <section class="panel" role="tabpanel" id="p-4" aria-labelledby="tb-4" hidden>
+    <div class="chapter"><span class="num">04</span><h2>베네치아<span class="lat">Venezia</span></h2></div>
+    <p class="when badges"><span class="badge">12월 26일 (토) – 29일 (화)</span><span class="badge night">3박</span>물의 도시</p>
+
+    <p class="lede-line">숙소는 베네치아 본섬 앞 메스트레. 기차로 10분이면 산 마르코 광장이에요. 아침저녁은 메스트레에서, 낮은 섬에서.</p>
+
+    <div class="stay">
+      <div class="row"><div class="k">숙소</div><div class="v"><b>라 베네치아 스테이션 레지던스</b> · 트리플룸(공용 욕실)</div></div>
+      <div class="row"><div class="k">주소</div><div class="v addr">Via Monte San Michele 51, 내부 4호, 2층 · 30171 Mestre</div></div>
+      <div class="row"><div class="k">체크인</div><div class="v">12/26 14:00–23:00 · <b>도착 20분 전에 숙소로 연락</b></div></div>
+      <div class="row"><div class="k">체크아웃</div><div class="v">12/29 새벽 (05:10 숙소 출발)</div></div>
+    </div>
+    <div class="move">
+      <div class="row"><div class="k">오는 길</div><div class="v">12/26 오르티세이 → 볼차노 버스 · 10:31 기차 → 베로나 12:19 · 13:00 FR9723 → 메스트레 14:00</div></div>
+      <div class="row"><div class="k">본섬</div><div class="v">메스트레역 → 베네치아 산타 루치아역 기차 10분, 자주 있어요</div></div>
+      <div class="row"><div class="k">12/29</div><div class="v"><b>05:38 기차</b> (9호차) → 피렌체 07:39 · 05:10 숙소 출발</div></div>
+    </div>
+
+    <h3 class="sec">꼭 가볼 곳</h3>
+    <ul class="plain">
+      <li>
+        <div class="item-name">산 마르코 광장 <span class="tag">베네치아의 중심</span></div>
+        <div class="item-desc">대성당·종탑·두칼레 궁전이 한자리에 모여 있어요. 종탑(캄파닐레)에 올라가면 섬 전체가 한눈에 들어옵니다.</div>
+      </li>
+      <li>
+        <div class="item-name">리알토 다리와 대운하</div>
+        <div class="item-desc">베네치아의 중심 수로. 수상버스(바포레토) 1호선을 타고 끝까지 가면 움직이는 관광이 돼요.</div>
+      </li>
+      <li>
+        <div class="item-name">무라노 섬</div>
+        <div class="item-desc">유리 공방으로 유명한 섬, 배로 20분. 색색의 집이 늘어선 부라노 섬도 가까워요.</div>
+      </li>
+    </ul>
+
+    <h3 class="sec">입에 넣어볼 것</h3>
+    <ul class="plain">
+      <li><div class="item-name">치케티</div><div class="item-desc">작은 빵 위에 올린 안주. 한 잔과 몇 점으로 가볍게 한 끼 — 베네치아식 바(바카로)에서.</div></li>
+      <li><div class="item-name">스프리츠</div><div class="item-desc">베네토 지방의 대표 음료. 앉아서 마시면 값이 확 오르니, 서서 마시는 바를 찾아보세요.</div></li>
+      <li><div class="item-name">해산물 파스타</div><div class="item-desc">오징어 먹물 파스타(네로 디 세피아), 홍합 수프. 바닷가 도시의 진짜 맛이에요.</div></li>
+    </ul>
+
+    <div class="tipbox">
+      <h4>이 도시에서</h4>
+      <p>12/26은 성 스테파노 공휴일이라 상점은 쉬지만 박물관은 열어요. 사람이 가장 붐비는 시기니 산 마르코는 오전 일찍 가세요.</p>
+      <p>12월은 물이 차오르는 ‘아쿠아 알타’가 드물지만, 비가 오면 광장에 물이 고일 수 있어요. 신발은 미끄럽지 않은 것으로.</p>
+      <p>12/29는 새벽 05:38 기차예요. 전날 밤에 짐을 다 싸 두고 05:10에 숙소를 나서세요.</p>
+    </div>
+
+    <div class="pager">
+      <button data-goto="3">← 돌로미테</button>
+      <button class="next" data-goto="5">피렌체 →</button>
+    </div>
+  </section>
+
+  <!-- ============ 05 피렌체 ============ -->
+  <section class="panel" role="tabpanel" id="p-5" aria-labelledby="tb-5" hidden>
+    <div class="chapter"><span class="num">05</span><h2>피렌체<span class="lat">Firenze</span></h2></div>
+    <p class="when badges"><span class="badge">12월 29일 (화) – 31일 (목)</span><span class="badge night">2박</span>르네상스의 도시</p>
+
+    <p class="lede-line">아침 7시 39분에 도착해 이틀을 쓰는 도시. 두오모와 우피치, 그리고 베키오 다리의 저녁.</p>
+
+    <div class="stay">
+      <div class="row"><div class="k">숙소</div><div class="v"><b>27 aprile bed and car</b> — 엄마가 예약한 숙소</div></div>
+      <div class="row"><div class="k">확인</div><div class="v">예약 확인서를 동영이가 찾지 못했어요. 주소와 체크인 시간은 엄마 메일에서 한 번만 확인해 주세요.</div></div>
+      <div class="row"><div class="k">체크인</div><div class="v">보통 오후 3시 이후 · 07:39 도착이라 <b>먼저 짐 보관</b>을 부탁하면 좋아요</div></div>
+      <div class="row"><div class="k">체크아웃</div><div class="v">12/31 이른 아침 (06:40 숙소 출발)</div></div>
+    </div>
+    <div class="move">
+      <div class="row"><div class="k">오는 길</div><div class="v">12/29 05:38 메스트레 → 07:39 피렌체 SMN (9호차)</div></div>
+      <div class="row"><div class="k">12/31</div><div class="v"><b>07:05 기차</b> (6호차) → 로마 08:38</div></div>
+    </div>
+
+    <h3 class="sec">꼭 가볼 곳</h3>
+    <ul class="plain">
+      <li>
+        <div class="item-name">두오모와 조토의 종탑 <span class="tag">12/29~30</span></div>
+        <div class="item-desc">브루넬레스키의 붉은 돔. 463계단을 오르면 피렌체가 통째로 보이지만 계단이 가파르니, 종탑 전망으로 대신해도 충분해요.</div>
+      </li>
+      <li>
+        <div class="item-name">우피치 미술관</div>
+        <div class="item-desc">보티첼리의 「비너스의 탄생」과 「봄」. <b>1/1은 휴관</b>이라 이 도시에서는 12/30이 유일한 날이에요.</div>
+      </li>
+      <li>
+        <div class="item-name">베키오 다리</div>
+        <div class="item-desc">아르노강 위에 금세공 상점이 늘어선 다리. 해 질 무렵 강변에서 보는 다리가 가장 예쁩니다.</div>
+      </li>
+    </ul>
+
+    <h3 class="sec">입에 넣어볼 것</h3>
+    <ul class="plain">
+      <li><div class="item-name">비스테카 알라 피오렌티나</div><div class="item-desc">T본 스테이크. 보통 1kg부터 나오니 두 분이 나눠 드시면 넉넉해요.</div></li>
+      <li><div class="item-name">리볼리타</div><div class="item-desc">빵·콩·채소를 끓인 진한 수프. 피렌체 사람들의 집밥입니다.</div></li>
+      <li><div class="item-name">칸투치와 빈 산토</div><div class="item-desc">견과 쿠키를 디저트 와인에 적셔 먹는 피렌체식 마무리.</div></li>
+    </ul>
+
+    <div class="tipbox">
+      <h4>이 도시에서</h4>
+      <p>12/30 우피치 시간 지정 예약을 권해요. 16시 이후 입장권이 더 싼 경우가 있으니 현장 안내도 살펴보세요.</p>
+      <p>12/31은 07:05 기차라 06:40에 숙소를 나서요. 이른 아침이라 택시를 전날 밤에 불러 두면 마음이 놓입니다.</p>
+    </div>
+
+    <div class="pager">
+      <button data-goto="4">← 베네치아</button>
+      <button class="next" data-goto="6">로마 →</button>
+    </div>
+  </section>
+
+  <!-- ============ 06 로마 ============ -->
+  <section class="panel" role="tabpanel" id="p-6" aria-labelledby="tb-6" hidden>
+    <div class="chapter"><span class="num">06</span><h2>로마<span class="lat">Roma</span></h2></div>
+    <p class="when badges"><span class="badge">12월 31일 (목) – 1월 2일 (토)</span><span class="badge night">2박</span>새해를 맞는 도시</p>
+
+    <p class="lede-line">12월 31일 아침에 도착해 새해 첫날을 보내는 곳. 1월 1일은 박물관이 모두 쉬니, 광장과 분수로 다니는 날이에요.</p>
+
+    <div class="stay">
+      <div class="row"><div class="k">숙소</div><div class="v"><b>메룰라나 스타 (Merulana Star)</b> · 트리플룸</div></div>
+      <div class="row"><div class="k">주소</div><div class="v addr">Via Merulana 240, Rione Monti, 00185 Roma</div></div>
+      <div class="row"><div class="k">체크인</div><div class="v">12/31 13:00–15:00 · 그전에 도착하면 짐을 맡겨 주세요</div></div>
+      <div class="row"><div class="k">체크아웃</div><div class="v">1/2 10:30 · 테르미니역까지 도보 10분</div></div>
+    </div>
+    <div class="move">
+      <div class="row"><div class="k">오는 길</div><div class="v">12/31 07:05 피렌체 → 08:38 로마 테르미니 (6호차)</div></div>
+      <div class="row"><div class="k">1/2 공항</div><div class="v">06:50 숙소 출발 → 테르미니 <b>07:10 공항버스</b> → 참피노 07:50 (€8 온라인 / €9 현장, 예약 안 됨)</div></div>
+      <div class="row"><div class="k">아끼려면</div><div class="v">07:21 FL4 열차 + 참피노역 Airlink 버스, 3명 €8.10</div></div>
+    </div>
+
+    <h3 class="sec">꼭 가볼 곳</h3>
+    <ul class="plain">
+      <li>
+        <div class="item-name">콜로세움과 포로 로마노 <span class="tag">12/31 오후</span></div>
+        <div class="item-desc">마지막 입장이 15:30이라 14시 슬롯이 안전해요. 시간 지정 입장권이 필요합니다 — 아직 예약 전이면 지금이 마지막 기회예요.</div>
+      </li>
+      <li>
+        <div class="item-name">트레비 분수와 판테온</div>
+        <div class="item-desc">1/1에는 판테온 안이 쉬니 밖에서 둘러보세요. 트레비에 동전을 오른손으로 왼쪽 어깨 너머로 던지면 다시 로마에 온다는 이야기가 있습니다.</div>
+      </li>
+      <li>
+        <div class="item-name">스페인 광장과 핀초 언덕</div>
+        <div class="item-desc">해 질 때 핀초 언덕에 오르면 로마 지붕이 붉게 물들어요. 계단이 많으니 천천히.</div>
+      </li>
+    </ul>
+
+    <h3 class="sec">입에 넣어볼 것</h3>
+    <ul class="plain">
+      <li><div class="item-name">카르보나라</div><div class="item-desc">로마가 원조. 크림 없이 달걀·치즈·관찰레로 만드는 진한 맛이 진짜입니다.</div></li>
+      <li><div class="item-name">카치오 에 페페</div><div class="item-desc">치즈와 후추만으로 만드는 단순한 파스타. 재료가 적을수록 솜씨가 보여요.</div></li>
+      <li><div class="item-name">마리토초</div><div class="item-desc">크림을 가득 넣은 로마식 단팥빵. 아침 디저트로 하나.</div></li>
+    </ul>
+
+    <div class="tipbox">
+      <h4>이 도시에서</h4>
+      <p><b>1/1은 콜로세움·바티칸·판테온이 모두 휴관</b>이에요. 이날은 광장·분수·언덕 중심으로 다니세요.</p>
+      <p>12/31 밤에는 신년 콘서트와 불꽃놀이로 사람이 아주 많아요. 소지품을 앞으로 메고, 숙소로 돌아오는 길은 큰길로 다니세요.</p>
+      <p>1/2는 06:50에 숙소를 나서요. 공항버스 표는 전날 온라인으로 사 두면 €8이고, 그날 아무 편이나 타면 됩니다.</p>
+    </div>
+
+    <div class="pager">
+      <button data-goto="5">← 피렌체</button>
+      <button class="next" data-goto="7">런던 →</button>
+    </div>
+  </section>
+
+  <!-- ============ 07 런던 ============ -->
+  <section class="panel" role="tabpanel" id="p-7" aria-labelledby="tb-7" hidden>
+    <div class="chapter"><span class="num">07</span><h2>런던<span class="lat">London</span></h2></div>
+    <p class="when badges"><span class="badge">1월 2일 (토) – 10일 (일)</span><span class="badge night">8박</span>여행의 마지막이자 가장 긴 구간</p>
+
+    <p class="lede-line">클래펌의 조용한 동네에 8박. 매일 하고 싶은 만큼만 다니고, 저녁은 동네에서 먹는 여유로운 마무리예요.</p>
+
+    <div class="stay">
+      <div class="row"><div class="k">숙소</div><div class="v"><b>Central London – Zone 2 En-suite Room</b> · 전용 욕실, 주방·세탁기 공용</div></div>
+      <div class="row"><div class="k">주소</div><div class="v addr">7 Oaklands Place, Lambeth, London SW4 7BY</div></div>
+      <div class="row"><div class="k">체크인</div><div class="v">1/2 15:00–23:00 · 스마트락 (비밀번호는 예약 메일)</div></div>
+      <div class="row"><div class="k">체크아웃</div><div class="v">1/10 11:00 · 히드로 4터미널까지 약 1시간 20분</div></div>
+    </div>
+    <div class="move">
+      <div class="row"><div class="k">오는 길</div><div class="v">1/2 참피노 10:25 → 스탠스테드 12:05 · 기차 13:11(또는 14:11) → 토트넘 헤일 13:45 · 지하철 빅토리아선으로 스톡웰까지 22분 → 노던선으로 클래펌 노스·클래펌 커먼까지 한 정거장</div></div>
+      <div class="row"><div class="k">기차표</div><div class="v">오프피크 데이 단일권이에요. <b>스탠스테드 마운트피쳇에 서는 열차</b>여야 하니 13:11이나 14:11, 15:11 중에서 타세요.</div></div>
+      <div class="row"><div class="k">1/4</div><div class="v">09:12 클래펌 정션 → 사우스햄프턴 10:22 (3명) · 동영이와 <b>사우스햄프턴 대학교 캠퍼스 투어</b> · 21:00 두 분만 클래펌으로</div></div>
+    </div>
+
+<h3 class="sec">런던 & 영국, 이렇게 보내요</h3>
+    <div class="plan">
+      <div class="day"><div class="d">1/2 (토)</div><div class="b"><b>런던 도착</b> · 짐을 풀고 동네 한 바퀴, 저녁은 클래펌에서 편하게</div></div>
+      <div class="day"><div class="d">1/3 (일)</div><div class="b"><b>윈터 원더랜드</b> — 이날이 시즌 마지막 날이에요. 하이드 파크 축제를 보고 나이츠브리지·해롯 쪽을 가볍게 산책</div></div>
+      <div class="day"><div class="d">1/4 (월)</div><div class="b"><b>사우샘프턴 & 사우샘프턴 대학교</b> <span class="tag">확정</span><br>동영이와 함께 캠퍼스 투어 · 09:12 클래펌 정션 출발 → 21:00 두 분만 런던으로 복귀</div></div>
+      <div class="day"><div class="d">1/5~1/9</div><div class="b"><b>하루에 한 곳씩</b> <span class="tag">조율 중</span><br>아래 후보 중에서 날씨와 두 분의 컨디션을 보고 정해요</div></div>
+      <div class="day"><div class="d">1/10 (일)</div><div class="b"><b>히드로 T4 17:40 KE910</b> · 13:30까지 숙소를 나서요</div></div>
+    </div>
+
+    <h3 class="sec">하루 여행 후보 <span class="tag">아직 미확정</span></h3>
+    <ul class="plain">
+      <li>
+        <div class="item-name">🌊 세븐 시스터즈 (Seven Sisters)</div>
+        <div class="item-desc">이스트본에서 하얀 해안 절벽을 걷는 코스. 맑은 날에 가장 예뻐요 — 비나 바람이 심한 날은 피하세요. 브라이튼을 들러 돌아오는 방법도 있습니다.</div>
+      </li>
+      <li>
+        <div class="item-name">🛁 배스 (Bath)</div>
+        <div class="item-desc">로만 바스와 조지안 시대 건축이 그대로 남은 도시. 런던 패딩턴역에서 기차로 당일치기, 걷는 거리가 짧아 편해요.</div>
+      </li>
+      <li>
+        <div class="item-name">🏡 코츠월드 (Cotswolds)</div>
+        <div class="item-desc">영국 시골 마을을 잇는 코스. 어르신께는 버스 일일 투어가 가장 편합니다 — 가이드가 마을마다 내려 주고 다시 태워 줘요.</div>
+      </li>
+      <li>
+        <div class="item-name">🎓 옥스퍼드 또는 케임브리지 <span class="tag">한 곳만</span></div>
+        <div class="item-desc">대학 칼리지와 오래된 서점 거리, 강에서 보는 펀팅. 두 곳을 다 욕심내지 말고 한 곳만 골라 천천히 보세요.</div>
+      </li>
+    </ul>
+
+    <h3 class="sec">런던 시내 추천 동선 <span class="tag">하루 한 코스</span></h3>
+    <ul class="plain">
+      <li>
+        <div class="item-name">대영박물관 → 코벤트 가든</div>
+        <div class="item-desc">오전에 대영박물관(무료)을 2시간쯤 보고, 코벤트 가든에서 점심과 구경. 앉을 곳이 많아 쉬어 가기 좋아요.</div>
+      </li>
+      <li>
+        <div class="item-name">내셔널갤러리 → 트라팔가 → 빅벤·런던아이</div>
+        <div class="item-desc">템스강 쪽으로 이어지는 코스. 내셔널갤러리는 무료이고, 트라팔가 광장에서 템스강까지 천천히 걸으면 됩니다.</div>
+      </li>
+      <li>
+        <div class="item-name">버러 마켓 → 타워브릿지</div>
+        <div class="item-desc">평일 오전이 덜 붐벼요. 마켓에서 점심을 먹고 타워브릿지까지 강변을 따라 걷습니다.</div>
+      </li>
+      <li>
+        <div class="item-name">해롯 · 리젠트 스트리트</div>
+        <div class="item-desc">비가 오거나 체력이 떨어지는 날 좋은 실내 코스. 백화점 티룸에서 애프터눈 티를 마셔도 좋아요.</div>
+      </li>
+    </ul>
+    <h3 class="sec">입에 넣어볼 것</h3>
+    <ul class="plain">
+      <li><div class="item-name">피시 앤 칩스</div><div class="item-desc">대구 튀김에 소금과 식초. 동네 펍에서 맥주 한 잔과 함께.</div></li>
+      <li><div class="item-name">애프터눈 티</div><div class="item-desc">스콘에 클로티드 크림과 잼. 백화점 티룸이 자리도 편하고 값도 예측됩니다.</div></li>
+      <li><div class="item-name">버러 마켓</div><div class="item-desc">치즈·빵·해산물이 모인 시장. 주말은 아주 붐비니 평일 오전이 좋아요.</div></li>
+    </ul>
+
+    <div class="tipbox">
+      <h4>이 도시에서</h4>
+      <p>지하철은 컨택리스 카드로 그냥 개찰구에 대면 돼요. 오이스터를 따로 살 필요 없고, 하루 요금 상한이 있습니다.</p>
+      <p>1/4은 세 분이 함께 사우스햄프턴에 내려가 동영이 사는 곳을 보고, 저녁 21:00 기차로 두 분만 런던에 돌아와요. 기차표는 지정 열차라 시간을 꼭 지켜야 합니다.</p>
+      <p>1/10은 11:00 체크아웃 후 13:30까지 숙소를 나서면 히드로 4터미널 17:40 비행에 넉넉해요. 짐이 많으면 클래펌 정션에서 택시를 타는 편이 편합니다.</p>
+      <p>방 정원이 2명이라 1/2~1/4 동영이 함께 묵는 동안은 조금 좁을 수 있어요.</p>
+    </div>
+
+    <div class="pager">
+      <button data-goto="6">← 로마</button>
+      <button class="next" data-goto="8">여행 팁 →</button>
+    </div>
+  </section>
+
+  <!-- ============ 08 여행 팁 ============ -->
+  <section class="panel" role="tabpanel" id="p-8" aria-labelledby="tb-8" hidden>
+    <div class="chapter"><span class="num">✽</span><h2>여행 팁</h2></div>
+    <p class="when">가방에 넣을 것, 돈 쓰는 법, 급할 때</p>
+
+    <div class="cols2">
+      <div>
+        <h3 class="sec">챙기면 좋은 것</h3>
+        <ul class="plain">
+          <li><div class="item-name">여권</div><div class="item-desc">영국 입국에는 ETA가 필요해요. 두 분 모두 신청해 둔 메일이 있으니 그 내용을 폰에 저장해 두고, 여권과 함께 챙기세요.</div></li>
+          <li><div class="item-name">멀티 어댑터</div><div class="item-desc">이탈리아는 둥근 2핀, 영국은 세모 3핀. 하나로 둘 다 되는 멀티 어댑터면 충분해요.</div></li>
+          <li><div class="item-name">장갑·모자·목도리</div><div class="item-desc">알프스와 돌로미테는 서울 한겨울보다 춥습니다. 특히 12/21~26.</div></li>
+          <li><div class="item-name">편한 신발</div><div class="item-desc">돌바닥 골목이 많아요. 미끄럽지 않은 신발이 안전합니다.</div></li>
+          <li><div class="item-name">보조배터리</div><div class="item-desc">하루 종일 사진과 지도를 쓰면 배터리가 빨리 닳아요.</div></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="sec">돈과 시간</h3>
+        <ul class="plain">
+          <li><div class="item-name">카드 결제</div><div class="item-desc">이탈리아·영국 모두 컨택리스 카드가 어디서나 됩니다. 현금은 €50·£50 정도만.</div></li>
+          <li><div class="item-name">물</div><div class="item-desc">이탈리아는 길가 급수대(나조니)에서 무료로 받아 마셔요. 영국은 수돗물을 그대로 마십니다.</div></li>
+          <li><div class="item-name">시차</div><div class="item-desc">이탈리아는 한국보다 8시간, 영국은 9시간 느려요.</div></li>
+          <li><div class="item-name">응급</div><div class="item-desc">이탈리아 112, 영국 999(112도 연결됩니다).</div></li>
+          <li><div class="item-name">식당 팁</div><div class="item-desc">이탈리아는 계산서에 자리값(coperto)이 붙기도 해요. 영국은 보통 10% 안팎을 더 줍니다.</div></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="tipbox">
+      <h4>기차 탈 때</h4>
+      <p>프레차로사(FR) 고속열차는 큰 캐리어를 좌석 위 선반에 올리기 어려워요. 문 옆 짐 공간에 먼저 두고 자리에 앉으세요.</p>
+      <p>지정 열차는 시간을 놓치면 표가 무효가 됩니다. 12/22·12/26·12/29·12/31은 모두 지정 열차라 역에 20분 일찍 도착하는 게 안전해요.</p>
+    </div>
+
+    <p class="endnote">
+      이 책자는 2026년 12월 7일까지 확인된 예약 내역으로 만들었어요. 좌석·시간·터미널은 항공사와 철도 회사 사정으로 바뀔 수 있으니, 출발 전에 항공사 앱에서 한 번 더 확인해 주세요. 원본 티켓 이미지는 여권번호 가운데자리·생년월일·카드번호를 가린 뒤 넣었습니다. (이름과 예약번호는 표 확인용으로 그대로 두었어요.)
+    </p>
+    <p class="sign">— 동영이</p>
+
+    <div class="pager">
+      <button data-goto="7">← 런던</button>
+      <button data-goto="0">내 표로 ↑</button>
+    </div>
+  </section>
+
+</div>
+
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="원본 티켓">
+  <div class="lb-bar"><span class="lb-title" id="lb-title">원본 티켓</span><button class="lb-z" id="lb-z" aria-label="확대">확대</button><button class="lb-x" id="lb-x" aria-label="닫기">✕</button></div>
+  <div class="lb-scroll" id="lb-scroll"><img class="lb-img" id="lb-img" alt="원본 티켓 이미지"></div>
+  <div class="lb-hint">‘확대’를 누르면 더 크게 볼 수 있어요 · 바깥을 탭하거나 ✕ 로 닫기</div>
+</div>
+
+<script>
+(function(){
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+  var panels = Array.prototype.slice.call(document.querySelectorAll('.panel'));
+  var tablist = document.querySelector('.tabs');
+
+  function show(i){
+    if(i < 0 || i >= panels.length) return;
+    panels.forEach(function(p, k){
+      if(k === i){ p.hidden = false; } else { p.hidden = true; }
+    });
+    tabs.forEach(function(t, k){
+      t.setAttribute('aria-selected', k === i ? 'true' : 'false');
+    });
+    var t = tabs[i];
+    if(t && tablist){
+      var left = t.offsetLeft - 14;
+      if(left < tablist.scrollLeft || t.offsetLeft + t.offsetWidth > tablist.scrollLeft + tablist.clientWidth){
+        tablist.scrollTo({left: left, behavior: 'smooth'});
+      }
+    }
+    var cover = document.querySelector('.cover');
+    var y = cover ? cover.getBoundingClientRect().bottom + window.scrollY : 0;
+    window.scrollTo(0, Math.max(0, y - 1));
+  }
+
+  tabs.forEach(function(t, i){
+    t.addEventListener('click', function(){ show(i); });
+  });
+
+  document.querySelectorAll('[data-goto]').forEach(function(b){
+    b.addEventListener('click', function(){ show(parseInt(b.getAttribute('data-goto'), 10)); });
+  });
+
+  document.addEventListener('keydown', function(e){
+    if(e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+    var cur = tabs.findIndex(function(t){ return t.getAttribute('aria-selected') === 'true'; });
+    if(cur < 0) return;
+    show(e.key === 'ArrowRight' ? Math.min(cur + 1, tabs.length - 1) : Math.max(cur - 1, 0));
+  });
+
+})();
+</script>
+
+<script>
+(function(){
+  try{
+    var cards = Array.prototype.slice.call(document.querySelectorAll('.bp[data-dt]'));
+    if(!cards.length) return;
+    var now = new Date();
+    var todayKey = now.getFullYear() + '-' + (now.getMonth()+1) + '-' + now.getDate();
+    var best = null, bestT = Infinity, todayCard = null;
+    cards.forEach(function(c){
+      var d = new Date(c.getAttribute('data-dt'));
+      if(isNaN(d.getTime())) return;
+      var k = d.getFullYear() + '-' + (d.getMonth()+1) + '-' + d.getDate();
+      if(k === todayKey && !todayCard) todayCard = c;
+      if(d.getTime() >= now.getTime() && d.getTime() < bestT){ bestT = d.getTime(); best = c; }
+    });
+    var target = todayCard || best;
+    if(!target) return;
+    target.classList.add('is-next');
+    var tag = document.createElement('span');
+    tag.className = 'bp-now';
+    tag.textContent = todayCard ? '오늘 표예요' : '다음 표예요';
+    target.insertBefore(tag, target.firstChild);
+  }catch(e){}
+})();
+</script>
+
+<script>
+(function(){
+  var lb=document.getElementById('lb'), img=document.getElementById('lb-img'),
+      title=document.getElementById('lb-title'), scroll=document.getElementById('lb-scroll');
+  if(!lb || !img) return;
+  function open(src,label){
+    img.src=src; img.alt=label||'원본 티켓';
+    title.textContent=label||'원본 티켓';
+    scroll.scrollTop=0; lb.hidden=false; lb.classList.remove('zoomed');
+    document.body.style.overflow='hidden';
+  }
+  function close(){
+    lb.hidden=true; img.removeAttribute('src');
+    document.body.style.overflow='';
+  }
+  document.addEventListener('click', function(e){
+    var b=e.target.closest ? e.target.closest('[data-img]') : null;
+    if(b){ e.preventDefault(); open(b.getAttribute('data-img'), b.getAttribute('data-label')); return; }
+    if(e.target===lb || e.target===scroll){ close(); }
+  });
+  document.getElementById('lb-x').addEventListener('click', close);
+  document.getElementById('lb-z').addEventListener('click', function(){
+    lb.classList.toggle('zoomed'); scroll.scrollTop=0; scroll.scrollLeft=0;
+  });
+  document.addEventListener('keydown', function(e){ if(e.key==='Escape' && !lb.hidden) close(); });
+})();
+</script>
+</body>
+</html>
