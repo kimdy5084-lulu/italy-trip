@@ -811,6 +811,14 @@
     <p class="when"><span class="chip">1/2 토 – 1/10 일</span><span class="chip ghost">8박</span>두 분은 클래펌, 나는 1/4 사우샘프턴</p>
     <p class="lede-line">스탠스테드 12:05 도착. 두 분은 클래펌에 8박, 나는 1/2–1/4 배터시의 The Crown 호스텔에서 자고 1/4에 사우샘프턴으로.</p>
 
+    <h3 class="sec">영국 입국 · ETA</h3>
+    <p class="note" style="font-size:.82rem;color:var(--muted);margin:.15rem 0 .5rem">나는 영국 학생 비자(eVisa) — UKVI 계정에 여권이 연결돼 있어요. 두 분은 ETA <b>승인 완료</b>라 1/2 스탠스테드에서 여권만 내면 됩니다. 누르면 승인번호와 메일 원문이 열려요.</p>
+    <div class="list">
+      <button class="row" data-doc="eta-mom"><span class="d">엄마</span><span class="b"><span class="t">UK ETA · 2020-0000-6754-6132</span><span class="m">HYE YOUNG CHOI · 여권 ****7763 · 2028.11.26까지</span></span><span class="arw">›</span></button>
+      <button class="row" data-doc="eta-aunt"><span class="d">이모</span><span class="b"><span class="t">UK ETA · 2020-0000-6754-9008</span><span class="m">EUNKYUNG CHOI · 여권 ****2842 · 2028.11.26까지</span></span><span class="arw">›</span></button>
+    </div>
+    <p class="note" style="font-size:.8rem;color:var(--muted);margin:.45rem 0 0">인쇄한 확인서나 메일 제시는 필요 없어요. 원문 PDF 두 건은 내 구글 드라이브 「이탈리아·영국 여행 티켓」 폴더에 올려 두었어요.</p>
+
     <div class="staybox">
       <div class="kv"><div class="k">두 분</div><div class="v"><b>Central London – Zone 2 En-suite</b> · <b>1/2–1/10</b><br><span class="addr">7 Oaklands Place, Lambeth, SW4 7BY</span></div></div>
       <div class="kv"><div class="k">나</div><div class="v"><b>The Crown Hostel &amp; Bar</b> · 도미토리 1침대 · 1/2–1/4 · <b>확정</b><br><span class="addr">102 Lavender Hill, Wandsworth, SW11 5RD</span><br>₩80,758 · <b>도착 후 카드결제</b> · 체크인 14:00~ / 아웃 11:00</div></div>
@@ -881,7 +889,7 @@
         <h3 class="sec">서류·돈</h3>
         <ul class="food">
           <li><div class="fn">여권 실물</div><div class="fd">스위스 국경(12/21)과 공항에서 필요. 사본은 폰에.</div></li>
-          <li><div class="fn">영국 입국 서류</div><div class="fd">내 eVisa/BRP, 두 분 ETA는 이미 신청됨 — 메일을 오프라인 저장.</div></li>
+          <li><div class="fn">영국 입국 서류</div><div class="fd">내 eVisa(UKVI 계정) · 두 분은 ETA <b>승인 완료</b> — 엄마 <b>2020-0000-6754-6132</b>(여권 ****7763) · 이모 <b>2020-0000-6754-9008</b>(여권 ****2842) · 둘 다 2028.11.26까지. 런던 탭에서 원문까지 열려요.</div></li>
           <li><div class="fn">트래블월렛 + 예비 카드</div><div class="fd">이탈리아·영국 모두 컨택리스. 현금은 Babila 도시세 €6 + 보증금 €10, 스위스 CHF 소액.</div></li>
           <li><div class="fn">티켓 오프라인</div><div class="fd">easyJet KDLNKRP · 18E(삼성월렛 QR), Ryanair TBZU6U(앱 필수), Trenitalia PNR 4개, Trainline 5장(12/17 개트윅 TTB9SRBNDY8 · 1/2 3인 · 1/4 3인), RhB, Solaria, LW Tickets(1/6 유령) 26344B-6FYNQ6YHXP.</div></li>
         </ul>
@@ -1310,7 +1318,7 @@ var DATES = [
   {d:'12/26', w:'토', r:'오르티세이 → 베네치아', me:['t1226'], mom:['t1226-mom'], aunt:['t1226-aunt']},
   {d:'12/29', w:'화', r:'베네치아 → 피렌체', me:['t1229'], mom:['t1229-mom'], aunt:['t1229-aunt']},
   {d:'12/31', w:'목', r:'피렌체 → 로마', me:['t1231'], mom:['t1231-mom'], aunt:['t1231-aunt']},
-  {d:'1/2', w:'토', r:'로마 → 런던 · The Crown 체크인', me:['fr2673','tl0102','ldn'], mom:['fr2673-p','tl0102'], aunt:['fr2673-p','tl0102']},
+  {d:'1/2', w:'토', r:'로마 → 런던 · The Crown 체크인', me:['fr2673','tl0102','ldn'], mom:['fr2673-p','tl0102','eta-mom'], aunt:['fr2673-p','tl0102','eta-aunt']},
   {d:'1/4', w:'월', r:'런던 → 사우샘프턴', me:['tl0104a'], mom:['tl0104a-mom','tl0104b'], aunt:['tl0104a-aunt','tl0104b']},
   {d:'1/6', w:'수', r:'런던 · 오페라의 유령 14:30', me:[], mom:['phantom'], aunt:['phantom']},
   {d:'1/10', w:'일', r:'런던 → 인천 (두 분)', me:[], mom:['ke-mom'], aunt:['ke-aunt']}
@@ -1377,6 +1385,23 @@ var D2 = {
     note:'3인 표가 각각 따로 나왔어요. 이름이 인쇄되지 않은 일반 성인 표라, 두 분이 어느 표를 보여주셔도 됩니다(엄마 표는 TTCEFREQNFR).', img:['tickets/trainline-0104a-eunkyung.jpg']}
 };
 Object.keys(D2).forEach(function(k){ DOCS[k]=D2[k]; });
+
+/* 영국 ETA 승인 (GOV.UK 메일 원문 · 여권 끝 4자리만) */
+var ETA = {
+  'eta-mom':{t:'UK ETA · 최혜영 (엄마)', s:'승인번호 2020-0000-6754-6132 · 2028.11.26까지 유효',
+    rows:[['표기 이름','HYE YOUNG CHOI'],['여권 번호','****7763 (끝 4자리)'],
+          ['유효기간','2026.11.26 – 2028.11.26'],['승인일','2026-11-26 (목) 22:16 KST'],
+          ['상태','<b>승인 완료</b> · 영국 여행 가능'],
+          ['출처','GOV.UK 승인 메일 · 최혜영 님이 내 지메일로 전달']],
+    note:'<b>인쇄·제시 불필요</b> — ETA는 여권번호 끝 7763인 여권에 전산으로 연결돼 있어서, 1/2 스탠스테드 입국 심사에서 여권만 내면 자동으로 확인됩니다. 항공사가 물으면 승인번호 <b>2020-0000-6754-6132</b>를 보여 주세요.<br><br><b>원문 — GOV.UK “ETA application approved” (2026-11-26)</b><br>' + 'ETA reference number: 2020-0000-6754-6132<br>Dear HYE YOUNG CHOI,<br>Your ETA application has been approved. You can now travel to the UK.<br>Your ETA is valid until: 26 NOVEMBER 2028.<br>You can travel to the UK as many times as you want until your ETA expires.<br>Do not worry if your full name is not included on this email. It only needs to match your name in the first line of the machine-readable zone (MRZ) on your passport. Your approval may have been automated.<br><br><b>When you travel to the UK</b><br>You only need your passport with the passport number that ends in 7763.<br>You do not need to print or show this confirmation email.<br>You will need to go through border control when you arrive.<br><br><b>If your details change</b><br>Your ETA is linked to your passport that ends in 7763. If you get a new passport, you will need to apply for a new ETA to come to the UK.<br><br><b>What can you do with an ETA</b><br>Your ETA allows you to travel to the UK for 6 months for: tourism, visiting family or friends, business, short-term study (courses up to 6 months), paid permitted engagement (you must do the engagement in the first 30 days of your visit). You can also use an ETA to transit through the UK, or come to the UK for up to 3 months as a creative worker.<br>To come to the UK for any other reason, you will need to apply for a visa.<br><br>Regards,<br>UK Visas and Immigration'},
+  'eta-aunt':{t:'UK ETA · 최은경 (이모)', s:'승인번호 2020-0000-6754-9008 · 2028.11.26까지 유효',
+    rows:[['표기 이름','EUNKYUNG CHOI'],['여권 번호','****2842 (끝 4자리)'],
+          ['유효기간','2026.11.26 – 2028.11.26'],['승인일','2026-11-26 (목) 23:08 KST'],
+          ['상태','<b>승인 완료</b> · 영국 여행 가능'],
+          ['출처','GOV.UK 승인 메일 · 최은경 님이 내 지메일로 전달']],
+    note:'<b>인쇄·제시 불필요</b> — ETA는 여권번호 끝 2842인 여권에 전산으로 연결돼 있어서, 1/2 스탠스테드 입국 심사에서 여권만 내면 자동으로 확인됩니다. 항공사가 물으면 승인번호 <b>2020-0000-6754-9008</b>을 보여 주세요.<br><br><b>원문 — GOV.UK “ETA application approved” (2026-11-26)</b><br>' + 'ETA reference number: 2020-0000-6754-9008<br>Dear EUNKYUNG CHOI,<br>Your ETA application has been approved. You can now travel to the UK.<br>Your ETA is valid until: 26 NOVEMBER 2028.<br>You can travel to the UK as many times as you want until your ETA expires.<br>Do not worry if your full name is not included on this email. It only needs to match your name in the first line of the machine-readable zone (MRZ) on your passport. Your approval may have been automated.<br><br><b>When you travel to the UK</b><br>You only need your passport with the passport number that ends in 2842.<br>You do not need to print or show this confirmation email.<br>You will need to go through border control when you arrive.<br><br><b>If your details change</b><br>Your ETA is linked to your passport that ends in 2842. If you get a new passport, you will need to apply for a new ETA to come to the UK.<br><br><b>What can you do with an ETA</b><br>Your ETA allows you to travel to the UK for 6 months for: tourism, visiting family or friends, business, short-term study (courses up to 6 months), paid permitted engagement (you must do the engagement in the first 30 days of your visit). You can also use an ETA to transit through the UK, or come to the UK for up to 3 months as a creative worker.<br>To come to the UK for any other reason, you will need to apply for a visa.<br><br>Regards,<br>UK Visas and Immigration'}
+};
+Object.keys(ETA).forEach(function(k){ DOCS[k]=ETA[k]; });
 
 /* ---------- 모달 ---------- */
 var lb=document.getElementById('lb'), scroll=document.getElementById('lb-scroll'),

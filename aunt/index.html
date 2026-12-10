@@ -419,6 +419,43 @@
   .gpcard .tkview{margin:8px 12px 11px;width:calc(100% - 24px);border-color:rgba(255,255,255,.55);background:rgba(255,255,255,.12);color:#fff}
   .gpcard .tkview:active{background:rgba(255,255,255,.26)}
 
+  /* ---------- UK ETA card ---------- */
+  .etacard{
+    margin:2px 0 14px;border-radius:15px;overflow:hidden;
+    background:var(--card);border:1px solid var(--line-2);box-shadow:var(--shadow);
+  }
+  .eta-hd{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:6px 12px;background:#3c4a2e;color:#f7f1e5}
+  .eta-kind{font-family:"Barlow Condensed","Pretendard",sans-serif;font-size:.68rem;letter-spacing:.15em;text-transform:uppercase;font-weight:700;opacity:.94}
+  .eta-ok{background:#f7f1e5;color:#3c4a2e;border-radius:999px;padding:2px 9px;font-size:.71rem;font-weight:800;white-space:nowrap}
+  .eta-body{padding:10px 12px 12px}
+  .etacard h4{font-family:"Hahmlet",serif;font-size:1.03rem;line-height:1.25;color:var(--ink)}
+  .eta-ref{font-family:"JetBrains Mono",monospace;font-size:1.17rem;font-weight:700;letter-spacing:.01em;color:var(--terra);margin-top:4px;overflow-wrap:anywhere}
+  .eta-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px 10px;margin-top:8px;padding-top:8px;border-top:2px dashed var(--line-2)}
+  .eta-grid .k{display:block;font-size:.69rem;font-weight:700;letter-spacing:.05em;color:var(--muted);margin-bottom:1px}
+  .eta-grid .v{display:block;font-size:.85rem;font-weight:800;line-height:1.32;color:var(--ink)}
+  .eta-grid .v.mono{font-family:"JetBrains Mono",monospace;font-size:.8rem}
+  .eta-note{margin-top:9px;font-size:.83rem;line-height:1.58;color:var(--ink-soft)}
+  .eta-note b{color:var(--ink)}
+  .eta-fine{margin-top:9px;font-size:.73rem;line-height:1.5;color:var(--muted)}
+  details.eta-orig{margin-top:10px;border-top:2px dashed var(--line-2);padding-top:9px}
+  details.eta-orig>summary{
+    list-style:none;display:flex;align-items:center;justify-content:center;gap:7px;
+    min-height:44px;padding:8px 11px;border-radius:10px;border:1px dashed var(--line-2);
+    background:var(--paper-2);color:var(--terra);font-size:.83rem;font-weight:800;cursor:pointer;
+  }
+  details.eta-orig>summary::-webkit-details-marker{display:none}
+  details.eta-orig>summary::before{content:"📄"}
+  details.eta-orig>summary::after{content:"▾";font-size:.9rem}
+  details.eta-orig[open]>summary{background:var(--terra-soft)}
+  details.eta-orig[open]>summary::after{content:"▴"}
+  .eta-orig-body{margin-top:9px;padding:10px 11px;border-radius:11px;background:var(--paper-2);border:1px solid var(--line)}
+  .eta-orig-body p{margin:0 0 4px;font-size:.79rem;line-height:1.52;color:var(--ink-soft)}
+  .eta-orig-body p:last-child{margin-bottom:0}
+  .eta-orig-body .etl{font-family:"JetBrains Mono",monospace;font-size:.79rem;font-weight:700;color:var(--terra);margin-bottom:6px}
+  .eta-orig-body .lbl{display:block;margin:9px 0 3px;font-family:"Barlow Condensed","Pretendard",sans-serif;font-size:.72rem;letter-spacing:.11em;text-transform:uppercase;font-weight:700;color:var(--olive)}
+  .eta-orig-body ul{margin:0 0 4px;padding-left:1.05em}
+  .eta-orig-body li{font-size:.79rem;line-height:1.45;color:var(--ink-soft);margin-bottom:1px}
+
   /* ---------- day plan ---------- */
   .plan{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
   .plan .day{display:flex;gap:10px;padding:10px 13px;border-bottom:1px dashed var(--line)}
@@ -1358,6 +1395,60 @@
 
     <p class="lede-line">클래펌의 조용한 동네에 8박. 매일 하고 싶은 만큼만 다니고, 저녁은 동네에서 먹는 여유로운 마무리예요.</p>
 
+    <h3 class="sec">영국 입국 · ETA 승인</h3>
+
+    <article class="etacard">
+      <div class="eta-hd">
+        <span class="eta-kind">UK ETA · 승인 완료</span>
+        <span class="eta-ok">2028.11.26까지</span>
+      </div>
+      <div class="eta-body">
+        <h4>🇬🇧 내 ETA 승인번호</h4>
+        <div class="eta-ref">2020-0000-6754-9008</div>
+        <div class="eta-grid">
+          <div><span class="k">이름 (여권 표기)</span><span class="v">EUNKYUNG CHOI</span></div>
+          <div><span class="k">여권 번호 (끝 4자리)</span><span class="v mono">****2842</span></div>
+          <div><span class="k">유효기간</span><span class="v">2026.11.26 – 2028.11.26</span></div>
+          <div><span class="k">승인일</span><span class="v">2026.11.26 (목)</span></div>
+        </div>
+        <p class="eta-note"><b>영국에 들어갈 때는 여권만 내면 돼요.</b> ETA는 여권번호 끝 2842인 여권에 전산으로 연결돼 있어서, 스탠스테드에 내려 국경 심사를 받을 때 여권을 내면 자동으로 확인됩니다. 이 메일을 인쇄하거나 보여 줄 필요는 없지만, 항공사 카운터에서 물어보면 이 승인번호를 보여 주세요.</p>
+        <details class="eta-orig">
+          <summary>승인 안내 원문 보기</summary>
+          <div class="eta-orig-body">
+            <p class="etl">ETA reference number: 2020-0000-6754-9008</p>
+            <p>Dear EUNKYUNG CHOI,</p>
+            <p>Your ETA application has been approved. You can now travel to the UK.</p>
+            <p>Your ETA is valid until: 26 NOVEMBER 2028.</p>
+            <p>You can travel to the UK as many times as you want until your ETA expires.</p>
+            <p>Do not worry if your full name is not included on this email. It only needs to match your name in the first line of the machine-readable zone (MRZ) on your passport. Your approval may have been automated.</p>
+            <span class="lbl">When you travel to the UK</span>
+            <p>You only need your passport with the passport number that ends in 2842.</p>
+            <p>You do not need to print or show this confirmation email.</p>
+            <p>You will need to go through border control when you arrive.</p>
+            <span class="lbl">If your details change</span>
+            <p>Your ETA is linked to your passport that ends in 2842. If you get a new passport, you will need to apply for a new ETA to come to the UK.</p>
+            <span class="lbl">What can you do with an ETA</span>
+            <p>Your ETA allows you to travel to the UK for 6 months for:</p>
+            <ul>
+              <li>tourism</li>
+              <li>visiting family or friends</li>
+              <li>business</li>
+              <li>short-term study (courses up to 6 months)</li>
+              <li>paid permitted engagement (you must do the engagement in the first 30 days of your visit)</li>
+            </ul>
+            <p>You can also use an ETA to:</p>
+            <ul>
+              <li>transit through the UK</li>
+              <li>come to the UK for up to 3 months as a creative worker</li>
+            </ul>
+            <p>To come to the UK for any other reason, you will need to apply for a visa.</p>
+            <p>Regards, UK Visas and Immigration</p>
+          </div>
+        </details>
+        <p class="eta-fine">원문 가운데 “Your ETA is linked to your passport”가 여권 전산 연동 안내예요 — ETA가 여권에 묶여 있어 여권만 내면 되고, 여권을 새로 만들면 ETA를 다시 받아야 합니다. “machine-readable zone (MRZ)”은 여권 첫 면의 기계 판독 영역으로, 이 메일에 영문 이름이 없어도 그 이름과 일치하면 된다는 뜻이에요.</p>
+      </div>
+    </article>
+
     <div class="stay">
       <div class="row"><div class="k">숙소</div><div class="v"><b>Central London – Zone 2 En-suite Room</b> · 전용 욕실, 주방·세탁기 공용</div></div>
       <div class="row"><div class="k">주소</div><div class="v addr">7 Oaklands Place, Lambeth, London SW4 7BY</div></div>
@@ -1478,7 +1569,7 @@
       <div>
         <h3 class="sec">챙기면 좋은 것</h3>
         <ul class="plain">
-          <li><div class="item-name">여권</div><div class="item-desc">영국 입국에는 ETA가 필요해요. 두 분 모두 신청해 둔 메일이 있으니 그 내용을 폰에 저장해 두고, 여권과 함께 챙기세요.</div></li>
+          <li><div class="item-name">여권</div><div class="item-desc">영국 입국에는 ETA가 필요해요 — <b>이미 승인받았어요</b>. 이 책자 <b>런던 탭 맨 위 “영국 입국 · ETA”</b>에 내 ETA 승인번호 (2020-0000-6754-9008)와 여권 끝 4자리(****2842)가 들어 있어요. 여권만 챙기면 되고, 승인 메일은 폰에도 저장해 두세요.</div></li>
           <li><div class="item-name">멀티 어댑터</div><div class="item-desc">이탈리아는 둥근 2핀, 영국은 세모 3핀. 하나로 둘 다 되는 멀티 어댑터면 충분해요.</div></li>
           <li><div class="item-name">장갑·모자·목도리</div><div class="item-desc">알프스와 돌로미테는 서울 한겨울보다 춥습니다. 특히 12/21~26.</div></li>
           <li><div class="item-name">편한 신발</div><div class="item-desc">돌바닥 골목이 많아요. 미끄럽지 않은 신발이 안전합니다.</div></li>
