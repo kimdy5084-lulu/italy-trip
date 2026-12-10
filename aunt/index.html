@@ -224,7 +224,7 @@
   /* ---------- tickets ---------- */
   .tcard{
     position:relative;background:var(--ticket);color:var(--ticket-ink);
-    border-radius:15px;padding:13px 15px;margin-bottom:10px;
+    border-radius:13px;padding:10px 12px;margin-bottom:8px;
     box-shadow:0 14px 30px -24px rgba(0,0,0,.7);
   }
   .tcard::before,.tcard::after{
@@ -235,26 +235,27 @@
   .tcard::after{right:-9px}
   .tcard .tk-top{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
   .tcard .tk-kind{
-    font-family:"Barlow Condensed","Pretendard",sans-serif;font-size:.72rem;
+    font-family:"Barlow Condensed","Pretendard",sans-serif;font-size:.66rem;
     letter-spacing:.18em;text-transform:uppercase;color:var(--ticket-muted);
   }
-  .tcard .tk-code{font-family:"JetBrains Mono",monospace;font-size:.78rem;color:var(--ticket-muted)}
-  .flight{display:flex;align-items:center;gap:8px;margin:.5rem 0 .1rem;flex-wrap:wrap}
+  .tcard .tk-code{font-family:"JetBrains Mono",monospace;font-size:.72rem;color:var(--ticket-muted)}
+  .flight{display:flex;align-items:center;gap:8px;margin:.35rem 0 .1rem;flex-wrap:wrap}
   .pt{flex:0 0 auto}
-  .pt .t{font-family:"Bodoni Moda",serif;font-size:1.28rem;line-height:1.05}
-  .pt .c{font-size:.78rem;color:var(--ticket-muted);letter-spacing:.06em}
+  .pt .t{font-family:"Bodoni Moda",serif;font-size:1.1rem;line-height:1.05}
+  .pt .c{font-size:.72rem;color:var(--ticket-muted);letter-spacing:.06em}
   .arrow{flex:1 1 30px;min-width:26px;color:var(--ticket-muted);text-align:center;font-size:.84rem}
   .tk-line{
-    margin-top:9px;padding-top:8px;
+    margin-top:6px;padding-top:6px;
     border-top:1px dashed rgba(130,120,103,.5);
-    display:grid;grid-template-columns:1fr 1fr;gap:6px 11px;font-size:.82rem;
+    display:grid;grid-template-columns:1fr 1fr;gap:4px 10px;font-size:.76rem;
   }
-  .tk-line .lab{color:var(--ticket-muted);font-size:.78rem;display:block;letter-spacing:.04em}
+  .tk-line .lab{color:var(--ticket-muted);font-size:.7rem;display:block;letter-spacing:.04em}
   .tk-line .val{font-weight:600}
   .mono{font-family:"JetBrains Mono",monospace;letter-spacing:.02em}
   .tcard .tn{
-    margin-top:8px;font-size:.8rem;color:var(--ticket-muted);
+    margin-top:6px;font-size:.74rem;line-height:1.42;color:var(--ticket-muted);
   }
+  .tcard .tn b{color:var(--ticket-ink)}
 
   .trlist{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
   .tr{display:flex;gap:10px;padding:10px 13px;border-bottom:1px dashed var(--line)}
@@ -283,46 +284,46 @@
   .bp{
     position:relative;
     background:var(--ticket);color:var(--ticket-ink);
-    border-radius:18px;margin:0 0 13px;overflow:hidden;
+    border-radius:15px;margin:0 0 10px;overflow:hidden;
     box-shadow:0 18px 36px -28px rgba(0,0,0,.85);
   }
   .bp-hd{
     display:flex;align-items:center;justify-content:space-between;gap:10px;
-    padding:8px 15px;background:var(--terra);color:var(--on-terra);
+    padding:5px 12px;background:var(--terra);color:var(--on-terra);
   }
-  .bp-hd .bp-date{font-size:.96rem;font-weight:800;letter-spacing:-.01em}
-  .bp-hd .bp-no{font-family:"JetBrains Mono",monospace;font-size:1.02rem;font-weight:700;letter-spacing:.03em}
-  .bp-body{padding:11px 15px 2px}
-  .bp-end .bp-port{font-size:.98rem;font-weight:700;color:var(--bp-muted);letter-spacing:.01em}
+  .bp-hd .bp-date{font-size:.84rem;font-weight:800;letter-spacing:-.01em}
+  .bp-hd .bp-no{font-family:"JetBrains Mono",monospace;font-size:.9rem;font-weight:700;letter-spacing:.03em}
+  .bp-body{padding:8px 12px 0}
+  .bp-end .bp-port{font-size:.86rem;font-weight:700;color:var(--bp-muted);letter-spacing:.01em}
   .bp-end .bp-term{
-    display:inline-block;margin:4px 0 2px;
-    font-size:1.15rem;font-weight:900;letter-spacing:.01em;line-height:1.2;
-    padding:3px 10px;border-radius:9px;
+    display:inline-block;margin:3px 0 1px;
+    font-size:.95rem;font-weight:900;letter-spacing:.01em;line-height:1.18;
+    padding:2px 8px;border-radius:7px;
     background:var(--bp-badge-bg);color:var(--bp-badge-ink);
   }
   .bp-end .bp-time{
-    display:block;font-size:2.45rem;line-height:1.04;font-weight:800;
-    letter-spacing:-.03em;font-variant-numeric:tabular-nums;margin-top:4px;
+    display:block;font-size:1.95rem;line-height:.98;font-weight:800;
+    letter-spacing:-.03em;font-variant-numeric:tabular-nums;margin-top:1px;
   }
   .bp-connect{
-    display:flex;align-items:center;gap:8px;margin:8px 0;
-    color:var(--bp-muted);font-size:.88rem;font-weight:600;
+    display:flex;align-items:center;gap:6px;margin:5px 0;
+    color:var(--bp-muted);font-size:.78rem;font-weight:600;
   }
   .bp-connect::before,.bp-connect::after{content:"";height:1px;flex:1 1 auto;background:currentColor;opacity:.35}
-  .bp-connect .ico{font-size:1rem;line-height:1}
+  .bp-connect .ico{font-size:.86rem;line-height:1}
   .bp-foot{
-    display:grid;grid-template-columns:1fr 1fr;gap:8px 12px;
-    padding:10px 15px;border-top:2px dashed var(--bp-line);
+    display:grid;grid-template-columns:1fr 1fr;gap:5px 10px;
+    padding:7px 12px;border-top:2px dashed var(--bp-line);
   }
-  .bp-foot .k{display:block;font-size:.8rem;font-weight:700;letter-spacing:.06em;color:var(--bp-muted);margin-bottom:2px}
-  .bp-foot .v{display:block;font-size:1.05rem;font-weight:800;letter-spacing:.02em;line-height:1.22;overflow-wrap:anywhere}
-  .bp-foot .v.mono{font-family:"JetBrains Mono",monospace;font-size:1.02rem;letter-spacing:.04em}
+  .bp-foot .k{display:block;font-size:.7rem;font-weight:700;letter-spacing:.06em;color:var(--bp-muted);margin-bottom:0}
+  .bp-foot .v{display:block;font-size:.9rem;font-weight:800;letter-spacing:.02em;line-height:1.2;overflow-wrap:anywhere}
+  .bp-foot .v.mono{font-family:"JetBrains Mono",monospace;font-size:.88rem;letter-spacing:.04em}
   .bp-sub{
-    padding:0 15px 11px;font-size:.84rem;line-height:1.5;color:var(--bp-muted);
+    padding:0 12px 8px;font-size:.78rem;line-height:1.42;color:var(--bp-muted);
   }
   .bp-sub b{color:var(--ticket-ink)}
   @media (min-width:640px){
-    .bp-body{display:grid;grid-template-columns:1fr auto 1fr;gap:0 14px;align-items:center;padding:13px 17px 6px}
+    .bp-body{display:grid;grid-template-columns:1fr auto 1fr;gap:0 14px;align-items:center;padding:9px 14px 3px}
     .bp-connect{flex-direction:column;margin:0;gap:6px;min-width:96px;text-align:center}
     .bp-connect::before,.bp-connect::after{width:100%;height:1px;flex:0 0 auto}
     .bp-end:last-child{text-align:right}
@@ -368,10 +369,10 @@
   /* ---------- original ticket buttons ---------- */
   .tkview{
     display:flex;align-items:center;justify-content:center;gap:8px;width:100%;
-    margin-top:9px;padding:9px 13px;border-radius:11px;
+    margin-top:6px;padding:8px 11px;min-height:44px;border-radius:10px;
     border:1px dashed rgba(246,239,225,.42);
     background:rgba(255,255,255,.07);color:var(--ticket-ink);
-    font:inherit;font-size:.9rem;font-weight:700;letter-spacing:.01em;cursor:pointer;
+    font:inherit;font-size:.82rem;font-weight:700;letter-spacing:.01em;cursor:pointer;
   }
   .tkview:active{background:rgba(255,255,255,.18)}
   .bp .tkview{border-color:var(--bp-line);background:transparent}
@@ -387,12 +388,12 @@
     background:linear-gradient(145deg,#0f5132,#177245 62%,#1f8a52);
     color:#f4fff8;box-shadow:0 16px 34px -26px rgba(15,81,50,.9);
   }
-  .gp-top{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 15px 0}
+  .gp-top{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 12px 0}
   .gp-badge{font-family:"Barlow Condensed",sans-serif;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;opacity:.92}
   .gp-free{background:#f4fff8;color:#0f5132;border-radius:999px;padding:2px 8px;font-size:.72rem;font-weight:800;white-space:nowrap}
-  .gpcard h4{font-size:1.15rem;margin:4px 15px 3px;color:#fff}
-  .gpcard p{margin:0 15px;font-size:.87rem;line-height:1.55;color:#dcf3e5}
-  .gpcard .tkview{margin:10px 15px 13px;width:calc(100% - 30px);border-color:rgba(255,255,255,.55);background:rgba(255,255,255,.12);color:#fff}
+  .gpcard h4{font-size:1rem;margin:3px 12px 2px;color:#fff}
+  .gpcard p{margin:0 12px;font-size:.79rem;line-height:1.45;color:#dcf3e5}
+  .gpcard .tkview{margin:8px 12px 11px;width:calc(100% - 24px);border-color:rgba(255,255,255,.55);background:rgba(255,255,255,.12);color:#fff}
   .gpcard .tkview:active{background:rgba(255,255,255,.26)}
 
   /* ---------- day plan ---------- */
@@ -417,39 +418,39 @@
   /* ---------- show / theatre card ---------- */
   .show{
     background:var(--ticket);color:var(--ticket-ink);
-    border-radius:18px;margin:0 0 13px;overflow:hidden;
+    border-radius:15px;margin:0 0 10px;overflow:hidden;
     box-shadow:0 18px 36px -28px rgba(0,0,0,.85);
   }
-  .show-hd{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 15px;background:var(--gold);color:#241b08}
-  .show-kind{font-family:"Barlow Condensed","Pretendard",sans-serif;font-size:.72rem;letter-spacing:.15em;text-transform:uppercase;font-weight:700}
-  .show-hd .show-date{font-family:"Barlow Condensed","Pretendard",sans-serif;font-size:1rem;font-weight:800;letter-spacing:.02em}
-  .show-body{padding:12px 15px 13px}
-  .show h4{font-family:"Hahmlet",serif;font-size:1.28rem;line-height:1.2;color:var(--ticket-ink)}
-  .show-en{font-family:"Bodoni Moda",serif;font-style:italic;font-size:.88rem;color:var(--ticket-muted);margin-top:2px}
-  .show-time{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:10px 0 0}
-  .show-time b{font-family:"Bodoni Moda",serif;font-size:2rem;line-height:1;letter-spacing:-.02em}
-  .show-time span{font-size:.88rem;line-height:1.45;color:var(--ticket-muted)}
+  .show-hd{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:5px 12px;background:var(--gold);color:#241b08}
+  .show-kind{font-family:"Barlow Condensed","Pretendard",sans-serif;font-size:.66rem;letter-spacing:.15em;text-transform:uppercase;font-weight:700}
+  .show-hd .show-date{font-family:"Barlow Condensed","Pretendard",sans-serif;font-size:.88rem;font-weight:800;letter-spacing:.02em}
+  .show-body{padding:9px 12px 10px}
+  .show h4{font-family:"Hahmlet",serif;font-size:1.12rem;line-height:1.2;color:var(--ticket-ink)}
+  .show-en{font-family:"Bodoni Moda",serif;font-style:italic;font-size:.8rem;color:var(--ticket-muted);margin-top:2px}
+  .show-time{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:7px 0 0}
+  .show-time b{font-family:"Bodoni Moda",serif;font-size:1.62rem;line-height:1;letter-spacing:-.02em}
+  .show-time span{font-size:.78rem;line-height:1.42;color:var(--ticket-muted)}
   .show-time span b{font-family:inherit;font-size:inherit;color:var(--ticket-ink);font-weight:800}
-  .show-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px 11px;margin-top:10px;padding-top:10px;border-top:2px dashed var(--bp-line)}
-  .show-grid .k{display:block;font-size:.8rem;font-weight:700;letter-spacing:.06em;color:var(--ticket-muted);margin-bottom:2px}
-  .show-grid .v{display:block;font-size:.98rem;font-weight:800;line-height:1.3}
-  .show-grid .v.mono{font-family:"JetBrains Mono",monospace;font-size:.9rem;letter-spacing:.02em;overflow-wrap:anywhere}
-  .show-note{margin-top:10px;font-size:.88rem;line-height:1.55;color:var(--ticket-muted)}
+  .show-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px 10px;margin-top:7px;padding-top:7px;border-top:2px dashed var(--bp-line)}
+  .show-grid .k{display:block;font-size:.7rem;font-weight:700;letter-spacing:.06em;color:var(--ticket-muted);margin-bottom:1px}
+  .show-grid .v{display:block;font-size:.88rem;font-weight:800;line-height:1.28}
+  .show-grid .v.mono{font-family:"JetBrains Mono",monospace;font-size:.8rem;letter-spacing:.02em;overflow-wrap:anywhere}
+  .show-note{margin-top:7px;font-size:.79rem;line-height:1.45;color:var(--ticket-muted)}
   .show-note b{color:var(--ticket-ink)}
-  .show-fine{margin-top:7px;font-size:.8rem;line-height:1.5;color:var(--ticket-muted)}
+  .show-fine{margin-top:5px;font-size:.73rem;line-height:1.42;color:var(--ticket-muted)}
   .qrbtn{
     display:flex;align-items:center;justify-content:center;gap:8px;width:100%;
-    margin-top:8px;padding:11px 12px;min-height:50px;border-radius:12px;
+    margin-top:6px;padding:9px 11px;min-height:46px;border-radius:11px;
     border:2px solid var(--gold);background:transparent;color:var(--ticket-ink);
-    font:inherit;font-size:.95rem;font-weight:800;cursor:pointer;
+    font:inherit;font-size:.86rem;font-weight:800;cursor:pointer;
   }
   .qrbtn:active{background:rgba(255,255,255,.14)}
   .qrbtn.primary{background:var(--gold);border-color:var(--gold);color:#241b08}
   .maplink{
     display:flex;align-items:center;justify-content:center;gap:8px;
-    min-height:48px;margin-top:8px;padding:8px 12px;border-radius:12px;
+    min-height:44px;margin-top:6px;padding:7px 10px;border-radius:11px;
     border:1px dashed var(--bp-line);color:var(--ticket-ink);
-    font-weight:700;font-size:.9rem;text-decoration:none;text-align:center;
+    font-weight:700;font-size:.82rem;text-decoration:none;text-align:center;
   }
   .steps{margin-top:12px;padding-top:9px;border-top:2px dashed var(--bp-line)}
   .step{display:flex;gap:9px;padding:7px 0}
@@ -463,6 +464,46 @@
   .step .st b{font-weight:800}
   .step .st span{color:var(--ticket-muted)}
 
+  /* ---------- ticket time list (new) ---------- */
+  .tkhint{font-size:.8rem;line-height:1.5;color:var(--muted);margin:2px 0 12px}
+  .tkhint b{color:var(--ink-soft)}
+  .bigsec{
+    font-family:"Hahmlet","Pretendard",serif;font-size:1.08rem;font-weight:700;
+    color:var(--ink);margin:1.9rem 0 .35rem;display:flex;align-items:center;gap:8px;
+    line-height:1.3;
+  }
+  .alltk{
+    background:var(--card);border:1px solid var(--line-2);border-radius:14px;
+    overflow:hidden;box-shadow:var(--shadow);margin-top:2px;
+  }
+  .al{
+    display:flex;align-items:center;gap:9px;width:100%;text-align:left;
+    appearance:none;font:inherit;color:inherit;background:transparent;
+    border:0;border-bottom:1px dashed var(--line);
+    padding:8px 10px 8px 11px;min-height:48px;cursor:pointer;
+  }
+  .al:last-child{border-bottom:0}
+  .al:active{background:var(--terra-soft)}
+  .al-w{flex:0 0 60px;display:flex;flex-direction:column;line-height:1.12}
+  .al-w b{
+    font-family:"Barlow Condensed","Pretendard",sans-serif;font-size:.86rem;
+    font-weight:700;color:var(--terra);letter-spacing:.02em;
+  }
+  .al-w i{
+    font-style:normal;font-family:"JetBrains Mono",monospace;font-size:.74rem;
+    font-weight:700;color:var(--ink-soft);letter-spacing:-.01em;margin-top:1px;
+  }
+  .al-b{flex:1 1 auto;min-width:0}
+  .al-t{display:block;font-size:.86rem;font-weight:700;line-height:1.3}
+  .al-m{display:block;font-size:.72rem;color:var(--muted);line-height:1.38;margin-top:1px}
+  .al-go{
+    flex:0 0 auto;border:1px solid var(--line-2);border-radius:999px;
+    padding:5px 9px;font-size:.7rem;font-weight:800;color:var(--terra);
+    background:var(--paper-2);white-space:nowrap;
+  }
+  .al-static{cursor:default}
+  .al-static:active{background:transparent}
+  .al-static .al-go{color:var(--muted);border-style:dashed;background:transparent}
 </style>
 </head>
 <body>
@@ -506,34 +547,14 @@
   <section class="panel" role="tabpanel" id="p-0" aria-labelledby="tb-0">
     <div class="chapter"><span class="num">✦</span><h2>내 표 한눈에</h2></div>
     <p class="when"><b>최은경</b> 님 표만 모았어요 · 이 화면을 그대로 보여주시면 됩니다</p>
+    <p class="tkhint">위에서부터 <b>날짜·시각 순서</b>대로 놓았어요. 맨 아래 <b>📅 시간순 전체 티켓 한눈에</b>에서도 한 번에 찾아 누를 수 있어요.</p>
 
-    <h3 class="sec">공연 표 · 런던</h3>
+    <h3 class="sec">표 · 예약 시간순</h3>
 
-    <article class="show">
-      <div class="show-hd"><span class="show-kind">뮤지컬 · 확정</span><span class="show-date">1월 6일 (수) 오후</span></div>
-      <div class="show-body">
-        <h4>🎭 오페라의 유령</h4>
-        <p class="show-en">The Phantom of the Opera · His Majesty's Theatre</p>
-        <div class="show-time"><b>14:30</b><span>시작 · 약 2시간 30분<br><b>17:00</b>쯤 끝나요</span></div>
-        <div class="show-grid">
-          <div><span class="k">도착</span><span class="v"><b>13:50</b>까지</span></div>
-          <div><span class="k">좌석</span><span class="v">그랜드 서클 <b>J19 · J20</b></span></div>
-          <div><span class="k">극장</span><span class="v">His Majesty's Theatre</span></div>
-          <div><span class="k">예약번호</span><span class="v mono">26344B-6FYNQ6YHXP</span></div>
-        </div>
-        <p class="show-note">들어갈 때 <b>휴대폰 화면의 QR</b>을 스캔해요. 종이로 프린트하지 않아도 됩니다. 아래 버튼을 누르면 QR이 <b>화면 가득 크게</b> 열려요.</p>
-        <button class="qrbtn primary" data-img="tickets/phantom-j20.png" data-label="오페라의 유령 티켓 · Grand Circle J20">🎫 내 표 QR 열기</button>
-        <button class="qrbtn" data-img="tickets/phantom-j19.png" data-label="오페라의 유령 티켓 · Grand Circle J19">🎫 어머니 표 QR 열기 (함께 계실 때)</button>
-        <p class="show-fine">J19·J20은 나란히 붙은 두 자리예요. 어느 표를 먼저 보여주셔도 되고, 두 분이 함께 가시면 한 장씩 보여주세요. 예약은 동영이 이름으로 되어 있어요.</p>
-        <a class="maplink" href="https://www.google.com/maps/search/?api=1&query=His+Majesty%27s+Theatre%2C+57+Haymarket%2C+London+SW1Y+4QL" target="_blank" rel="noopener">📍 극장 위치 지도에서 보기</a>
-      </div>
-    </article>
-
-    <h3 class="sec">비행기</h3>
-
+    <!-- 12/19 인천 → 밀라노 -->
     <article class="bp" data-dt="2026-12-19T12:15:00">
       <div class="bp-hd">
-        <span class="bp-date">12월 19일 토요일</span>
+        <span class="bp-date">12월 19일 (토)</span>
         <span class="bp-no">KE 927</span>
       </div>
       <div class="bp-body">
@@ -554,69 +575,59 @@
         <div><span class="k">위탁 수하물</span><span class="v">1개</span></div>
       </div>
       <div class="bp-sub">대한항공 · 항공권 1802253249143 · 좌석은 체크인할 때 정해져요<br><b>09:45까지 인천공항 T2에 도착</b>하세요</div>
-
       <button class="tkview" data-img="tickets/ke.png" data-label="대한항공 e-티켓 원본 (KE 927 · KE 910)">원본 티켓 보기</button>
     </article>
 
-    <article class="bp" data-dt="2027-01-02T10:25:00">
-      <div class="bp-hd">
-        <span class="bp-date">1월 2일 토요일</span>
-        <span class="bp-no">FR 2673</span>
+    <!-- 12/20 밀라노 → 티라노 (현장 발권) -->
+    <article class="tcard" data-dt="2026-12-20T15:19:00">
+      <div class="tk-top"><span class="tk-kind">기차 · 현장 발권</span><span class="tk-code">12/20 (일)</span></div>
+      <div class="flight">
+        <div class="pt"><div class="t">밀라노 중앙역</div><div class="c">15:19</div></div>
+        <div class="arrow">🚆</div>
+        <div class="pt"><div class="t">티라노</div><div class="c">17:52</div></div>
       </div>
-      <div class="bp-body">
-        <div class="bp-end">
-          <div class="bp-port">로마 참피노</div>
-          <div class="bp-term">출발</div>
-          <div class="bp-time">10:25</div>
-        </div>
-        <div class="bp-connect"><span class="ico">✈</span><span>1시간 40분</span></div>
-        <div class="bp-end">
-          <div class="bp-port">런던 스탠스테드</div>
-          <div class="bp-term">도착</div>
-          <div class="bp-time">12:05</div>
-        </div>
+      <div class="tk-line">
+        <div><span class="lab">걸리는 시간</span><span class="val">직통 2시간 33분</span></div>
+        <div><span class="lab">표</span><span class="val">역에서 사요</span></div>
       </div>
-      <div class="bp-foot">
-        <div><span class="k">예약번호</span><span class="v mono">A2Q8FM</span></div>
-        <div><span class="k">좌석</span><span class="v">22B</span></div>
-      </div>
-      <div class="bp-sub">라이언에어 · 위탁 20kg 1개 · 기내 작은 가방 1개 · <b>탑승권은 라이언에어 앱에서만</b> 나와요<br><b>08:20까지 참피노 공항에 도착</b>하세요</div>
-
-      <button class="tkview" data-img="tickets/fr2673.png" data-label="라이언에어 예약 확인 원본 (FR 2673)">원본 티켓 보기</button>
+      <div class="tn">다음 기차는 16:19 → 18:52예요. 티라노 열쇠는 <b>20:00까지</b> 받아야 해요.</div>
     </article>
 
-    <article class="bp" data-dt="2027-01-10T17:40:00">
-      <div class="bp-hd">
-        <span class="bp-date">1월 10일 일요일</span>
-        <span class="bp-no">KE 910</span>
+    <!-- 12/21 베르니나 왕복 -->
+    <article class="tcard" data-dt="2026-12-21T00:00:00">
+      <div class="tk-top"><span class="tk-kind">기차 · 날짜 지정 왕복</span><span class="tk-code">12/21 (월) 하루</span></div>
+      <div class="flight">
+        <div class="pt"><div class="t">티라노</div><div class="c">왕복</div></div>
+        <div class="arrow">🚞</div>
+        <div class="pt"><div class="t">생모리츠</div><div class="c">스위스</div></div>
       </div>
-      <div class="bp-body">
-        <div class="bp-end">
-          <div class="bp-port">런던 히드로</div>
-          <div class="bp-term">T4 출발</div>
-          <div class="bp-time">17:40</div>
-        </div>
-        <div class="bp-connect"><span class="ico">✈</span><span>12시간 30분 · 다음 날 도착</span></div>
-        <div class="bp-end">
-          <div class="bp-port">인천공항 (1월 11일 월요일)</div>
-          <div class="bp-term">T2 도착</div>
-          <div class="bp-time">15:10</div>
-        </div>
+      <div class="tk-line">
+        <div><span class="lab">인원</span><span class="val">3명 왕복</span></div>
+        <div><span class="lab">유효</span><span class="val">12/21 하루</span></div>
       </div>
-      <div class="bp-foot">
-        <div><span class="k">예약번호</span><span class="v mono">FKAVXZ</span></div>
-        <div><span class="k">위탁 수하물</span><span class="v">1개</span></div>
-      </div>
-      <div class="bp-sub">대한항공 · 항공권 1802253249143 · <b>14:30까지 T4에 도착</b>하세요</div>
-
-      <button class="tkview" data-img="tickets/ke.png" data-label="대한항공 e-티켓 원본 (KE 927 · KE 910)">원본 티켓 보기</button>
+      <div class="tn">하루 동안 아무 기차나 타도 돼요 — 역에서 시간을 확인하세요. 국경을 넘으니 <b>여권 실물</b>을 챙기세요.</div>
+      <button class="tkview" data-img="tickets/rhb.png" data-label="베르니나 왕복 원본 (3명)">원본 티켓 보기</button>
     </article>
 
-    <h3 class="sec">기차</h3>
+    <!-- 12/22 06:10 티라노 → 밀라노 (현장 발권) -->
+    <article class="tcard" data-dt="2026-12-22T06:10:00">
+      <div class="tk-top"><span class="tk-kind">기차 · 현장 발권</span><span class="tk-code">12/22 (화) 첫차</span></div>
+      <div class="flight">
+        <div class="pt"><div class="t">티라노</div><div class="c">06:10</div></div>
+        <div class="arrow">🚆</div>
+        <div class="pt"><div class="t">밀라노 중앙역</div><div class="c">08:41</div></div>
+      </div>
+      <div class="tk-line">
+        <div><span class="lab">표</span><span class="val">역에서 사요</span></div>
+        <div><span class="lab">숙소 출발</span><span class="val">05:50</span></div>
+      </div>
+      <div class="tn">밀라노에 내려서 <b>10:04 EC 41</b>로 갈아타요.</div>
+    </article>
 
+    <!-- 12/22 EC 41 + RV 3758 -->
     <article class="bp" data-dt="2026-12-22T10:04:00">
       <div class="bp-hd">
-        <span class="bp-date">12월 22일 화요일</span>
+        <span class="bp-date">12월 22일 (화)</span>
         <span class="bp-no">EC 41</span>
       </div>
       <div class="bp-body">
@@ -637,13 +648,21 @@
         <div><span class="k">자리</span><span class="v">5호차 34번</span></div>
       </div>
       <div class="bp-sub">이어서 <b>11:50 베로나 → 폰테 가르데나</b> 기차(자유석)로 갈아타요</div>
-
       <button class="tkview" data-img="tickets/tt-ec41.png" data-label="트레니탈리아 원본 (EC 41 + RV 3758)">원본 티켓 보기</button>
     </article>
 
-    <article class="bp" data-dt="2026-12-26T13:00:00">
+    <!-- 돌로미테 무료 버스 패스 (12/22~26) -->
+    <article class="gpcard" data-dt="2026-12-22T14:00:00">
+      <div class="gp-top"><span class="gp-badge">Südtirol · Val Gardena</span><span class="gp-free">숙박 기간 무료</span></div>
+      <h4>🚌 돌로미테 무료 버스 패스</h4>
+      <p>12/22~12/26 오르티세이에 머무는 동안 남티롤 시내버스·기차와 발 가르데나 스키버스가 무료예요. 버스에 탈 때 기사에게 이 QR을 보여주세요.</p>
+      <button class="tkview" data-img="tickets/guestpass.png" data-label="발 가르데나 게스트 패스 QR">무료 버스 패스 QR 열기</button>
+    </article>
+
+    <!-- 12/26 볼차노 → 베로나 → 메스트레 -->
+    <article class="bp" data-dt="2026-12-26T10:31:00">
       <div class="bp-hd">
-        <span class="bp-date">12월 26일 토요일</span>
+        <span class="bp-date">12월 26일 (토)</span>
         <span class="bp-no">FR 9723</span>
       </div>
       <div class="bp-body">
@@ -664,13 +683,13 @@
         <div><span class="k">자리</span><span class="v">5호차 6B</span></div>
       </div>
       <div class="bp-sub">그 전에 <b>볼차노 10:31 → 베로나 12:19</b> 기차를 타고 와요</div>
-
       <button class="tkview" data-img="tickets/tt-fr9723.png" data-label="트레니탈리아 원본 (R 16039 + FR 9723)">원본 티켓 보기</button>
     </article>
 
+    <!-- 12/29 메스트레 → 피렌체 -->
     <article class="bp" data-dt="2026-12-29T05:38:00">
       <div class="bp-hd">
-        <span class="bp-date">12월 29일 화요일</span>
+        <span class="bp-date">12월 29일 (화)</span>
         <span class="bp-no">FR 9401</span>
       </div>
       <div class="bp-body">
@@ -691,13 +710,13 @@
         <div><span class="k">자리</span><span class="v">9호차 9C</span></div>
       </div>
       <div class="bp-sub"><b>새벽 기차예요 — 05:10에 숙소를 나서세요</b></div>
-
       <button class="tkview" data-img="tickets/tt-fr9401.png" data-label="트레니탈리아 원본 (FR 9401)">원본 티켓 보기</button>
     </article>
 
+    <!-- 12/31 피렌체 → 로마 -->
     <article class="bp" data-dt="2026-12-31T07:05:00">
       <div class="bp-hd">
-        <span class="bp-date">12월 31일 목요일</span>
+        <span class="bp-date">12월 31일 (목)</span>
         <span class="bp-no">FR 9591</span>
       </div>
       <div class="bp-body">
@@ -718,26 +737,130 @@
         <div><span class="k">자리</span><span class="v">6호차 10C</span></div>
       </div>
       <div class="bp-sub"><b>06:40에 숙소를 나서면 넉넉해요</b></div>
-
       <button class="tkview" data-img="tickets/tt-fr9591.png" data-label="트레니탈리아 원본 (FR 9591)">원본 티켓 보기</button>
     </article>
 
-    <h3 class="sec">그 밖의 기차표</h3>
-    <div class="trlist">
-      <div class="tr"><div class="d">12/21<br>월</div><div class="b"><div class="leg">티라노 ↔ 생모리츠 왕복 · 3명</div><div class="meta">날짜가 정해진 표 · 역에서 시간 확인 (베르니나선)</div><button class="mini-view" data-img="tickets/rhb.png" data-label="베르니나 왕복 원본 (3명)">원본 보기</button></div></div>
-      <div class="tr"><div class="d">12/22<br>화</div><div class="b"><div class="leg">베로나 11:50 → 폰테 가르데나 13:47</div><div class="meta">RV 3758 · 자유석 (표는 핸드폰에)</div><button class="mini-view" data-img="tickets/tt-ec41.png" data-label="RV 3758 원본">원본 보기</button></div></div>
-      <div class="tr"><div class="d">12/26<br>토</div><div class="b"><div class="leg">볼차노 10:31 → 베로나 12:19</div><div class="meta">R 16039 · 자유석 (표는 핸드폰에)</div><button class="mini-view" data-img="tickets/tt-fr9723.png" data-label="R 16039 원본">원본 보기</button></div></div>
-      <div class="tr"><div class="d">1/2<br>토</div><div class="b"><div class="leg">스탠스테드 13:11 → 토트넘 헤일 13:45</div><div class="meta">오프피크 데이 단일권 · 3명 · 마운트피쳇에 서는 열차</div><button class="mini-view" data-img="tickets/tl-0102.png" data-label="트레인라인 1/2 원본">원본 보기</button></div></div>
-      <div class="tr"><div class="d">1/4<br>월</div><div class="b"><div class="leg">클래펌 정션 09:12 → 사우스햄프턴 10:22</div><div class="meta">지정 열차 · 3명</div><button class="mini-view" data-img="tickets/tl-0104a.png" data-label="트레인라인 1/4 가는 표">원본 보기</button></div></div>
-      <div class="tr"><div class="d">1/4<br>월</div><div class="b"><div class="leg">사우스햄프턴 21:00 → 클래펌 정션 22:15</div><div class="meta">지정 열차 · 두 분만 (동영은 사우스햄프턴에)</div><button class="mini-view" data-img="tickets/tl-0104b.png" data-label="트레인라인 1/4 오는 표">원본 보기</button></div></div>
-    </div>
+    <!-- 1/2 로마 → 런던 -->
+    <article class="bp" data-dt="2027-01-02T10:25:00">
+      <div class="bp-hd">
+        <span class="bp-date">1월 2일 (토)</span>
+        <span class="bp-no">FR 2673</span>
+      </div>
+      <div class="bp-body">
+        <div class="bp-end">
+          <div class="bp-port">로마 참피노</div>
+          <div class="bp-term">출발</div>
+          <div class="bp-time">10:25</div>
+        </div>
+        <div class="bp-connect"><span class="ico">✈</span><span>1시간 40분</span></div>
+        <div class="bp-end">
+          <div class="bp-port">런던 스탠스테드</div>
+          <div class="bp-term">도착</div>
+          <div class="bp-time">12:05</div>
+        </div>
+      </div>
+      <div class="bp-foot">
+        <div><span class="k">예약번호</span><span class="v mono">A2Q8FM</span></div>
+        <div><span class="k">좌석</span><span class="v">22B</span></div>
+      </div>
+      <div class="bp-sub">라이언에어 · 위탁 20kg 1개 · 기내 작은 가방 1개 · <b>탑승권은 라이언에어 앱에서만</b> 나와요<br><b>08:20까지 참피노 공항에 도착</b>하세요</div>
+      <button class="tkview" data-img="tickets/fr2673.png" data-label="라이언에어 예약 확인 원본 (FR 2673)">원본 티켓 보기</button>
+    </article>
 
-    <h3 class="sec">돌로미테 무료 버스 패스</h3>
-    <article class="gpcard">
-      <div class="gp-top"><span class="gp-badge">Südtirol · Val Gardena</span><span class="gp-free">숙박 기간 무료</span></div>
-      <h4>🚌 돌로미테 무료 버스 패스</h4>
-      <p>12/22~12/26 오르티세이에 머무는 동안 남티롤 시내버스·기차와 발 가르데나 스키버스가 무료예요. 버스에 탈 때 기사에게 이 QR을 보여주세요.</p>
-      <button class="tkview" data-img="tickets/guestpass.png" data-label="발 가르데나 게스트 패스 QR">무료 버스 패스 QR 열기</button>
+    <!-- 1/2 스탠스테드 → 토트넘 헤일 -->
+    <article class="tcard" data-dt="2027-01-02T13:11:00">
+      <div class="tk-top"><span class="tk-kind">기차 · 오프피크 데이</span><span class="tk-code">1/2 (토)</span></div>
+      <div class="flight">
+        <div class="pt"><div class="t">스탠스테드</div><div class="c">13:11</div></div>
+        <div class="arrow">🚆</div>
+        <div class="pt"><div class="t">토트넘 헤일</div><div class="c">13:45</div></div>
+      </div>
+      <div class="tk-line">
+        <div><span class="lab">인원</span><span class="val">3명</span></div>
+        <div><span class="lab">갈아타는 곳</span><span class="val">마운트피쳇</span></div>
+      </div>
+      <div class="tn"><b>마운트피쳇에 서는 열차</b>여야 해요 — 13:11 · 14:11 · 15:11 중에 타면 됩니다.</div>
+      <button class="tkview" data-img="tickets/tl-0102.png" data-label="트레인라인 1/2 원본 (스탠스테드 → 토트넘 헤일)">원본 티켓 보기</button>
+    </article>
+
+    <!-- 1/4 클래펌 → 사우샘프턴 -->
+    <article class="tcard" data-dt="2027-01-04T09:12:00">
+      <div class="tk-top"><span class="tk-kind">기차 · 지정 열차</span><span class="tk-code">1/4 (월)</span></div>
+      <div class="flight">
+        <div class="pt"><div class="t">클래펌 정션</div><div class="c">09:12</div></div>
+        <div class="arrow">🚆</div>
+        <div class="pt"><div class="t">사우샘프턴</div><div class="c">10:22</div></div>
+      </div>
+      <div class="tk-line">
+        <div><span class="lab">인원</span><span class="val">3명</span></div>
+        <div><span class="lab">표</span><span class="val">발권 완료</span></div>
+      </div>
+      <div class="tn">동영이와 함께 사우샘프턴 대학교 캠퍼스 투어를 가는 날이에요.</div>
+      <button class="tkview" data-img="tickets/tl-0104a.png" data-label="트레인라인 1/4 가는 표 (클래펌 정션 → 사우샘프턴)">원본 티켓 보기</button>
+    </article>
+
+    <!-- 1/4 사우샘프턴 → 클래펌 -->
+    <article class="tcard" data-dt="2027-01-04T21:00:00">
+      <div class="tk-top"><span class="tk-kind">기차 · 지정 열차</span><span class="tk-code">1/4 (월) 밤</span></div>
+      <div class="flight">
+        <div class="pt"><div class="t">사우샘프턴</div><div class="c">21:00</div></div>
+        <div class="arrow">🚆</div>
+        <div class="pt"><div class="t">클래펌 정션</div><div class="c">22:15</div></div>
+      </div>
+      <div class="tk-line">
+        <div><span class="lab">인원</span><span class="val">두 분만</span></div>
+        <div><span class="lab">동영</span><span class="val">사우샘프턴에 남아요</span></div>
+      </div>
+      <div class="tn">지정 열차라 시간을 꼭 지켜 주세요. 런던 숙소로 돌아오는 길이에요.</div>
+      <button class="tkview" data-img="tickets/tl-0104b.png" data-label="트레인라인 1/4 오는 표 (사우샘프턴 → 클래펌 정션)">원본 티켓 보기</button>
+    </article>
+
+    <!-- 1/6 오페라의 유령 -->
+    <article class="show" data-dt="2027-01-06T14:30:00">
+      <div class="show-hd"><span class="show-kind">뮤지컬 · 확정</span><span class="show-date">1월 6일 (수) 오후</span></div>
+      <div class="show-body">
+        <h4>🎭 오페라의 유령</h4>
+        <p class="show-en">The Phantom of the Opera · His Majesty's Theatre</p>
+        <div class="show-time"><b>14:30</b><span>시작 · 약 2시간 30분<br><b>17:00</b>쯤 끝나요</span></div>
+        <div class="show-grid">
+          <div><span class="k">도착</span><span class="v"><b>13:50</b>까지</span></div>
+          <div><span class="k">좌석</span><span class="v">그랜드 서클 <b>J19 · J20</b></span></div>
+          <div><span class="k">극장</span><span class="v">His Majesty's Theatre</span></div>
+          <div><span class="k">예약번호</span><span class="v mono">26344B-6FYNQ6YHXP</span></div>
+        </div>
+        <p class="show-note">들어갈 때 <b>휴대폰 화면의 QR</b>을 스캔해요. 종이로 프린트하지 않아도 됩니다. 아래 버튼을 누르면 QR이 <b>화면 가득 크게</b> 열려요.</p>
+        <button class="qrbtn primary" data-img="tickets/phantom-j20.png" data-label="오페라의 유령 티켓 · Grand Circle J20">🎫 내 표 QR 열기</button>
+        <button class="qrbtn" data-img="tickets/phantom-j19.png" data-label="오페라의 유령 티켓 · Grand Circle J19">🎫 어머니 표 QR 열기 (함께 계실 때)</button>
+        <p class="show-fine">J19·J20은 나란히 붙은 두 자리예요. 어느 표를 먼저 보여주셔도 되고, 두 분이 함께 가시면 한 장씩 보여주세요. 예약은 동영이 이름으로 되어 있어요.</p>
+        <a class="maplink" href="https://www.google.com/maps/search/?api=1&amp;query=His+Majesty%27s+Theatre%2C+57+Haymarket%2C+London+SW1Y+4QL" target="_blank" rel="noopener">📍 극장 위치 지도에서 보기</a>
+      </div>
+    </article>
+
+    <!-- 1/10 히드로 → 인천 -->
+    <article class="bp" data-dt="2027-01-10T17:40:00">
+      <div class="bp-hd">
+        <span class="bp-date">1월 10일 (일)</span>
+        <span class="bp-no">KE 910</span>
+      </div>
+      <div class="bp-body">
+        <div class="bp-end">
+          <div class="bp-port">런던 히드로</div>
+          <div class="bp-term">T4 출발</div>
+          <div class="bp-time">17:40</div>
+        </div>
+        <div class="bp-connect"><span class="ico">✈</span><span>12시간 30분 · 다음 날 도착</span></div>
+        <div class="bp-end">
+          <div class="bp-port">인천공항 (1월 11일 월요일)</div>
+          <div class="bp-term">T2 도착</div>
+          <div class="bp-time">15:10</div>
+        </div>
+      </div>
+      <div class="bp-foot">
+        <div><span class="k">예약번호</span><span class="v mono">FKAVXZ</span></div>
+        <div><span class="k">위탁 수하물</span><span class="v">1개</span></div>
+      </div>
+      <div class="bp-sub">대한항공 · 항공권 1802253249143 · <b>14:30까지 T4에 도착</b>하세요</div>
+      <button class="tkview" data-img="tickets/ke.png" data-label="대한항공 e-티켓 원본 (KE 927 · KE 910)">원본 티켓 보기</button>
     </article>
 
     <div class="tipbox">
@@ -747,6 +870,121 @@
       <p>이탈리아 기차는 차 안에서 <b>PNR</b>을 보여주면 돼요. 역 개찰구 QR은 동영이 표를 띄워 드려요.</p>
       <p>12/21 베르니나 열차는 날짜가 정해진 왕복표예요. 역에서 표에 적힌 시간을 한 번 확인하고 타세요.</p>
       <p><b>1/6 오페라의 유령</b>은 휴대폰 QR을 스캔해 들어가요. 종이 표는 없어요. 14:30 시작이니 <b>13:50까지</b> 극장에 도착하세요.</p>
+    </div>
+
+    <h3 class="bigsec" id="alltickets">📅 시간순 전체 티켓 한눈에</h3>
+    <p class="tkhint">누르면 그 표의 <b>사진이 화면 가득</b> 열려요. 사진이 없는 칸은 <b>현장 발권</b>·<b>예약만</b>으로 적어 두었어요.</p>
+    <div class="alltk">
+      <button type="button" class="al" data-img="tickets/ke.png" data-label="대한항공 e-티켓 원본 (KE 927 · KE 910)">
+        <span class="al-w"><b>12/19</b><i>12:15</i></span>
+        <span class="al-b"><span class="al-t">✈ KE 927 인천 → 밀라노</span><span class="al-m">T2 12:15 → 말펜사 T1 18:05 · PNR FKAVXZ</span></span>
+        <span class="al-go">사진</span>
+      </button>
+      <div class="al al-static">
+        <span class="al-w"><b>12/19</b><i>14:00~</i></span>
+        <span class="al-b"><span class="al-t">🏨 밀라노 호텔 터미널</span><span class="al-m">체크인 14:00부터 · 밤 10시쯤 도착해도 괜찮아요</span></span>
+        <span class="al-go">예약만</span>
+      </div>
+      <div class="al al-static">
+        <span class="al-w"><b>12/20</b><i>15:19</i></span>
+        <span class="al-b"><span class="al-t">🚆 밀라노 중앙역 → 티라노 17:52</span><span class="al-m">직통 2시간 33분 · 표는 역에서 사요</span></span>
+        <span class="al-go">현장 발권</span>
+      </div>
+      <div class="al al-static">
+        <span class="al-w"><b>12/20</b><i>20:00</i></span>
+        <span class="al-b"><span class="al-t">🏨 티라노 베르니나 뷰 B 열쇠</span><span class="al-m">역 앞 마르지 바에서 20:00까지 받아요</span></span>
+        <span class="al-go">예약만</span>
+      </div>
+      <button type="button" class="al" data-img="tickets/rhb.png" data-label="베르니나 왕복 원본 (3명)">
+        <span class="al-w"><b>12/21</b><i>하루</i></span>
+        <span class="al-b"><span class="al-t">🚞 베르니나선 티라노 ↔ 생모리츠</span><span class="al-m">3명 왕복 · 날짜 지정 · 역에서 시간 확인</span></span>
+        <span class="al-go">사진</span>
+      </button>
+      <div class="al al-static">
+        <span class="al-w"><b>12/22</b><i>06:10</i></span>
+        <span class="al-b"><span class="al-t">🚆 티라노 → 밀라노 08:41</span><span class="al-m">첫차 · 표는 역에서 사요 · 05:50 숙소 출발</span></span>
+        <span class="al-go">현장 발권</span>
+      </div>
+      <button type="button" class="al" data-img="tickets/tt-ec41.png" data-label="트레니탈리아 원본 (EC 41 + RV 3758)">
+        <span class="al-w"><b>12/22</b><i>10:04</i></span>
+        <span class="al-b"><span class="al-t">🚆 EC 41 밀라노 → 베로나 11:28</span><span class="al-m">이어서 11:50 RV 3758 → 폰테 가르데나 · PNR GHMA2N</span></span>
+        <span class="al-go">사진</span>
+      </button>
+      <div class="al al-static">
+        <span class="al-w"><b>12/22</b><i>오후</i></span>
+        <span class="al-b"><span class="al-t">🏨 오르티세이 아파트먼츠 솔라리아</span><span class="al-m">셀프 체크인 · 도착하면 €900 + 관광세 €36</span></span>
+        <span class="al-go">예약만</span>
+      </div>
+      <button type="button" class="al" data-img="tickets/guestpass.png" data-label="발 가르데나 게스트 패스 QR">
+        <span class="al-w"><b>12/22</b><i>~26일</i></span>
+        <span class="al-b"><span class="al-t">🚌 돌로미테 무료 버스 패스</span><span class="al-m">숙박 기간 버스·지역열차 무료 · 기사에게 QR</span></span>
+        <span class="al-go">QR</span>
+      </button>
+      <button type="button" class="al" data-img="tickets/tt-fr9723.png" data-label="트레니탈리아 원본 (R 16039 + FR 9723)">
+        <span class="al-w"><b>12/26</b><i>10:31</i></span>
+        <span class="al-b"><span class="al-t">🚆 R 16039 볼차노 → 베로나 12:19</span><span class="al-m">이어서 13:00 FR 9723 → 메스트레 14:00 · PNR GHFVLN</span></span>
+        <span class="al-go">사진</span>
+      </button>
+      <div class="al al-static">
+        <span class="al-w"><b>12/26</b><i>14:00</i></span>
+        <span class="al-b"><span class="al-t">🏨 베네치아 라 베네치아 스테이션</span><span class="al-m">메스트레 · 도착 20분 전에 숙소로 연락</span></span>
+        <span class="al-go">예약만</span>
+      </div>
+      <button type="button" class="al" data-img="tickets/tt-fr9401.png" data-label="트레니탈리아 원본 (FR 9401)">
+        <span class="al-w"><b>12/29</b><i>05:38</i></span>
+        <span class="al-b"><span class="al-t">🚆 FR 9401 메스트레 → 피렌체 07:39</span><span class="al-m">새벽 기차 · 05:10 숙소 출발 · PNR GFB6KN</span></span>
+        <span class="al-go">사진</span>
+      </button>
+      <div class="al al-static">
+        <span class="al-w"><b>12/29</b><i>15:00~</i></span>
+        <span class="al-b"><span class="al-t">🏨 피렌체 27 aprile bed and car</span><span class="al-m">아침 도착이라 먼저 짐 보관을 부탁해요</span></span>
+        <span class="al-go">예약만</span>
+      </div>
+      <button type="button" class="al" data-img="tickets/tt-fr9591.png" data-label="트레니탈리아 원본 (FR 9591)">
+        <span class="al-w"><b>12/31</b><i>07:05</i></span>
+        <span class="al-b"><span class="al-t">🚆 FR 9591 피렌체 → 로마 08:38</span><span class="al-m">PNR GF6755 · 06:40 숙소 출발</span></span>
+        <span class="al-go">사진</span>
+      </button>
+      <div class="al al-static">
+        <span class="al-w"><b>12/31</b><i>13:00</i></span>
+        <span class="al-b"><span class="al-t">🏨 로마 메룰라나 스타</span><span class="al-m">비아 메룰라나 240 · 13:00–15:00 체크인</span></span>
+        <span class="al-go">예약만</span>
+      </div>
+      <button type="button" class="al" data-img="tickets/fr2673.png" data-label="라이언에어 예약 확인 원본 (FR 2673)">
+        <span class="al-w"><b>1/2</b><i>10:25</i></span>
+        <span class="al-b"><span class="al-t">✈ FR 2673 로마 참피노 → 런던 스탠스테드</span><span class="al-m">12:05 도착 · PNR A2Q8FM · 좌석 22B · 탑승권은 앱</span></span>
+        <span class="al-go">사진</span>
+      </button>
+      <button type="button" class="al" data-img="tickets/tl-0102.png" data-label="트레인라인 1/2 원본 (스탠스테드 → 토트넘 헤일)">
+        <span class="al-w"><b>1/2</b><i>13:11</i></span>
+        <span class="al-b"><span class="al-t">🚆 스탠스테드 → 토트넘 헤일 13:45</span><span class="al-m">마운트피쳇에 서는 열차 · 3명</span></span>
+        <span class="al-go">사진</span>
+      </button>
+      <div class="al al-static">
+        <span class="al-w"><b>1/2</b><i>15:00</i></span>
+        <span class="al-b"><span class="al-t">🏨 클래펌 숙소 체크인</span><span class="al-m">7 Oaklands Place · 스마트락 15:00–23:00</span></span>
+        <span class="al-go">예약만</span>
+      </div>
+      <button type="button" class="al" data-img="tickets/tl-0104a.png" data-label="트레인라인 1/4 가는 표 (클래펌 정션 → 사우샘프턴)">
+        <span class="al-w"><b>1/4</b><i>09:12</i></span>
+        <span class="al-b"><span class="al-t">🚆 클래펌 정션 → 사우샘프턴 10:22</span><span class="al-m">지정 열차 · 3명</span></span>
+        <span class="al-go">사진</span>
+      </button>
+      <button type="button" class="al" data-img="tickets/tl-0104b.png" data-label="트레인라인 1/4 오는 표 (사우샘프턴 → 클래펌 정션)">
+        <span class="al-w"><b>1/4</b><i>21:00</i></span>
+        <span class="al-b"><span class="al-t">🚆 사우샘프턴 → 클래펌 정션 22:15</span><span class="al-m">두 분만 (동영은 사우샘프턴에)</span></span>
+        <span class="al-go">사진</span>
+      </button>
+      <button type="button" class="al" data-img="tickets/phantom-j20.png" data-label="오페라의 유령 티켓 · Grand Circle J20">
+        <span class="al-w"><b>1/6</b><i>14:30</i></span>
+        <span class="al-b"><span class="al-t">🎭 오페라의 유령</span><span class="al-m">그랜드 서클 J19·J20 · 13:50까지 도착 · 26344B-6FYNQ6YHXP</span></span>
+        <span class="al-go">QR</span>
+      </button>
+      <button type="button" class="al" data-img="tickets/ke.png" data-label="대한항공 e-티켓 원본 (KE 927 · KE 910)">
+        <span class="al-w"><b>1/10</b><i>17:40</i></span>
+        <span class="al-b"><span class="al-t">✈ KE 910 히드로 T4 → 인천</span><span class="al-m">1/11 15:10 도착 · PNR FKAVXZ · 위탁 1개</span></span>
+        <span class="al-go">사진</span>
+      </button>
     </div>
 
     <div class="pager"><button class="next" data-goto="1">밀라노부터 보기 →</button></div>
