@@ -414,6 +414,55 @@
   .lb-scroll{flex:1 1 auto;overflow:auto;-webkit-overflow-scrolling:touch;padding:12px 10px calc(20px + env(safe-area-inset-bottom))}
   .lb-img{display:block;width:100%;max-width:980px;margin:0 auto;background:#fff;border-radius:6px;box-shadow:0 10px 30px rgba(0,0,0,.5)}
   .lb-hint{flex:0 0 auto;text-align:center;color:#b7ab97;font-size:.82rem;padding:0 14px calc(10px + env(safe-area-inset-bottom))}
+  /* ---------- show / theatre card ---------- */
+  .show{
+    background:var(--ticket);color:var(--ticket-ink);
+    border-radius:22px;margin:0 0 18px;overflow:hidden;
+    box-shadow:0 18px 36px -28px rgba(0,0,0,.85);
+  }
+  .show-hd{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 18px;background:var(--gold);color:#241b08}
+  .show-kind{font-family:"Barlow Condensed","Pretendard",sans-serif;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700}
+  .show-hd .show-date{font-family:"Barlow Condensed","Pretendard",sans-serif;font-size:1.12rem;font-weight:800;letter-spacing:.02em}
+  .show-body{padding:16px 18px 18px}
+  .show h4{font-family:"Hahmlet",serif;font-size:1.55rem;line-height:1.25;color:var(--ticket-ink)}
+  .show-en{font-family:"Bodoni Moda",serif;font-style:italic;font-size:.96rem;color:var(--ticket-muted);margin-top:2px}
+  .show-time{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:14px 0 2px}
+  .show-time b{font-family:"Bodoni Moda",serif;font-size:2.5rem;line-height:1;letter-spacing:-.02em}
+  .show-time span{font-size:.98rem;line-height:1.5;color:var(--ticket-muted)}
+  .show-time span b{font-family:inherit;font-size:inherit;color:var(--ticket-ink);font-weight:800}
+  .show-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px 16px;margin-top:14px;padding-top:14px;border-top:2px dashed var(--bp-line)}
+  .show-grid .k{display:block;font-size:.82rem;font-weight:700;letter-spacing:.06em;color:var(--ticket-muted);margin-bottom:2px}
+  .show-grid .v{display:block;font-size:1.14rem;font-weight:800;line-height:1.35}
+  .show-grid .v.mono{font-family:"JetBrains Mono",monospace;font-size:1rem;letter-spacing:.03em;overflow-wrap:anywhere}
+  .show-note{margin-top:14px;font-size:.97rem;line-height:1.6;color:var(--ticket-muted)}
+  .show-note b{color:var(--ticket-ink)}
+  .show-fine{margin-top:9px;font-size:.88rem;line-height:1.55;color:var(--ticket-muted)}
+  .qrbtn{
+    display:flex;align-items:center;justify-content:center;gap:8px;width:100%;
+    margin-top:10px;padding:15px 14px;min-height:56px;border-radius:14px;
+    border:2px solid var(--gold);background:transparent;color:var(--ticket-ink);
+    font:inherit;font-size:1.05rem;font-weight:800;cursor:pointer;
+  }
+  .qrbtn:active{background:rgba(255,255,255,.14)}
+  .qrbtn.primary{background:var(--gold);border-color:var(--gold);color:#241b08}
+  .maplink{
+    display:flex;align-items:center;justify-content:center;gap:8px;
+    min-height:52px;margin-top:10px;padding:10px 14px;border-radius:14px;
+    border:1px dashed var(--bp-line);color:var(--ticket-ink);
+    font-weight:700;font-size:.98rem;text-decoration:none;text-align:center;
+  }
+  .steps{margin-top:16px;padding-top:12px;border-top:2px dashed var(--bp-line)}
+  .step{display:flex;gap:11px;padding:10px 0}
+  .step + .step{border-top:1px dashed var(--bp-line)}
+  .step .sn{
+    flex:0 0 30px;height:30px;border-radius:50%;background:var(--gold);color:#241b08;
+    font-family:"Barlow Condensed","Pretendard",sans-serif;font-weight:800;font-size:1rem;
+    display:flex;align-items:center;justify-content:center;margin-top:2px;
+  }
+  .step .st{flex:1 1 auto;min-width:0;font-size:.99rem;line-height:1.6;color:var(--ticket-ink)}
+  .step .st b{font-weight:800}
+  .step .st span{color:var(--ticket-muted)}
+
 </style>
 </head>
 <body>
@@ -457,6 +506,28 @@
   <section class="panel" role="tabpanel" id="p-0" aria-labelledby="tb-0">
     <div class="chapter"><span class="num">✦</span><h2>내 표 한눈에</h2></div>
     <p class="when"><b>최은경</b> 님 표만 모았어요 · 이 화면을 그대로 보여주시면 됩니다</p>
+
+    <h3 class="sec">공연 표 · 런던</h3>
+
+    <article class="show">
+      <div class="show-hd"><span class="show-kind">뮤지컬 · 확정</span><span class="show-date">1월 6일 (수) 오후</span></div>
+      <div class="show-body">
+        <h4>🎭 오페라의 유령</h4>
+        <p class="show-en">The Phantom of the Opera · His Majesty's Theatre</p>
+        <div class="show-time"><b>14:30</b><span>시작 · 약 2시간 30분<br><b>17:00</b>쯤 끝나요</span></div>
+        <div class="show-grid">
+          <div><span class="k">도착</span><span class="v"><b>13:50</b>까지</span></div>
+          <div><span class="k">좌석</span><span class="v">그랜드 서클 <b>J19 · J20</b></span></div>
+          <div><span class="k">극장</span><span class="v">His Majesty's Theatre</span></div>
+          <div><span class="k">예약번호</span><span class="v mono">26344B-6FYNQ6YHXP</span></div>
+        </div>
+        <p class="show-note">들어갈 때 <b>휴대폰 화면의 QR</b>을 스캔해요. 종이로 프린트하지 않아도 됩니다. 아래 버튼을 누르면 QR이 <b>화면 가득 크게</b> 열려요.</p>
+        <button class="qrbtn primary" data-img="tickets/phantom-j20.png" data-label="오페라의 유령 티켓 · Grand Circle J20">🎫 내 표 QR 열기</button>
+        <button class="qrbtn" data-img="tickets/phantom-j19.png" data-label="오페라의 유령 티켓 · Grand Circle J19">🎫 어머니 표 QR 열기 (함께 계실 때)</button>
+        <p class="show-fine">J19·J20은 나란히 붙은 두 자리예요. 어느 표를 먼저 보여주셔도 되고, 두 분이 함께 가시면 한 장씩 보여주세요. 예약은 동영이 이름으로 되어 있어요.</p>
+        <a class="maplink" href="https://www.google.com/maps/search/?api=1&query=His+Majesty%27s+Theatre%2C+57+Haymarket%2C+London+SW1Y+4QL" target="_blank" rel="noopener">📍 극장 위치 지도에서 보기</a>
+      </div>
+    </article>
 
     <h3 class="sec">비행기</h3>
 
@@ -675,6 +746,7 @@
       <p>라이언에어는 종이 탑승권을 받지 않아요. 출발 전에 앱에서 체크인하고 QR을 띄워 두세요.</p>
       <p>이탈리아 기차는 차 안에서 <b>PNR</b>을 보여주면 돼요. 역 개찰구 QR은 동영이 표를 띄워 드려요.</p>
       <p>12/21 베르니나 열차는 날짜가 정해진 왕복표예요. 역에서 표에 적힌 시간을 한 번 확인하고 타세요.</p>
+      <p><b>1/6 오페라의 유령</b>은 휴대폰 QR을 스캔해 들어가요. 종이 표는 없어요. 14:30 시작이니 <b>13:50까지</b> 극장에 도착하세요.</p>
     </div>
 
     <div class="pager"><button class="next" data-goto="1">밀라노부터 보기 →</button></div>
@@ -1041,9 +1113,39 @@
       <div class="day"><div class="d">1/2 (토)</div><div class="b"><b>런던 도착</b> · 짐을 풀고 동네 한 바퀴, 저녁은 클래펌에서 편하게</div></div>
       <div class="day"><div class="d">1/3 (일)</div><div class="b"><b>윈터 원더랜드</b> — 이날이 시즌 마지막 날이에요. 하이드 파크 축제를 보고 나이츠브리지·해롯 쪽을 가볍게 산책</div></div>
       <div class="day"><div class="d">1/4 (월)</div><div class="b"><b>사우샘프턴 & 사우샘프턴 대학교</b> <span class="tag">확정</span><br>동영이와 함께 캠퍼스 투어 · 09:12 클래펌 정션 출발 → 21:00 두 분만 런던으로 복귀</div></div>
-      <div class="day"><div class="d">1/5~1/9</div><div class="b"><b>하루에 한 곳씩</b> <span class="tag">조율 중</span><br>아래 후보 중에서 날씨와 두 분의 컨디션을 보고 정해요</div></div>
+      <div class="day"><div class="d">1/5 (화)</div><div class="b"><b>런던 시내 한 코스</b> <span class="tag">조율 중</span><br>아래 코스 중에서 날씨를 보고 정해요</div></div>
+      <div class="day"><div class="d">1/6 (수)</div><div class="b"><b>🎭 오페라의 유령 14:30</b> <span class="tag">확정</span><br>His Majesty's Theatre · <b>13:50까지 도착</b> · 그랜드 서클 J19·J20 · 17:00쯤 끝나요</div></div>
+      <div class="day"><div class="d">1/7~1/9</div><div class="b"><b>하루에 한 곳씩</b> <span class="tag">조율 중</span><br>아래 후보 중에서 날씨와 두 분의 컨디션을 보고 정해요</div></div>
       <div class="day"><div class="d">1/10 (일)</div><div class="b"><b>히드로 T4 17:40 KE910</b> · 13:30까지 숙소를 나서요</div></div>
     </div>
+
+    <h3 class="sec">1월 6일 (수) · 오페라의 유령</h3>
+
+    <article class="show">
+      <div class="show-hd"><span class="show-kind">뮤지컬 · 확정</span><span class="show-date">1월 6일 (수) 오후 2시 30분</span></div>
+      <div class="show-body">
+        <h4>🎭 오페라의 유령</h4>
+        <p class="show-en">His Majesty's Theatre · 57 Haymarket, London SW1Y 4QL</p>
+        <div class="show-grid">
+          <div><span class="k">좌석</span><span class="v">그랜드 서클 정중앙 <b>J19 · J20</b></span></div>
+          <div><span class="k">관람 시간</span><span class="v">14:30 – 17:00</span></div>
+        </div>
+        <div class="steps">
+          <div class="step"><span class="sn">1</span><div class="st"><b>13:00쯤</b> 클래펌 숙소에서 나서요 <span>— 지하철로 피카딜리 서커스역까지 25분쯤 걸려요</span></div></div>
+          <div class="step"><span class="sn">2</span><div class="st"><b>13:50까지 극장 도착</b> <span>— 역에서 걸어서 3~4분이에요. 그랜드 서클은 1층 정문이 아니라 <b>따로 된 입구</b>로 들어가니, 헷갈리면 직원에게 표를 보여주고 물어보세요.</span></div></div>
+          <div class="step"><span class="sn">3</span><div class="st"><b>계단이 63단</b> 있어요 <span>— 엘리베이터는 없지만 손잡이가 있고, 중간에 서서 쉬어 가도 괜찮아요. 20분 여유를 두고 천천히 올라가세요.</span></div></div>
+          <div class="step"><span class="sn">4</span><div class="st"><b>14:30 공연 시작</b> <span>— 자리까지 줄마다 계단이 두 칸씩 있어요. 편한 신발이 좋아요.</span></div></div>
+          <div class="step"><span class="sn">5</span><div class="st"><b>중간에 쉬는 시간</b> <span>— 그랜드 서클 층에도 화장실과 바가 있어서 계단을 다시 오르내리지 않아도 돼요.</span></div></div>
+          <div class="step"><span class="sn">6</span><div class="st"><b>17:00쯤 끝나요</b> <span>— 피카딜리 근처에서 저녁을 드시고 클래펌으로 돌아오세요.</span></div></div>
+        </div>
+        <p class="show-note">무대에서 <b>큰 소리와 불꽃이 나오는 장면</b>이 있어요. 놀라지 마세요. 공연 중에는 사진을 찍을 수 없어요.</p>
+        <p class="show-note">표는 휴대폰 QR을 스캔해 들어가요. 아래 버튼을 누르면 크게 열립니다.</p>
+        <button class="qrbtn primary" data-img="tickets/phantom-j20.png" data-label="오페라의 유령 티켓 · Grand Circle J20">🎫 내 표 QR 열기</button>
+        <button class="qrbtn" data-img="tickets/phantom-j19.png" data-label="오페라의 유령 티켓 · Grand Circle J19">🎫 어머니 표 QR 열기 (함께 계실 때)</button>
+        <a class="maplink" href="https://www.google.com/maps/dir/?api=1&origin=Piccadilly+Circus+Station%2C+London&destination=His+Majesty%27s+Theatre%2C+57+Haymarket%2C+London+SW1Y+4QL&travelmode=walking" target="_blank" rel="noopener">🚶 피카딜리 서커스역에서 극장까지 길찾기</a>
+        <a class="maplink" href="https://www.google.com/maps/search/?api=1&query=His+Majesty%27s+Theatre%2C+57+Haymarket%2C+London+SW1Y+4QL" target="_blank" rel="noopener">📍 극장 위치 지도에서 보기</a>
+      </div>
+    </article>
 
     <h3 class="sec">하루 여행 후보 <span class="tag">아직 미확정</span></h3>
     <ul class="plain">
@@ -1140,7 +1242,7 @@
     </div>
 
     <p class="endnote">
-      이 책자는 2026년 12월 7일까지 확인된 예약 내역으로 만들었어요. 좌석·시간·터미널은 항공사와 철도 회사 사정으로 바뀔 수 있으니, 출발 전에 항공사 앱에서 한 번 더 확인해 주세요. 원본 티켓 이미지는 여권번호 가운데자리·생년월일·카드번호를 가린 뒤 넣었습니다. (이름과 예약번호는 표 확인용으로 그대로 두었어요.)
+      이 책자는 2026년 12월 10일까지 확인된 예약 내역으로 만들었어요. 좌석·시간·터미널은 항공사와 철도 회사 사정으로 바뀔 수 있으니, 출발 전에 항공사 앱에서 한 번 더 확인해 주세요. 원본 티켓 이미지는 여권번호 가운데자리·생년월일·카드번호를 가린 뒤 넣었습니다. (이름과 예약번호는 표 확인용으로 그대로 두었어요.)
     </p>
     <p class="sign">— 동영이</p>
 
