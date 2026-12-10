@@ -357,6 +357,27 @@
   .sign{
     font-family:"Hahmlet",serif;font-size:.92rem;color:var(--ink-soft);margin-top:.8rem;
   }
+
+  /* ---------- 비용 · 정산 (책자 맨 뒤) ---------- */
+  .billing{
+    margin-top:1rem;background:var(--paper-2);border:1px solid var(--line-2);
+    border-radius:14px;padding:13px 14px 14px;box-shadow:var(--shadow);
+  }
+  .billing .bl-lede{font-size:.92rem;color:var(--ink-soft)}
+  .billing-btn{
+    display:flex;align-items:center;gap:12px;margin-top:11px;
+    background:var(--terra);color:var(--on-terra);text-decoration:none;
+    border-radius:12px;padding:13px 15px;min-height:56px;
+  }
+  .billing .bl-ico{flex:0 0 auto;font-size:1.35rem;line-height:1}
+  .billing .bl-tx{flex:1 1 auto;min-width:0}
+  .billing .bl-tx b{display:block;font-size:1.02rem;font-weight:700;letter-spacing:-.01em;line-height:1.36}
+  .billing .bl-tx span{
+    display:block;margin-top:2px;font-family:"JetBrains Mono",monospace;
+    font-size:.84rem;letter-spacing:-.01em;opacity:.92;
+  }
+  .billing .bl-go{flex:0 0 auto;font-weight:700;font-size:.86rem;white-space:nowrap}
+  .billing .bl-note{margin-top:9px;font-size:.8rem;color:var(--muted);line-height:1.6}
   @media (min-width:900px){
     .cols2{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
     .cols2 > div{min-width:0}
@@ -1477,6 +1498,17 @@
       <h4>기차 탈 때</h4>
       <p>프레차로사(FR) 고속열차는 큰 캐리어를 좌석 위 선반에 올리기 어려워요. 문 옆 짐 공간에 먼저 두고 자리에 앉으세요.</p>
       <p>지정 열차는 시간을 놓치면 표가 무효가 됩니다. 12/22·12/26·12/29·12/31은 모두 지정 열차라 역에 20분 일찍 도착하는 게 안전해요.</p>
+    </div>
+
+    <h3 class="sec">💰 여행 비용 · 정산</h3>
+    <div class="billing">
+      <p class="bl-lede">표·숙소·식비까지 지금까지 쓴 돈을 한 장에 모아 두었어요.</p>
+      <a class="billing-btn" href="https://kimdy5084-lulu.github.io/italy-trip/expenses/" target="_blank" rel="noopener">
+        <span class="bl-ico" aria-hidden="true">🧾</span>
+        <span class="bl-tx"><b>여행 지출 계산서 보기</b><span>총 ₩9,791,665 · 26건</span></span>
+        <span class="bl-go">열기 ›</span>
+      </a>
+      <p class="bl-note">여행 중 생기는 영수증·비용도 여기에 함께 정리됩니다.</p>
     </div>
 
     <p class="endnote">
