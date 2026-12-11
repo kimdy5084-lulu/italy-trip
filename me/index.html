@@ -541,15 +541,15 @@
     </button>
 
     <h3 class="sec">여행자 보험</h3>
-    <a class="tc" href="https://drive.google.com/file/d/1ikZvjiyyJhAB3YHCEaeI7gXb0NTWPSYK/view?usp=drivesdk" target="_blank" rel="noopener" style="text-decoration:none">
+    <button class="tc" data-doc="insurance">
       <span class="tc-top"><span class="tc-kind">🛡️ SafetyWing · Nomad Insurance Essential</span><span class="tc-code">NI-0082759800</span></span>
       <span class="tc-route">
         <span class="tc-pt"><b>12/17</b><i>보장 시작</i></span>
         <span class="tc-line"><span>17일</span></span>
         <span class="tc-pt to"><b>1/2</b><i>보장 끝</i></span>
       </span>
-      <span class="tc-meta" style="flex-wrap:wrap;row-gap:4px"><b>한도 US$250,000</b><span>US$38.08 결제</span><span>미국 제외</span><span class="go">약관 PDF 바로 열기 ›</span></span>
-    </a>
+      <span class="tc-meta" style="flex-wrap:wrap;row-gap:4px"><b>한도 US$250,000</b><span>US$38.08 결제</span><span>미국 제외</span><span class="go">약관 PDF 보기 ›</span></span>
+    </button>
     <div class="list" style="margin-top:1px">
       <button class="row" data-doc="insurance"><span class="d">보험</span><span class="b"><span class="t">보장 내역 · 긴급 연락</span><span class="m">기간 · 한도 · 미보장 · support@safetywing.com</span></span><span class="arw">›</span></button>
     </div>
@@ -945,11 +945,11 @@
 
     <div class="tally">
       <div class="t-head">
-        <div class="t-lab">Total · 26 items</div>
-        <div class="t-total"><b>₩9,791,665</b><span>26건</span></div>
+        <div class="t-lab">Total · 27 items</div>
+        <div class="t-total"><b>₩9,842,083</b><span>27건</span></div>
       </div>
       <ul class="t-rows">
-        <li><span class="k">내가 낸 돈</span><span class="n">19건</span><span class="v">₩3,998,513</span></li>
+        <li><span class="k">내가 낸 돈</span><span class="n">20건</span><span class="v">₩4,048,931</span></li>
         <li><span class="k">가족 결제 · 확인 중</span><span class="n">3건</span><span class="v">₩4,268,463</span></li>
         <li><span class="k">현장 결제 예정</span><span class="n">4건</span><span class="v">₩1,524,689</span></li>
       </ul>
@@ -1452,6 +1452,9 @@ Object.keys(ETA).forEach(function(k){ DOCS[k]=ETA[k]; });
 DOCS.insurance = {
   t:'SafetyWing 여행자 보험 · Nomad Insurance Essential',
   s:'플랜 NI-0082759800 · 2026-12-17 ~ 2027-01-02 · 김동영 1인',
+  pdf:'https://drive.google.com/file/d/1ikZvjiyyJhAB3YHCEaeI7gXb0NTWPSYK/view?usp=drivesdk',
+  pdfLabel:'전체 약관 42쪽 PDF 열기 ›',
+  img:['tickets/safetywing-p1.jpg','tickets/safetywing-p2.jpg','tickets/safetywing-p3.jpg','tickets/safetywing-p28.jpg'],
   rows:[
     ['상품','<b>Nomad Insurance Essential</b> (Fixed plan) · SafetyWing'],
     ['플랜 ID','<b>NI-0082759800</b>'],
@@ -1477,7 +1480,7 @@ function block(doc){
   var h='';
   if(doc.t){ h+='<h5>'+doc.t+'</h5>'; }
   if(doc.s){ h+='<div class="dsub">'+doc.s+'</div>'; }
-  if(doc.pdf){ h+='<p class="dl"><a href="'+doc.pdf+'" target="_blank" rel="noopener">예약 확인서 PDF 열기 ›</a></p>'; }
+  if(doc.pdf){ h+='<p class="dl"><a href="'+doc.pdf+'" target="_blank" rel="noopener">'+(doc.pdfLabel||'예약 확인서 PDF 열기 ›')+'</a></p>'; }
   if(doc.img && doc.img.length){
     doc.img.forEach(function(src){
       h+='<img src="'+src+'" alt="원본 티켓" loading="lazy">';
