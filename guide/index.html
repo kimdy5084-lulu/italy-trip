@@ -270,9 +270,9 @@
   }
 
   /* simple list */
-  .lrow{display:flex;gap:9px;padding:9px 0;border-bottom:1px dashed var(--line);align-items:baseline}
+  .lrow{display:flex;gap:11px;padding:9px 0;border-bottom:1px dashed var(--line);align-items:baseline}
   .lrow:last-child{border-bottom:0}
-  .lrow .lk{flex:0 0 auto;min-width:58px;font-size:.79rem;font-weight:800;color:var(--acc);letter-spacing:-.02em}
+  .lrow .lk{flex:0 0 auto;min-width:62px;font-size:.79rem;font-weight:800;color:var(--acc);letter-spacing:-.02em}
   .lrow .lv{font-size:.87rem;color:var(--ink2);line-height:1.5;min-width:0}
   .box{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:6px 13px;box-shadow:var(--shadow)}
 
@@ -287,6 +287,12 @@
     .rows2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
     .sgroup{grid-column:1 / -1}
   }
+  .telgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .telbig{display:flex;flex-direction:column;gap:2px;text-decoration:none;padding:12px 13px;border-radius:13px;
+    border:1px solid var(--red);background:var(--redSoft);box-shadow:var(--shadow)}
+  .telbig b{font-family:"JetBrains Mono",monospace;font-size:1.5rem;line-height:1.1;color:var(--red);letter-spacing:-.04em}
+  .telbig span{font-size:.78rem;color:var(--ink2);line-height:1.35}
+  .telnum{font-family:"JetBrains Mono",monospace;font-weight:700;color:var(--acc);text-decoration:none;letter-spacing:-.03em;font-size:.92rem}
   .empty{font-size:.9rem;color:var(--muted);padding:18px 0}
   .citytag{display:inline-block;font-size:.72rem;font-weight:800;color:var(--onacc);background:var(--acc);border-radius:6px;padding:2px 7px;margin-bottom:6px;letter-spacing:-.02em}
   .sgroup{margin-top:16px}
@@ -546,9 +552,15 @@ function renderHelp(){
   var h = [];
   h.push('<div class="chead"><h2>비상 · 규칙<em>Help</em></h2><p class="cled">급할 때 여는 곳. 응급 번호와 도시별 약국, 식당 규칙, 반입 규정까지.</p></div>');
 
-  h.push('<section class="sec"><h3>📞 응급 연락</h3><div class="box">');
-  DATA.emergency.numbers.forEach(function(n){
-    h.push('<div class="lrow"><div class="lk"><a href="'+esc(n[2])+'">'+esc(n[0])+'</a></div><div class="lv">'+esc(n[1])+'</div></div>');
+  h.push('<section class="sec"><h3>📞 응급 연락</h3>');
+  h.push('<div class="telgrid">');
+  DATA.emergency.numbers.slice(0,2).forEach(function(n){
+    h.push('<a class="telbig" href="'+esc(n[2])+'"><b>'+esc(n[0])+'</b><span>'+esc(n[1])+'</span></a>');
+  });
+  h.push('</div>');
+  h.push('<div class="box" style="margin-top:8px">');
+  DATA.emergency.numbers.slice(2).forEach(function(n){
+    h.push('<div class="lrow"><div class="lk">'+esc(n[1].replace(/\s*\(.*\)/,""))+'</div><div class="lv"><a class="telnum" href="'+esc(n[2])+'">'+esc(n[0])+'</a></div></div>');
   });
   h.push('</div>');
   DATA.emergency.embassy.forEach(function(e){
@@ -674,7 +686,7 @@ function buildTabs(){
   document.getElementById("tabs").innerHTML = html;
 }
 function buildChips(){
-  var show = state.tab !== "now";
+  var show = ORDER.indexOf(state.tab) >= 0;
   var chips = document.getElementById("chips");
   chips.hidden = !show;
   if(!show){ chips.innerHTML = ""; return; }
