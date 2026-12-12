@@ -506,7 +506,7 @@ h1{
     <section class="foot">
       <h3>금액의 출처</h3>
       <p>결제 <b>수단</b>은 대부분 동영 님 카드(트래블월렛 Visa ****2332)지만, 여행비 <b>자금</b>은 대부분 가족에게 받은 돈으로 쓴 것이라고 했습니다("내 돈에 들어간 건 없어"). 그래서 "누가 카드를 긁었나"와 "누가 실제로 부담하나"는 다를 수 있습니다.</p>
-      <p>노션 「영국 유학 가계부」 2번 여행비는 <b>본인 몫만</b> 계산해 <b>₩3,453,753</b>으로 잡혀 있습니다. 가족 몫 라이언에어 €502.24(₩764,046)와 스위스 기차 CHF 150(₩246,113)을 뺀 상태입니다. 이 계산서는 <b>여행 전체</b>를 다루므로 두 숫자가 다른 게 정상입니다.</p>
+      <p>노션 「영국 유학 가계부」 2번 여행비는 <b>동영 님 몫만</b> 계산해 <b>₩3,453,753</b>으로 잡혀 있습니다. 가족 몫 라이언에어 €502.24(₩764,046)와 스위스 기차 CHF 150(₩246,113)을 뺀 상태입니다. 이 계산서는 <b>여행 전체</b>를 다루므로 두 숫자가 다른 게 정상입니다.</p>
       <h3 style="margin-top:14px">환율 · 기준</h3>
       <p>2026-12-09 브리핑 기준 <b>1 GBP = ₩1,714 · 1 EUR = ₩1,431</b>, 2026-12-11 기준 <b>1 USD = ₩1,324</b>. 카드 내역에서 실제 청구 원화가 확인된 건은 그 금액을 그대로 썼고, 확인되지 않은 건만 환율로 환산해 <b>추정</b>으로 표시했습니다. USD는 아고다 2건이 실제 청구액, 여행자 보험 1건이 12/11 환율 환산 추정입니다.</p>
       <h3 style="margin-top:14px">대조한 자료</h3>
@@ -577,7 +577,7 @@ h1{
   var CATS = [['stay','숙소'],['flight','항공'],['train','기차·버스'],['ticket','입장권·공연'],['insurance','보험']];
   var CATNAME = {stay:'숙소', flight:'항공', train:'기차·버스', ticket:'입장권·공연', insurance:'보험'};
   var GROUP = {
-    self:   {num:'①', name:'본인 카드 결제', desc:'트래블월렛 Visa ****2332', color:'var(--s1)', badge:'b-self', label:'본인'},
+    self:   {num:'①', name:'동영 카드 결제', desc:'트래블월렛 Visa ****2332', color:'var(--s1)', badge:'b-self', label:'동영'},
     family: {num:'②', name:'가족 결제 · 미확인', desc:'어머니·이모 결제 또는 명의 미확인', color:'var(--s2)', badge:'b-family', label:'가족·미확인'},
     onsite: {num:'③', name:'현장 결제 예정', desc:'아직 카드에서 돈이 안 나감', color:'var(--s3)', badge:'b-onsite', label:'현장'}
   };
@@ -726,7 +726,7 @@ h1{
   function renderToolbar(){
     var tabs = [
       ['all','전체', ITEMS.length, T.total],
-      ['self','① 본인', gCnt('self'), STS.self],
+      ['self','① 동영', gCnt('self'), STS.self],
       ['family','② 가족', gCnt('family'), STS.family],
       ['onsite','③ 현장', gCnt('onsite'), STS.onsite]
     ];
