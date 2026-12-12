@@ -359,6 +359,47 @@
     .cols2{display:grid;grid-template-columns:1fr 1fr;gap:0 26px}
     .cols2>div{min-width:0}
   }
+
+  /* ---------- 시간순 전체 티켓 한눈에 ---------- */
+  .tkhint{font-size:.82rem;color:var(--muted);margin:.15rem 0 .55rem;line-height:1.5}
+  .tkhint b{color:var(--ink-2)}
+  .bigsec{
+    font-family:"Hahmlet","Pretendard",serif;font-size:1.06rem;font-weight:700;
+    color:var(--ink);margin:1.7rem 0 .3rem;display:flex;align-items:center;gap:8px;
+    line-height:1.3;
+  }
+  .alltk{
+    background:var(--card);border:1px solid var(--line-2);border-radius:14px;
+    overflow:hidden;box-shadow:var(--shadow);margin-top:2px;margin-bottom:1.4rem;
+  }
+  .al{
+    display:flex;align-items:center;gap:9px;width:100%;text-align:left;
+    appearance:none;font:inherit;color:inherit;background:transparent;
+    border:0;border-bottom:1px dashed var(--line);
+    padding:8px 10px 8px 11px;min-height:48px;cursor:pointer;
+  }
+  .al:last-child{border-bottom:0}
+  .al:active{background:var(--acc-soft)}
+  .al-w{flex:0 0 60px;display:flex;flex-direction:column;line-height:1.12}
+  .al-w b{
+    font-family:"Barlow Condensed","Pretendard",sans-serif;font-size:.86rem;
+    font-weight:700;color:var(--acc);letter-spacing:.02em;
+  }
+  .al-w i{
+    font-style:normal;font-family:"JetBrains Mono",monospace;font-size:.74rem;
+    font-weight:700;color:var(--ink-2);letter-spacing:-.01em;margin-top:1px;
+  }
+  .al-b{flex:1 1 auto;min-width:0}
+  .al-t{display:block;font-size:.86rem;font-weight:700;line-height:1.3}
+  .al-m{display:block;font-size:.72rem;color:var(--muted);line-height:1.38;margin-top:1px}
+  .al-go{
+    flex:0 0 auto;border:1px solid var(--line-2);border-radius:999px;
+    padding:5px 9px;font-size:.7rem;font-weight:800;color:var(--acc);
+    background:var(--paper-2);white-space:nowrap;
+  }
+  .al-static{cursor:default}
+  .al-static:active{background:transparent}
+  .al-static .al-go{color:var(--muted);border-style:dashed;background:transparent}
 </style>
 </head>
 <body>
@@ -561,6 +602,146 @@
       <p>easyJet 탑승권은 <b>삼성월렛에 저장돼 있어요</b> (좌석 18E). 위 12/17 카드를 누르면 QR 탑승권이 그대로 떠요. 라이언에어는 앱 없이는 탑승 불가라, 1/1 밤에 앱에서 체크인하고 탑승권을 저장해 두세요.</p>
       <p>프레차로사는 문 닫힘이 <b>출발 1분 전</b>이에요. 큰 캐리어는 문 옆 짐 공간에 먼저.</p>
       <p>두오모(12/18 14:30)는 <b>GATE 1 ORANGE</b>에서 아래 카드의 QR만 보이면 돼요. 14:15까지 도착해 보안검사를 받고, 성당 안에서는 어깨·무릎을 가려야 해요.</p>
+    </div>
+
+    <h3 class="bigsec" id="alltickets">📅 시간순 전체 티켓 한눈에</h3>
+    <p class="tkhint">누르면 그 표의 <b>상세와 원본 사진·PDF</b>가 바로 열려요. 현장 발권 구간도 시간순으로 함께 넣어 두었어요.</p>
+    <div class="alltk">
+      <button type="button" class="al" data-doc="tl1217">
+        <span class="al-w"><b>12/17</b><i>06:37</i></span>
+        <span class="al-b"><span class="al-t">🚆 사우샘프턴 → 개트윅 08:41</span><span class="al-m">Trainline Anytime · TTB9SRBNDY8 · 26-30 Railcard</span></span>
+        <span class="al-go">사진</span>
+      </button>
+      <button type="button" class="al" data-doc="ej8307">
+        <span class="al-w"><b>12/17</b><i>12:50</i></span>
+        <span class="al-b"><span class="al-t">✈ easyJet EZY8307 개트윅 → 밀라노</span><span class="al-m">북 터미널 → MXP T1 15:50 · PNR KDLNKRP · 18E</span></span>
+        <span class="al-go">QR</span>
+      </button>
+      <button type="button" class="al" data-doc="babila">
+        <span class="al-w"><b>12/17</b><i>14:00~</i></span>
+        <span class="al-b"><span class="al-t">🏨 밀라노 바빌라 호스텔 &amp; 바</span><span class="al-m">12/17–19 · 8인 도미토리 · 현장 도시세 €6 + 보증금 €10</span></span>
+        <span class="al-go">확인서 ›</span>
+      </button>
+      <button type="button" class="al" data-doc="cenacolo">
+        <span class="al-w"><b>12/18</b><i>12:30</i></span>
+        <span class="al-b"><span class="al-t">🖼️ 최후의 만찬 영어 가이드 투어</span><span class="al-m">12:00까지 매표소 · 여권+디지털 티켓 · VIVATK170516590432</span></span>
+        <span class="al-go">원본 ›</span>
+      </button>
+      <button type="button" class="al" data-doc="duomo">
+        <span class="al-w"><b>12/18</b><i>14:30</i></span>
+        <span class="al-b"><span class="al-t">🏛️ 밀라노 두오모 + 테라스(계단)</span><span class="al-m">GATE 1 ORANGE · 14:15까지 · OFD4524178</span></span>
+        <span class="al-go">QR</span>
+      </button>
+      <button type="button" class="al" data-doc="ke-mom">
+        <span class="al-w"><b>12/19</b><i>12:15</i></span>
+        <span class="al-b"><span class="al-t">✈ KE 927 인천 → 밀라노 (엄마·이모)</span><span class="al-m">T2 12:15 → 말펜사 T1 18:05 · PNR FKAVXZ</span></span>
+        <span class="al-go">사진</span>
+      </button>
+      <button type="button" class="al" data-doc="terminal">
+        <span class="al-w"><b>12/19</b><i>14:00~</i></span>
+        <span class="al-b"><span class="al-t">🏨 밀라노 호텔 터미널</span><span class="al-m">3인 합류 · 체크인 번호 716883215 · 현장 €21</span></span>
+        <span class="al-go">확인서 ›</span>
+      </button>
+      <div class="al al-static">
+        <span class="al-w"><b>12/20</b><i>15:19</i></span>
+        <span class="al-b"><span class="al-t">🚆 밀라노 중앙역 → 티라노 17:52</span><span class="al-m">직통 2시간 33분 · 표는 역에서 사요</span></span>
+        <span class="al-go">현장 발권</span>
+      </div>
+      <button type="button" class="al" data-doc="bernina">
+        <span class="al-w"><b>12/20</b><i>~20:00</i></span>
+        <span class="al-b"><span class="al-t">🏨 티라노 베르니나 뷰 B</span><span class="al-m">12/20–22 · 20시 넘으면 +39 331 304 4730 · Agoda 714613711</span></span>
+        <span class="al-go">확인서 ›</span>
+      </button>
+      <button type="button" class="al" data-doc="rhb-me">
+        <span class="al-w"><b>12/21</b><i>하루</i></span>
+        <span class="al-b"><span class="al-t">🚞 베르니나선 티라노 ↔ 생모리츠</span><span class="al-m">3명 왕복 · 주문 1900450758 · 여권 실물 지참</span></span>
+        <span class="al-go">사진</span>
+      </button>
+      <div class="al al-static">
+        <span class="al-w"><b>12/22</b><i>06:10</i></span>
+        <span class="al-b"><span class="al-t">🚆 티라노 → 밀라노 08:41</span><span class="al-m">첫차 · 표는 역에서 사요 · 05:50 숙소 출발</span></span>
+        <span class="al-go">현장 발권</span>
+      </div>
+      <button type="button" class="al" data-doc="t1222">
+        <span class="al-w"><b>12/22</b><i>10:04</i></span>
+        <span class="al-b"><span class="al-t">🚆 EC 41 밀라노 → 베로나 → 폰테 가르데나</span><span class="al-m">13:47 도착 · 5호차 36번 · PNR GHMA2N</span></span>
+        <span class="al-go">사진</span>
+      </button>
+      <button type="button" class="al" data-doc="solaria">
+        <span class="al-w"><b>12/22</b><i>오후</i></span>
+        <span class="al-b"><span class="al-t">🏨 오르티세이 아파트먼트 솔라리아</span><span class="al-m">12/22–26 · 스마트 체크인 631E61530B · 도착 후 카드 €936</span></span>
+        <span class="al-go">확인서 ›</span>
+      </button>
+      <button type="button" class="al" data-doc="guestpass">
+        <span class="al-w"><b>12/22</b><i>~26일</i></span>
+        <span class="al-b"><span class="al-t">🚌 돌로미테 무료 버스 패스</span><span class="al-m">숙박 기간 버스·지역열차 무료 · QR 319918891</span></span>
+        <span class="al-go">QR</span>
+      </button>
+      <button type="button" class="al" data-doc="t1226">
+        <span class="al-w"><b>12/26</b><i>10:31</i></span>
+        <span class="al-b"><span class="al-t">🚆 R 16039 볼차노 → 베로나 → 메스트레</span><span class="al-m">14:00 도착 · 5호차 6D · PNR GHFVLN</span></span>
+        <span class="al-go">사진</span>
+      </button>
+      <button type="button" class="al" data-doc="lavenzia">
+        <span class="al-w"><b>12/26</b><i>14:00</i></span>
+        <span class="al-b"><span class="al-t">🏨 베네치아 라 베네치아 스테이션</span><span class="al-m">12/26–29 · 공용 욕실 · 20분 전 전화 +39 329 239 9053</span></span>
+        <span class="al-go">확인서 ›</span>
+      </button>
+      <button type="button" class="al" data-doc="t1229">
+        <span class="al-w"><b>12/29</b><i>05:38</i></span>
+        <span class="al-b"><span class="al-t">🚆 FR 9401 메스트레 → 피렌체 07:39</span><span class="al-m">새벽 기차 · 9호차 9D · PNR GFB6KN</span></span>
+        <span class="al-go">사진</span>
+      </button>
+      <button type="button" class="al" data-doc="firenze27">
+        <span class="al-w"><b>12/29</b><i>15:00~</i></span>
+        <span class="al-b"><span class="al-t">🏨 피렌체 27 아프릴레</span><span class="al-m">12/29–31 · 도착 1시간 전 +39 055 872 2120 전화 필수</span></span>
+        <span class="al-go">확인서 ›</span>
+      </button>
+      <button type="button" class="al" data-doc="t1231">
+        <span class="al-w"><b>12/31</b><i>07:05</i></span>
+        <span class="al-b"><span class="al-t">🚆 FR 9591 피렌체 → 로마 08:38</span><span class="al-m">6호차 10D(나)·11D·10C · PNR GF6755</span></span>
+        <span class="al-go">사진</span>
+      </button>
+      <button type="button" class="al" data-doc="merulana">
+        <span class="al-w"><b>12/31</b><i>13:00~</i></span>
+        <span class="al-b"><span class="al-t">🏨 로마 메룰라나 스타</span><span class="al-m">12/31–1/2 · 체크인 번호 8261024046670935</span></span>
+        <span class="al-go">확인서 ›</span>
+      </button>
+      <button type="button" class="al" data-doc="fr2673">
+        <span class="al-w"><b>1/2</b><i>10:25</i></span>
+        <span class="al-b"><span class="al-t">✈ Ryanair FR 2673 로마 → 런던 스탠스테드</span><span class="al-m">12:05 도착 · PNR TBZU6U · 22C · 탑승권은 앱</span></span>
+        <span class="al-go">사진</span>
+      </button>
+      <button type="button" class="al" data-doc="tl0102">
+        <span class="al-w"><b>1/2</b><i>13:11</i></span>
+        <span class="al-b"><span class="al-t">🚆 스탠스테드 → 토트넘 헤일 13:45</span><span class="al-m">마운트피쳇에 서는 :11편만 · 3인 GroupSave</span></span>
+        <span class="al-go">사진</span>
+      </button>
+      <button type="button" class="al" data-doc="ldn">
+        <span class="al-w"><b>1/2</b><i>14:00~</i></span>
+        <span class="al-b"><span class="al-t">🏨 런던 The Crown Hostel (1/2–4)</span><span class="al-m">도미토리 · 도착 후 카드결제 ₩80,758 · 두 분은 클래펌</span></span>
+        <span class="al-go">확인서 ›</span>
+      </button>
+      <button type="button" class="al" data-doc="tl0104a">
+        <span class="al-w"><b>1/4</b><i>09:12</i></span>
+        <span class="al-b"><span class="al-t">🚆 클래펌 정션 → 사우샘프턴 10:22</span><span class="al-m">어드밴스 지정 열차 · 26-30 RC · TTCEFREQNFP</span></span>
+        <span class="al-go">사진</span>
+      </button>
+      <button type="button" class="al" data-doc="tl0104b">
+        <span class="al-w"><b>1/4</b><i>21:00</i></span>
+        <span class="al-b"><span class="al-t">🚆 사우샘프턴 → 클래펌 (엄마·이모)</span><span class="al-m">22:15 도착 · 두 분만 복귀 · 일반 성인 2매</span></span>
+        <span class="al-go">사진</span>
+      </button>
+      <button type="button" class="al" data-doc="phantom">
+        <span class="al-w"><b>1/6</b><i>14:30</i></span>
+        <span class="al-b"><span class="al-t">🎭 오페라의 유령 (엄마·이모)</span><span class="al-m">그랜드 서클 J19·J20 · 13:50까지 도착 · 26344B</span></span>
+        <span class="al-go">QR</span>
+      </button>
+      <button type="button" class="al" data-doc="ke-mom">
+        <span class="al-w"><b>1/10</b><i>17:40</i></span>
+        <span class="al-b"><span class="al-t">✈ KE 910 히드로 T4 → 인천 (엄마·이모)</span><span class="al-m">1/11 15:10 도착 · PNR FKAVXZ · 위탁 1개</span></span>
+        <span class="al-go">사진</span>
+      </button>
     </div>
 
     <!-- 날짜별 통합 티켓 -->
