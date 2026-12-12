@@ -216,6 +216,25 @@
   .tipbox p{font-size:.88rem;color:var(--ink-soft)}
   .tipbox p + p{margin-top:.45rem}
 
+  /* ---------- 현장 결제 강조 ---------- */
+  .paybar{
+    margin:10px 0;background:var(--terra-soft);border:1px solid var(--terra);
+    border-left:5px solid var(--terra);border-radius:14px;padding:11px 14px;box-shadow:var(--shadow);
+  }
+  .paybar .pb-h{
+    display:flex;align-items:baseline;gap:7px;font-family:"Hahmlet","Pretendard",serif;
+    font-size:.95rem;font-weight:700;color:var(--terra);line-height:1.42;
+  }
+  .paybar .pb-h .pb-ico{flex:0 0 auto;font-size:1rem;line-height:1.2;font-family:"Pretendard",sans-serif}
+  .paybar .pb-body{margin-top:3px;font-size:.88rem;color:var(--ink-soft);line-height:1.62}
+  .paybar .pb-body b{color:var(--ink);font-weight:700}
+  .paytag{
+    display:inline-block;font-family:"Pretendard",sans-serif;font-size:.7rem;font-weight:700;
+    color:#fff9f2;background:var(--terra);border-radius:999px;padding:1px 8px;
+    margin-left:5px;vertical-align:1px;white-space:nowrap;
+  }
+  @media (prefers-color-scheme: dark){.paytag{color:#1a0f0b}}
+
   .fix{
     margin-top:1rem;font-size:.84rem;color:var(--muted);
     border-left:2px solid var(--line-2);padding-left:12px;
@@ -943,7 +962,7 @@
       </button>
       <a class="al" href="https://drive.google.com/file/d/1omrqQfO1lLPogsPCEA7aIL1EI5Cg4GGR/view?usp=drivesdk" target="_blank" rel="noopener" style="text-decoration:none">
         <span class="al-w"><b>12/19</b><i>14:00~</i></span>
-        <span class="al-b"><span class="al-t">🏨 밀라노 호텔 터미널</span><span class="al-m">여권 + 체크인 번호 716883215 · 현장 €21</span></span>
+        <span class="al-b"><span class="al-t">🏨 밀라노 호텔 터미널</span><span class="al-m">여권 + 체크인 번호 716883215 · <span class="paytag">💳 현장 카드 €21</span></span></span>
         <span class="al-go">확인서 ›</span>
       </a>
       <div class="al al-static">
@@ -973,7 +992,7 @@
       </button>
       <a class="al" href="https://drive.google.com/file/d/1t_2mSUSGcdPTo608S1nzJaoQy58cO3Gd/view?usp=drivesdk" target="_blank" rel="noopener" style="text-decoration:none">
         <span class="al-w"><b>12/22</b><i>오후</i></span>
-        <span class="al-b"><span class="al-t">🏨 오르티세이 아파트먼츠 솔라리아</span><span class="al-m">스마트 체크인 631E61530B · 도착하면 카드 €936</span></span>
+        <span class="al-b"><span class="al-t">🏨 오르티세이 아파트먼츠 솔라리아</span><span class="al-m">스마트 체크인 631E61530B · <span class="paytag">💳 현장 카드 €936</span></span></span>
         <span class="al-go">확인서 ›</span>
       </a>
       <button type="button" class="al" data-img="tickets/guestpass.png" data-label="발 가르데나 게스트 패스 QR">
@@ -1064,8 +1083,12 @@
       <div class="row"><div class="k">전화</div><div class="v">+39 02 6671 1381</div></div>
       <div class="row"><div class="k">체크인</div><div class="v">12/19 14:00부터 · 리셉션에서 <b>여권과 체크인 번호 716883215</b>를 보여주세요</div></div>
       <div class="row"><div class="k">체크아웃</div><div class="v">12/20 11:30 · 중앙역까지 걸어서 5분</div></div>
-      <div class="row"><div class="k">현장 결제</div><div class="v">세금·기타 요금 <b>€21</b>을 숙소에서 (숙박비는 이미 결제됨)</div></div>
+      <div class="row"><div class="k">현장 결제</div><div class="v">세금·기타 요금 <b>€21</b>을 체크인할 때 동영이 숙소에서 카드로 <span class="paytag">💳 현장 결제</span> (숙박비는 이미 결제됨)</div></div>
       <div class="row"><div class="k">확정서</div><div class="v"><a href="https://drive.google.com/file/d/1omrqQfO1lLPogsPCEA7aIL1EI5Cg4GGR/view?usp=drivesdk" target="_blank" rel="noopener" style="color:var(--terra);font-weight:700;text-decoration:underline">예약 확인서 PDF 열기 ›</a></div></div>
+    </div>
+    <div class="paybar">
+      <div class="pb-h"><span class="pb-ico" aria-hidden="true">💳</span>12/19 체크인 — 동영이 현장에서 카드로 결제</div>
+      <div class="pb-body">세금 <b>€21</b>을 숙소 리셉션에서 동영이 카드로 냅니다. 두 분이 따로 내실 것은 없어요.</div>
     </div>
     <div class="move">
       <div class="row"><div class="k">도착</div><div class="v">12/19 18:05 말펜사 1터미널 → 말펜사 익스프레스로 중앙역까지 약 50분 → 호텔까지 도보</div></div>
@@ -1179,9 +1202,13 @@
       <div class="row"><div class="k">주소</div><div class="v addr">Streda Resciesa 84, 39046 Ortisei (Val Gardena)</div></div>
       <div class="row"><div class="k">체크인</div><div class="v">12/22 오후 · 스마트 체크인 완료 (번호 <b>631E61530B</b>) · 도착하면 호스트에게 연락</div></div>
       <div class="row"><div class="k">호스트</div><div class="v">Michael·Lara <b>+39 349 731 6449</b> · info@sal-solaria.it</div></div>
-      <div class="row"><div class="k">결제</div><div class="v">도착하면 카드로 <b>€900 + 관광세 €36 = €936</b> (선금·보증금 없음)</div></div>
+      <div class="row"><div class="k">결제</div><div class="v">도착하면 동영이 카드로 <b>€900 + 관광세 €36 = €936</b> <span class="paytag">💳 현장 결제</span> (선금·보증금 없음)</div></div>
       <div class="row"><div class="k">체크아웃</div><div class="v">12/26 아침 (시간은 호스트와 이야기)</div></div>
       <div class="row"><div class="k">확정서</div><div class="v"><a href="https://drive.google.com/file/d/1t_2mSUSGcdPTo608S1nzJaoQy58cO3Gd/view?usp=drivesdk" target="_blank" rel="noopener" style="color:var(--terra);font-weight:700;text-decoration:underline">예약 확인서 PDF 열기 ›</a></div></div>
+    </div>
+    <div class="paybar">
+      <div class="pb-h"><span class="pb-ico" aria-hidden="true">💳</span>12/22 체크인 — 동영이 현장에서 카드로 결제</div>
+      <div class="pb-body">숙박 <b>€900</b> + 관광세 <b>€36</b> = <b>€936</b>을 도착할 때 동영이 호스트에게 카드로 냅니다. 두 분이 따로 내실 것은 없어요.</div>
     </div>
     <div class="move">
       <div class="row"><div class="k">오는 길</div><div class="v">12/22 06:10 티라노 → 밀라노 08:41 · 10:04 EC41 → 베로나 11:28 · 11:50 RV3758 → 폰테 가르데나 13:47 · 버스 350으로 오르티세이 약 25분</div></div>

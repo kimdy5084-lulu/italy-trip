@@ -136,6 +136,30 @@
   .bill-sub{margin-top:9px;font-size:.77rem;color:var(--muted);line-height:1.6;word-break:break-all}
   .bill-sub a{color:var(--acc);font-weight:700;text-decoration:none;border-bottom:1px solid var(--acc-soft)}
 
+  /* ---------- 현장 결제 강조 ---------- */
+  .paybar{
+    margin:14px 0 2px;background:var(--rust-soft);border:1px solid var(--rust);
+    border-left:5px solid var(--rust);border-radius:12px;padding:11px 13px;box-shadow:var(--shadow);
+  }
+  .paybar .pb-h{
+    display:flex;align-items:baseline;gap:7px;font-size:.95rem;font-weight:800;
+    color:var(--rust);letter-spacing:-.015em;line-height:1.35;
+  }
+  .paybar .pb-h .pb-ico{flex:0 0 auto;font-size:1.02rem;line-height:1.2}
+  .paybar ul{margin:6px 0 0;padding:0;list-style:none}
+  .paybar li{display:flex;gap:7px;align-items:baseline;font-size:.86rem;color:var(--ink-2);line-height:1.5;padding:1px 0}
+  .paybar li .dt{flex:0 0 46px;font-family:"JetBrains Mono",monospace;font-size:.76rem;font-weight:700;color:var(--muted);letter-spacing:-.02em}
+  .paybar li .amt{font-family:"JetBrains Mono",monospace;font-weight:700;color:var(--rust);white-space:nowrap}
+  .paybar .pb-body{margin-top:3px;font-size:.87rem;color:var(--ink-2);line-height:1.55}
+  .paybar .pb-body b{color:var(--ink);font-weight:800}
+  .paybar .pb-foot{margin-top:5px;font-size:.78rem;color:var(--ink-2);opacity:.92;line-height:1.45}
+  .paybar .pb-foot b{color:var(--rust);font-weight:800}
+  .paytag{
+    display:inline-block;font-size:.7rem;font-weight:800;color:#fff6f1;background:var(--rust);
+    border-radius:5px;padding:1px 6px;margin-left:5px;vertical-align:1px;white-space:nowrap;letter-spacing:-.01em;
+  }
+  @media (prefers-color-scheme: dark){.paytag{color:#20100a}}
+
   /* ---------- tabs ---------- */
   .bar{
     position:sticky;top:0;z-index:30;background:var(--paper);
@@ -445,6 +469,16 @@
     <div class="chapter"><span class="idx">Tickets</span><h2>내 표</h2></div>
     <p class="when"><span class="chip">김동영</span> 표를 누르면 원본이 열려요</p>
 
+    <div class="paybar">
+      <div class="pb-h"><span class="pb-ico" aria-hidden="true">💳</span>체크인 때 현장 카드 결제 3건</div>
+      <ul>
+        <li><span class="dt">12/19</span><span>호텔 터미널(밀라노) <span class="amt">€21</span> 세금</span></li>
+        <li><span class="dt">12/22</span><span>아파트먼트 솔라리아(오르티세이) <span class="amt">€936</span> 숙박 €900 + 관광세 €36</span></li>
+        <li><span class="dt">1/2</span><span>The Crown Hostel &amp; Bar(런던) <span class="amt">£46.98</span> 숙박 전액</span></li>
+      </ul>
+      <div class="pb-foot">숙박비 선결제분은 이미 나갔고, 체크인할 때 <b>카드</b>로만 내면 돼요. 12/17 바빌라만 예외 — <b>현금</b> 도시세 €6 + 보증금 €10(체크아웃 환불).</div>
+    </div>
+
     <h3 class="sec">비행기</h3>
 
     <button class="tc" data-doc="ej8307" data-dt="2026-12-17T12:50:00">
@@ -542,13 +576,13 @@
     <h3 class="sec">숙소</h3>
     <div class="list">
       <button class="row" data-doc="babila"><span class="d">12/17</span><span class="b"><span class="t">바빌라 호스텔 &amp; 바 · 도미토리</span><span class="m">밀라노 · 2박 · 혼자</span></span><span class="arw">›</span></button>
-      <button class="row" data-doc="terminal"><span class="d">12/19</span><span class="b"><span class="t">호텔 터미널</span><span class="m">밀라노 · 1박 · 3인</span></span><span class="arw">›</span></button>
+      <button class="row" data-doc="terminal"><span class="d">12/19</span><span class="b"><span class="t">호텔 터미널</span><span class="m">밀라노 · 1박 · 3인<span class="paytag">💳 현장 카드 €21</span></span></span><span class="arw">›</span></button>
       <button class="row" data-doc="bernina"><span class="d">12/20</span><span class="b"><span class="t">베르니나 뷰 B</span><span class="m">티라노 · 2박</span></span><span class="arw">›</span></button>
-      <button class="row" data-doc="solaria"><span class="d">12/22</span><span class="b"><span class="t">아파트먼트 솔라리아</span><span class="m">오르티세이 · 4박 · 부엌</span></span><span class="arw">›</span></button>
+      <button class="row" data-doc="solaria"><span class="d">12/22</span><span class="b"><span class="t">아파트먼트 솔라리아</span><span class="m">오르티세이 · 4박 · 부엌<span class="paytag">💳 현장 카드 €936</span></span></span><span class="arw">›</span></button>
       <button class="row" data-doc="lavenzia"><span class="d">12/26</span><span class="b"><span class="t">라 베네치아 스테이션 레지던스</span><span class="m">메스트레 · 3박 · 공용 욕실</span></span><span class="arw">›</span></button>
       <button class="row" data-doc="firenze27"><span class="d">12/29</span><span class="b"><span class="t">27 아프릴레</span><span class="m">피렌체 · 2박 · 전용 욕실</span></span><span class="arw">›</span></button>
       <button class="row" data-doc="merulana"><span class="d">12/31</span><span class="b"><span class="t">메룰라나 스타</span><span class="m">로마 · 2박 · 전용 욕실</span></span><span class="arw">›</span></button>
-      <button class="row" data-doc="ldn"><span class="d">1/2</span><span class="b"><span class="t">The Crown Hostel &amp; Bar <span class="tag">확정</span></span><span class="m">1/2–1/4 · 나만 · 도착 후 카드결제 ₩80,758</span></span><span class="arw">›</span></button>
+      <button class="row" data-doc="ldn"><span class="d">1/2</span><span class="b"><span class="t">The Crown Hostel &amp; Bar <span class="tag">확정</span></span><span class="m">1/2–1/4 · 나만 · 도착 후 카드결제 ₩80,758<span class="paytag">💳 £46.98</span></span></span><span class="arw">›</span></button>
     </div>
 
     <h3 class="sec">입장권 · 투어</h3>
@@ -639,7 +673,7 @@
       </button>
       <button type="button" class="al" data-doc="terminal">
         <span class="al-w"><b>12/19</b><i>14:00~</i></span>
-        <span class="al-b"><span class="al-t">🏨 밀라노 호텔 터미널</span><span class="al-m">3인 합류 · 체크인 번호 716883215 · 현장 €21</span></span>
+        <span class="al-b"><span class="al-t">🏨 밀라노 호텔 터미널</span><span class="al-m">3인 합류 · 체크인 번호 716883215<span class="paytag">💳 현장 카드 €21</span></span></span>
         <span class="al-go">확인서 ›</span>
       </button>
       <div class="al al-static">
@@ -669,7 +703,7 @@
       </button>
       <button type="button" class="al" data-doc="solaria">
         <span class="al-w"><b>12/22</b><i>오후</i></span>
-        <span class="al-b"><span class="al-t">🏨 오르티세이 아파트먼트 솔라리아</span><span class="al-m">12/22–26 · 스마트 체크인 631E61530B · 도착 후 카드 €936</span></span>
+        <span class="al-b"><span class="al-t">🏨 오르티세이 아파트먼트 솔라리아</span><span class="al-m">12/22–26 · 스마트 체크인 631E61530B<span class="paytag">💳 현장 카드 €936</span></span></span>
         <span class="al-go">확인서 ›</span>
       </button>
       <button type="button" class="al" data-doc="guestpass">
@@ -719,7 +753,7 @@
       </button>
       <button type="button" class="al" data-doc="ldn">
         <span class="al-w"><b>1/2</b><i>14:00~</i></span>
-        <span class="al-b"><span class="al-t">🏨 런던 The Crown Hostel (1/2–4)</span><span class="al-m">도미토리 · 도착 후 카드결제 ₩80,758 · 두 분은 클래펌</span></span>
+        <span class="al-b"><span class="al-t">🏨 런던 The Crown Hostel (1/2–4)</span><span class="al-m">도미토리 · 두 분은 클래펌<span class="paytag">💳 현장 카드 £46.98</span></span></span>
         <span class="al-go">확인서 ›</span>
       </button>
       <button type="button" class="al" data-doc="tl0104a">
@@ -765,12 +799,17 @@
       <div class="kv"><div class="k">12/19–20</div><div class="v"><b>호텔 터미널</b> · 트리플룸<br><span class="addr">Via Ponte Seveso 38, 20125 Milano</span><br>체크인 번호 <b>716883215</b> · 현장 €21</div></div>
       <div class="kv"><div class="k">이동</div><div class="v">말펜사 T2 → 카도르나 <b>말펜사 익스프레스</b> 40분(€13) · 중앙역까지 52분</div></div>
     </div>
+    <div class="paybar">
+      <div class="pb-h"><span class="pb-ico" aria-hidden="true">💳</span>12/19 체크인 시 현장 카드 결제 — €21</div>
+      <div class="pb-body">숙박비 ₩176,423은 이미 결제됐고, 리셉션에서 <b>카드로 세금 €21</b>만 내면 돼요. 여권 + 체크인 번호 <b>716883215</b>.</div>
+      <div class="pb-foot">현금은 12/17 바빌라 도시세 <b>€6</b> + 보증금 <b>€10</b>(체크아웃 환불)만.</div>
+    </div>
 
     <h3 class="sec">이렇게 움직여요</h3>
     <div class="plan">
       <div class="day"><div class="d">12/17 목</div><div class="b"><b>06:37 사우샘프턴 센트럴 → 08:41 개트윅</b> → <b>12:50 easyJet</b> → <b>15:50 말펜사 도착</b> → 말펜사 익스프레스 → 숙소. 저녁은 <b>두오모 크리스마스 콘서트 20:00</b>(표는 오늘 15:00 오픈에 맞춰 예약 중) 또는 <b>나빌리 운하</b> 아페리티보·두오모 야경.</div></div>
       <div class="day"><div class="d">12/18 금</div><div class="b">오전 브레라·카스텔로 → <b>12:00 매표소</b> → <b>12:30 최후의 만찬 영어 가이드 투어</b>(확정 · ~13:15) → 트램 16번 → <b>14:15 두오모 게이트 1</b> → <b>14:30 테라스(계단) 입장</b> → 갈레리아.</div></div>
-      <div class="day"><div class="d">12/19 토</div><div class="b">오전 브레라·산 마르코 쪽 카페와 마켓 → <b>15:30 카도르나</b>에서 공항행 → <b>18:05 T1</b>에서 두 분 맞이 → 호텔 터미널 체크인 → 늦은 저녁.</div></div>
+      <div class="day"><div class="d">12/19 토</div><div class="b">오전 브레라·산 마르코 쪽 카페와 마켓 → <b>15:30 카도르나</b>에서 공항행 → <b>18:05 T1</b>에서 두 분 맞이 → 호텔 터미널 체크인<span class="paytag">💳 현장 카드 €21</span> → 늦은 저녁.</div></div>
       <div class="day"><div class="d">12/20 일</div><div class="b"><b>두오모 광장 · 갈레리아</b> 오전(성당 안은 표가 있어야 해서 밖에서) → <b>14:30 호텔 복귀</b> → 14:45 중앙역 → <b>15:19 티라노행</b>.</div></div>
     </div>
 
@@ -843,10 +882,14 @@
       <div class="kv"><div class="k">체크인</div><div class="v">스마트 체크인 완료 · 번호 <b>631E61530B</b> — 도착하면 호스트에게 전화해 <b>카드 결제 후 열쇠</b> (+39 349 731 6449)</div></div>
       <div class="kv"><div class="k">이동</div><div class="v">폰테 가르데나 13:47 → <b>350번 버스</b> 약 25분</div></div>
     </div>
+    <div class="paybar">
+      <div class="pb-h"><span class="pb-ico" aria-hidden="true">💳</span>12/22 도착 시 현장 카드 결제 — €936</div>
+      <div class="pb-body">숙박 <b>€900</b> + 관광세 <b>€36</b>. 선금·보증금 없이 도착해서 카드로 한 번에. 호스트에게 전화해 <b>결제 후 열쇠</b>를 받아요 (+39 349 731 6449).</div>
+    </div>
 
     <h3 class="sec">이렇게 움직여요</h3>
     <div class="plan">
-      <div class="day"><div class="d">12/22 화</div><div class="b">13:47 폰테 가르데나 → 버스 350 → 체크인 → <b>데스파 장보기</b>(첫날은 필수품만).</div></div>
+      <div class="day"><div class="d">12/22 화</div><div class="b">13:47 폰테 가르데나 → 버스 350 → 체크인<span class="paytag">💳 현장 카드 €936</span> → <b>데스파 장보기</b>(첫날은 필수품만).</div></div>
       <div class="day"><div class="d">12/23 수</div><div class="b"><b>장보기 마지막 날</b> — 12/24 오후부터 12/25은 문을 닫아요. 세첼다 케이블카(맑으면) → 저녁 마을 산책.</div></div>
       <div class="day"><div class="d">12/24 목</div><div class="b">마켓 11–17시, <b>18시 남성합창</b>. 저녁 식사는 미리 예약.</div></div>
       <div class="day"><div class="d">12/25 금</div><div class="b">상점·마트 전부 휴무. 아파트 아침 → 알페 디 시우시 산책 → 저녁은 산 재료로 집밥.</div></div>
@@ -1023,10 +1066,14 @@
       <div class="kv"><div class="k">1/4</div><div class="v">09:12 클래펌 정션 → 10:22 사우샘프턴 (3인) · <b>21:00 두 분만 복귀</b></div></div>
       <div class="kv"><div class="k">1/10</div><div class="v">히드로 T4 17:40 KE910 · 13:30 숙소 출발</div></div>
     </div>
+    <div class="paybar">
+      <div class="pb-h"><span class="pb-ico" aria-hidden="true">💳</span>1/2 도착 후 현장 카드 결제 — £46.98</div>
+      <div class="pb-body">숙박비 전액을 도착해서 카드로 (<b>현금 불가</b> · Amex·Visa·Mastercard). 본인 명의 카드와 여권이 있어야 체크인돼요.</div>
+    </div>
 
     <h3 class="sec">이렇게 움직여요</h3>
     <div class="plan">
-      <div class="day"><div class="d">1/2 토</div><div class="b"><b>12:05 STN</b> → 13:11 기차(마운트피쳇 정차) → 토트넘 헤일 → 빅토리아선 → 스톡웰 → 노던선 클래펌. 두 분은 클래펌 체크인, 나는 클래펌 커먼역에서 <b>345번 버스 8분</b>(도보 24분) → <b>The Crown 체크인</b>.</div></div>
+      <div class="day"><div class="d">1/2 토</div><div class="b"><b>12:05 STN</b> → 13:11 기차(마운트피쳇 정차) → 토트넘 헤일 → 빅토리아선 → 스톡웰 → 노던선 클래펌. 두 분은 클래펌 체크인, 나는 클래펌 커먼역에서 <b>345번 버스 8분</b>(도보 24분) → <b>The Crown 체크인</b><span class="paytag">💳 현장 카드 £46.98</span>.</div></div>
       <div class="day"><div class="d">1/3 일</div><div class="b"><b>윈터 원더랜드</b> — 이날이 시즌 마지막 날(표 아직). 하이드 파크 → 나이츠브리지 산책.</div></div>
       <div class="day"><div class="d">1/4 월</div><div class="b"><b>08:50 The Crown 출발</b> → 클래펌 정션역 도보 13분 → <b>09:12 → 사우샘프턴 10:22</b> · 캠퍼스 투어 · 저녁 21:00 두 분만 런던행.</div></div>
       <div class="day"><div class="d">1/5 화</div><div class="b">사우샘프턴에서 과제·시험 준비.</div></div>
@@ -1070,6 +1117,16 @@
   <section class="panel" role="tabpanel" id="p-8" aria-labelledby="tb-8" hidden>
     <div class="chapter"><span class="idx">08</span><h2>체크</h2></div>
     <p class="when">지금 할 일 · 챙길 것 · 현지 요령</p>
+
+    <div class="paybar">
+      <div class="pb-h"><span class="pb-ico" aria-hidden="true">💳</span>체크인 때 현장 카드 결제 3건</div>
+      <ul>
+        <li><span class="dt">12/19</span><span>호텔 터미널(밀라노) <span class="amt">€21</span> 세금</span></li>
+        <li><span class="dt">12/22</span><span>아파트먼트 솔라리아(오르티세이) <span class="amt">€936</span> 숙박 €900 + 관광세 €36</span></li>
+        <li><span class="dt">1/2</span><span>The Crown Hostel &amp; Bar(런던) <span class="amt">£46.98</span> 숙박 전액</span></li>
+      </ul>
+      <div class="pb-foot">숙박비 선결제분은 이미 나갔고, 체크인할 때 <b>카드</b>로만 내면 돼요. 12/17 바빌라만 예외 — <b>현금</b> 도시세 €6 + 보증금 €10(체크아웃 환불).</div>
+    </div>
 
     <h3 class="sec">확정된 표 · 준비할 것</h3>
     <p class="note" style="font-size:.82rem;color:var(--muted);margin:.15rem 0 .55rem">표는 다 있고, 날짜 전에 준비만 하면 되는 것.</p>
@@ -1372,7 +1429,7 @@ var DOCS = {
       ['체크인','14:00 ~ / 체크아웃 11:30'],
       ['체크인 준비','<b>여권(사진 신분증) + 체크인 번호 716883215</b>'],
       ['위치','밀라노 중앙역 도보 5분'],
-      ['결제','₩176,423 선결제 · 현장 €21 세금'],
+      ['결제','₩176,423 선결제 · <b>체크인 시 현장 카드 €21</b> <span class="paytag">💳 현장 결제</span>'],
       ['예약','15450234246251114204 · PIN 271570'],
     ],
     note:'12/19 18:05 말펜사 도착 → 익스프레스로 중앙역 52분 → 호텔. 다음 날 15:19 기차라 14:45에 역으로. 조식은 숙소에서 추가 가능(1인 약 14,840원).'
@@ -1403,7 +1460,7 @@ var DOCS = {
       ['주소','Streda Resciesa 84, 39046 Ortisei (메일에는 86으로 적힌 곳도)'],
       ['호스트','Michael Moroder · Lara Lanfranconi · <b>+39 349 731 6449</b> · info@sal-solaria.it'],
       ['객실','Gusti 아파트 · 부엌 포함 · 성인 3명'],
-      ['결제','도착 시 카드 <b>€900 + 관광세 €36 = €936</b> (선금·보증금 없음)'],
+      ['결제','도착 시 카드 <b>€900 + 관광세 €36 = €936</b> <span class="paytag">💳 현장 결제</span> (선금·보증금 없음)'],
       ['체크인','스마트 체크인 완료 — 번호 <b>631E61530B</b> · 도착 예정 14:00–19:00'],
       ['도착 연락','도착하면 호스트에게 전화. 늦은 밤이면 Antoniusplatz에서 마중 가능하다고 했음'],
       ['체크아웃','12/26 오전 (시간은 호스트와 협의)'],
@@ -1522,7 +1579,7 @@ var DOCS = {
       ['내 예약번호','Booking <b>5257575673</b> · PIN <b>4545</b> (12/30 23:59 GMT까지 무료 취소)'],
       ['체크인','<b>14:00 ~</b> · 24시간 리셉션 · 무료 수하물 보관'],
       ['체크아웃','<b>11:00</b> (숙소 안내에는 10:00으로 적힌 곳도 있어요 — 10시 전에 나오면 확실)'],
-      ['결제','<b>₩80,285 (£46.98) · 숙소 도착 후 카드결제</b> — <b>현금 불가</b> (Amex·Visa·Mastercard)'],
+      ['결제','<b>₩80,285 (£46.98) · 숙소 도착 후 카드결제</b> <span class="paytag">💳 현장 결제</span> — <b>현금 불가</b> (Amex·Visa·Mastercard)'],
       ['체크인 준비','<b>여권(사진 있는 신분증) + 본인 명의 신용카드</b> — 사본·학생증은 안 돼요'],
       ['동선','클래펌 커먼역까지 345번 버스 <b>8분</b>(도보 24분) · 1/4 아침 클래펌 정션역까지 도보 <b>13분</b>(0.9km)'],
       ['1/4','09:12 클래펌 정션 → 사우샘프턴 10:22 · 21:00 두 분만 복귀'],
