@@ -154,6 +154,7 @@
   .paybar .pb-body b{color:var(--ink);font-weight:800}
   .paybar .pb-foot{margin-top:5px;font-size:.78rem;color:var(--ink-2);opacity:.92;line-height:1.45}
   .paybar .pb-foot b{color:var(--rust);font-weight:800}
+  .paybar + .list{margin-top:10px}
   .paytag{
     display:inline-block;font-size:.7rem;font-weight:800;color:#fff6f1;background:var(--rust);
     border-radius:5px;padding:1px 6px;margin-left:5px;vertical-align:1px;white-space:nowrap;letter-spacing:-.01em;
@@ -469,16 +470,6 @@
     <div class="chapter"><span class="idx">Tickets</span><h2>내 표</h2></div>
     <p class="when"><span class="chip">김동영</span> 표를 누르면 원본이 열려요</p>
 
-    <div class="paybar">
-      <div class="pb-h"><span class="pb-ico" aria-hidden="true">💳</span>체크인 때 현장 카드 결제 3건</div>
-      <ul>
-        <li><span class="dt">12/19</span><span>호텔 터미널(밀라노) <span class="amt">€21</span> 세금</span></li>
-        <li><span class="dt">12/22</span><span>아파트먼트 솔라리아(오르티세이) <span class="amt">€936</span> 숙박 €900 + 관광세 €36</span></li>
-        <li><span class="dt">1/2</span><span>The Crown Hostel &amp; Bar(런던) <span class="amt">£46.98</span> 숙박 전액</span></li>
-      </ul>
-      <div class="pb-foot">숙박비 선결제분은 이미 나갔고, 체크인할 때 <b>카드</b>로만 내면 돼요. 12/17 바빌라만 예외 — <b>현금</b> 도시세 €6 + 보증금 €10(체크아웃 환불).</div>
-    </div>
-
     <h3 class="sec">비행기</h3>
 
     <button class="tc" data-doc="ej8307" data-dt="2026-12-17T12:50:00">
@@ -574,6 +565,15 @@
     </button>
 
     <h3 class="sec">숙소</h3>
+    <div class="paybar">
+      <div class="pb-h"><span class="pb-ico" aria-hidden="true">💳</span>체크인 때 현장 카드 결제 3건</div>
+      <ul>
+        <li><span class="dt">12/19</span><span>호텔 터미널(밀라노) <span class="amt">€21</span> 세금</span></li>
+        <li><span class="dt">12/22</span><span>아파트먼트 솔라리아(오르티세이) <span class="amt">€936</span> 숙박 €900 + 관광세 €36</span></li>
+        <li><span class="dt">1/2</span><span>The Crown Hostel &amp; Bar(런던) <span class="amt">£46.98</span> 숙박 전액</span></li>
+      </ul>
+      <div class="pb-foot">숙박비 선결제분은 이미 나갔고, 체크인할 때 <b>카드</b>로만 내면 돼요. 12/17 바빌라만 예외 — <b>현금</b> 도시세 €6 + 보증금 €10(체크아웃 환불).</div>
+    </div>
     <div class="list">
       <button class="row" data-doc="babila"><span class="d">12/17</span><span class="b"><span class="t">바빌라 호스텔 &amp; 바 · 도미토리</span><span class="m">밀라노 · 2박 · 혼자</span></span><span class="arw">›</span></button>
       <button class="row" data-doc="terminal"><span class="d">12/19</span><span class="b"><span class="t">호텔 터미널</span><span class="m">밀라노 · 1박 · 3인<span class="paytag">💳 현장 카드 €21</span></span></span><span class="arw">›</span></button>
