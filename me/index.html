@@ -17,6 +17,7 @@
     --line-2:#c9c7b9;
     --acc:#0d5748;
     --acc-soft:#e3ede8;
+    --time:#1d4e8f;/* 일정 시간 전용 색 — 날짜(--acc)와 구분 */
     --rust:#a94b28;
     --rust-soft:#f5e4db;
     --ticket:#10221f;
@@ -38,6 +39,7 @@
       --line-2:#3b453f;
       --acc:#5fbfa2;
       --acc-soft:#152420;
+      --time:#8ab6f2;/* 일정 시간 전용 색(다크) — 날짜(--acc 민트)와 구분 */
       --rust:#e08a5f;
       --rust-soft:#2a1b14;
       --ticket:#e6ece7;
@@ -415,7 +417,7 @@
   .al-w{flex:0 0 54px;display:flex;flex-direction:column;padding-top:1px}
   .al-w b{
     font-family:"Barlow Condensed","Pretendard",sans-serif;font-size:1.02rem;
-    font-weight:700;color:var(--acc);letter-spacing:.01em;line-height:1.1;white-space:nowrap;
+    font-weight:800;color:var(--time);letter-spacing:.01em;line-height:1.1;white-space:nowrap;
   }
   .al-b{flex:1 1 auto;min-width:0}
   .al-t{display:block;font-size:.88rem;font-weight:700;line-height:1.42;letter-spacing:-.01em}
