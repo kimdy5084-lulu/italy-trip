@@ -23,6 +23,7 @@
     --ticket:#2a241d;
     --ticket-ink:#f6efe1;
     --ticket-muted:#c3b7a1;
+    --time:#1d4e8f;/* 일정 시각 전용 색 — 날짜(--terra)와 구분 */
     --fs:1;
     --shadow:0 1px 2px rgba(70,52,30,.06), 0 10px 26px -22px rgba(70,52,30,.55);
     --on-terra:#fff9f2;
@@ -45,12 +46,13 @@
       --ticket:#efe7d6;
       --ticket-ink:#221c16;
       --ticket-muted:#6b5f4c;
+      --time:#8ab6f2;/* 일정 시각 전용 색(다크) */
       --shadow:0 1px 2px rgba(0,0,0,.5), 0 12px 30px -22px rgba(0,0,0,.95);
       --on-terra:#1a0f0b;
     }
   }
   *{box-sizing:border-box}
-  html{font-size:15px; -webkit-text-size-adjust:100%}
+  html{font-size:15.5px; -webkit-text-size-adjust:100%}
   html,body{margin:0;padding:0}
   body{
     background:var(--paper);
@@ -560,51 +562,69 @@
   .step .st b{font-weight:800}
   .step .st span{color:var(--ticket-muted)}
 
-  /* ---------- ticket time list (new) ---------- */
-  .tkhint{font-size:.8rem;line-height:1.5;color:var(--muted);margin:2px 0 12px}
+  /* ---------- ticket time list (날짜 묶음 · 시각 색 · 지도 줄 분리) ---------- */
+  .tkhint{font-size:.82rem;line-height:1.6;color:var(--muted);margin:2px 0 14px}
   .tkhint b{color:var(--ink-soft)}
   .bigsec{
     font-family:"Hahmlet","Pretendard",serif;font-size:1.08rem;font-weight:700;
     color:var(--ink);margin:1.9rem 0 .35rem;display:flex;align-items:center;gap:8px;
     line-height:1.3;
   }
+  .tkdays{margin-top:.9rem}
+  .daygrp{margin:0 0 1.3rem}
+  .daygrp:last-child{margin-bottom:.35rem}
+  .day-hd{
+    display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;
+    margin:0 0 .55rem;padding:0 2px 7px;border-bottom:2px solid var(--line-2);
+  }
+  .day-hd .dh-d{
+    font-family:"Barlow Condensed","Pretendard",sans-serif;font-size:1.24rem;font-weight:800;
+    letter-spacing:.04em;color:var(--terra);line-height:1.05;white-space:nowrap;
+  }
+  .day-hd .dh-d i{font-style:normal;font-size:.9rem;font-weight:700;color:var(--muted);margin-left:2px;letter-spacing:.02em}
+  .day-hd .dh-t{font-size:.84rem;font-weight:700;color:var(--muted);letter-spacing:-.01em;line-height:1.45}
   .alltk{
     background:var(--card);border:1px solid var(--line-2);border-radius:14px;
-    overflow:hidden;box-shadow:var(--shadow);margin-top:2px;
+    overflow:hidden;box-shadow:var(--shadow);
   }
+  .alrow + .alrow{border-top:1px solid var(--line)}
   .al{
-    display:flex;align-items:center;gap:9px;width:100%;text-align:left;
-    appearance:none;font:inherit;color:inherit;background:transparent;
-    border:0;border-bottom:1px dashed var(--line);
-    padding:8px 10px 8px 11px;min-height:48px;cursor:pointer;
+    display:flex;align-items:flex-start;gap:10px;width:100%;text-align:left;
+    appearance:none;font:inherit;color:inherit;background:transparent;border:0;
+    padding:12px 11px 8px 13px;cursor:pointer;
   }
-  .al:last-child{border-bottom:0}
   .al:active{background:var(--terra-soft)}
-  .al-w{flex:0 0 60px;display:flex;flex-direction:column;line-height:1.12}
+  .al-w{flex:0 0 58px;display:flex;flex-direction:column;padding-top:2px}
   .al-w b{
-    font-family:"Barlow Condensed","Pretendard",sans-serif;font-size:.86rem;
-    font-weight:700;color:var(--terra);letter-spacing:.02em;
-  }
-  .al-w i{
-    font-style:normal;font-family:"JetBrains Mono",monospace;font-size:.74rem;
-    font-weight:700;color:var(--ink-soft);letter-spacing:-.01em;margin-top:1px;
+    font-family:"Barlow Condensed","Pretendard",sans-serif;font-size:1.06rem;
+    font-weight:800;color:var(--time);letter-spacing:.01em;line-height:1.1;white-space:nowrap;
   }
   .al-b{flex:1 1 auto;min-width:0}
-  .al-t{display:block;font-size:.86rem;font-weight:700;line-height:1.3}
-  .al-m{display:block;font-size:.72rem;color:var(--muted);line-height:1.38;margin-top:1px}
+  .al-t{display:block;font-size:.92rem;font-weight:800;line-height:1.4;letter-spacing:-.01em}
+  .al-m{display:block;font-size:.78rem;color:var(--muted);line-height:1.55;margin-top:3px;overflow-wrap:anywhere}
   .al-go{
     flex:0 0 auto;border:1px solid var(--line-2);border-radius:999px;
-    padding:5px 9px;font-size:.7rem;font-weight:800;color:var(--terra);
-    background:var(--paper-2);white-space:nowrap;
+    padding:5px 9px;font-size:.72rem;font-weight:800;color:var(--terra);
+    background:var(--paper-2);white-space:nowrap;margin-top:2px;
   }
   .al-static{cursor:default}
   .al-static:active{background:transparent}
   .al-static .al-go{color:var(--muted);border-style:dashed;background:transparent}
-  .alltk .alrow{border-bottom:1px dashed var(--line)}
-  .alltk .alrow:last-child{border-bottom:0}
-  .alltk .al{border-bottom:0}
-  .almap{display:flex;flex-wrap:wrap;gap:5px;padding:1px 10px 9px 11px}
-  .almap .mapbtn{font-size:.8rem;padding:5px 9px;gap:4px}
+  .almap{
+    display:flex;align-items:flex-start;gap:6px;
+    margin:0 12px 0 13px;padding:8px 0 11px;
+    border-top:1px dashed var(--line-2);
+  }
+  .almap .al-lab{
+    flex:0 0 22px;font-family:"Barlow Condensed","Pretendard",sans-serif;
+    font-size:.68rem;font-weight:800;letter-spacing:.12em;color:var(--muted);
+    line-height:1;padding-top:9px;
+  }
+  .almap .mps{display:flex;flex-wrap:wrap;gap:5px;min-width:0;flex:1 1 auto}
+  .almap .mapbtn{
+    font-size:.76rem;font-weight:700;padding:5px 9px;gap:4px;
+    border:1px solid var(--line);background:var(--paper-2);color:var(--ink-soft);
+  }
 </style>
 </head>
 <body>
@@ -988,184 +1008,239 @@
     </div>
 
     <h3 class="bigsec" id="alltickets">📅 시간순 전체 티켓 한눈에</h3>
-    <p class="tkhint">누르면 그 표의 <b>사진이 화면 가득</b> 열려요. 사진이 없는 칸은 <b>현장 발권</b>·<b>예약만</b>으로 적어 두었어요. 아래 <b>🗺 지도</b> 버튼을 누르면 그 자리가 구글 지도로 열려요.</p>
-    <div class="alltk">
-      <div class="alrow">
-        <button type="button" class="al" data-img="tickets/ke.png" data-label="대한항공 e-티켓 원본 (KE 927 · KE 910)">
-          <span class="al-w"><b>12/19</b><i>12:15</i></span>
-          <span class="al-b"><span class="al-t">✈ KE 927 인천 → 밀라노</span><span class="al-m">T2 12:15 → 말펜사 T1 18:05 · PNR FKAVXZ</span></span>
-          <span class="al-go">사진</span>
-        </button>
-        <div class="almap"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Incheon+International+Airport+Terminal+2">🗺 인천공항 T2 지도</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Milan+Malpensa+Airport+Terminal+1">🗺 말펜사 T1 지도</a></div>
-      </div>
-      <div class="alrow">
-        <a class="al" href="https://drive.google.com/file/d/1omrqQfO1lLPogsPCEA7aIL1EI5Cg4GGR/view?usp=drivesdk" target="_blank" rel="noopener" style="text-decoration:none">
-          <span class="al-w"><b>12/19</b><i>14:00~</i></span>
-          <span class="al-b"><span class="al-t">🏨 밀라노 호텔 터미널</span><span class="al-m">여권 + 체크인 번호 716883215 · <span class="paytag">💳 현장 카드 €21</span></span></span>
-          <span class="al-go">확인서 ›</span>
-        </a>
-        <div class="almap"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Hotel+Terminal%2C+Via+Ponte+Seveso+38%2C+Milano">🗺 숙소 지도</a></div>
-      </div>
-      <div class="alrow">
-        <div class="al al-static">
-          <span class="al-w"><b>12/20</b><i>15:19</i></span>
-          <span class="al-b"><span class="al-t">🚆 밀라노 중앙역 → 티라노 17:52</span><span class="al-m">직통 2시간 33분 · 표는 역에서 사요</span></span>
-          <span class="al-go">현장 발권</span>
+    <p class="tkhint">날짜 제목 아래에 그날 일정이 시간순으로 모여 있어요. 각 줄 <b>왼쪽 파란 시각</b>이 그 일정의 시간이고, 줄을 누르면 표 사진이 <b>화면 가득</b> 열려요. 점선 아래 <b>지도</b> 줄을 누르면 그 자리가 구글 지도로 열리고, 사진이 없는 칸은 <b>현장 발권</b>·<b>확인서</b>로 적어 두었어요.</p>
+    <div class="tkdays">
+      <section class="daygrp">
+        <h4 class="day-hd"><span class="dh-d">12/19 <i>토</i></span><span class="dh-t">인천 출발 · 밀라노 합류</span></h4>
+        <div class="alltk">
+          <div class="alrow">
+            <button type="button" class="al" data-img="tickets/ke.png" data-label="대한항공 e-티켓 원본 (KE 927 · KE 910)">
+              <span class="al-w"><b>12:15</b></span>
+              <span class="al-b"><span class="al-t">✈ KE 927 인천 → 밀라노</span><span class="al-m">T2 12:15 → 말펜사 T1 18:05 · PNR FKAVXZ</span></span>
+              <span class="al-go">사진</span>
+            </button>
+            <div class="almap"><span class="al-lab">지도</span><div class="mps"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Incheon+International+Airport+Terminal+2">🗺 인천공항 T2 지도</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Milan+Malpensa+Airport+Terminal+1">🗺 말펜사 T1 지도</a></div></div>
+          </div>
+          <div class="alrow">
+            <a class="al" href="https://drive.google.com/file/d/1omrqQfO1lLPogsPCEA7aIL1EI5Cg4GGR/view?usp=drivesdk" target="_blank" rel="noopener" style="text-decoration:none">
+              <span class="al-w"><b>14:00~</b></span>
+              <span class="al-b"><span class="al-t">🏨 밀라노 호텔 터미널</span><span class="al-m">여권 + 체크인 번호 716883215 · <span class="paytag">💳 현장 카드 €21</span></span></span>
+              <span class="al-go">확인서 ›</span>
+            </a>
+            <div class="almap"><span class="al-lab">지도</span><div class="mps"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Hotel+Terminal%2C+Via+Ponte+Seveso+38%2C+Milano">🗺 숙소 지도</a></div></div>
+          </div>
         </div>
-        <div class="almap"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Milano+Centrale+railway+station">🗺 밀라노 중앙역 지도</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Tirano+railway+station">🗺 티라노역 지도</a></div>
-      </div>
-      <div class="alrow">
-        <a class="al" href="https://drive.google.com/file/d/1dB94fgZh-uC9aJNLoNz_K5KBSh5PFfol/view?usp=drivesdk" target="_blank" rel="noopener" style="text-decoration:none">
-          <span class="al-w"><b>12/20</b><i>20:00</i></span>
-          <span class="al-b"><span class="al-t">🏨 티라노 베르니나 뷰 B 열쇠</span><span class="al-m">20시 넘으면 +39 331 304 4730 · 와이파이 Berninaview8</span></span>
-          <span class="al-go">확인서 ›</span>
-        </a>
-        <div class="almap"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Bernina+View+B%2C+Viale+Italia+101%2C+Tirano">🗺 숙소 지도</a></div>
-      </div>
-      <div class="alrow">
-        <button type="button" class="al" data-img="tickets/rhb.png" data-label="베르니나 왕복 원본 (3명)">
-          <span class="al-w"><b>12/21</b><i>하루</i></span>
-          <span class="al-b"><span class="al-t">🚞 베르니나선 티라노 ↔ 생모리츠</span><span class="al-m">3명 왕복 · 날짜 지정 · 역에서 시간 확인</span></span>
-          <span class="al-go">사진</span>
-        </button>
-        <div class="almap"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Tirano+railway+station">🗺 티라노역 지도</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=St.+Moritz+railway+station">🗺 생모리츠역 지도</a></div>
-      </div>
-      <div class="alrow">
-        <div class="al al-static">
-          <span class="al-w"><b>12/22</b><i>06:10</i></span>
-          <span class="al-b"><span class="al-t">🚆 티라노 → 밀라노 08:41</span><span class="al-m">첫차 · 표는 역에서 사요 · 05:50 숙소 출발</span></span>
-          <span class="al-go">현장 발권</span>
+      </section>
+      <section class="daygrp">
+        <h4 class="day-hd"><span class="dh-d">12/20 <i>일</i></span><span class="dh-t">티라노로 이동</span></h4>
+        <div class="alltk">
+          <div class="alrow">
+            <div class="al al-static">
+              <span class="al-w"><b>15:19</b></span>
+              <span class="al-b"><span class="al-t">🚆 밀라노 중앙역 → 티라노 17:52</span><span class="al-m">직통 2시간 33분 · 표는 역에서 사요</span></span>
+              <span class="al-go">현장 발권</span>
+            </div>
+            <div class="almap"><span class="al-lab">지도</span><div class="mps"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Milano+Centrale+railway+station">🗺 밀라노 중앙역 지도</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Tirano+railway+station">🗺 티라노역 지도</a></div></div>
+          </div>
+          <div class="alrow">
+            <a class="al" href="https://drive.google.com/file/d/1dB94fgZh-uC9aJNLoNz_K5KBSh5PFfol/view?usp=drivesdk" target="_blank" rel="noopener" style="text-decoration:none">
+              <span class="al-w"><b>20:00</b></span>
+              <span class="al-b"><span class="al-t">🏨 티라노 베르니나 뷰 B 열쇠</span><span class="al-m">20시 넘으면 +39 331 304 4730 · 와이파이 Berninaview8</span></span>
+              <span class="al-go">확인서 ›</span>
+            </a>
+            <div class="almap"><span class="al-lab">지도</span><div class="mps"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Bernina+View+B%2C+Viale+Italia+101%2C+Tirano">🗺 숙소 지도</a></div></div>
+          </div>
         </div>
-        <div class="almap"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Tirano+railway+station">🗺 티라노역 지도</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Milano+Centrale+railway+station">🗺 밀라노 중앙역 지도</a></div>
-      </div>
-      <div class="alrow">
-        <button type="button" class="al" data-img="tickets/tt-ec41.png" data-label="트레니탈리아 원본 (EC 41 + RV 3758)">
-          <span class="al-w"><b>12/22</b><i>10:04</i></span>
-          <span class="al-b"><span class="al-t">🚆 EC 41 밀라노 → 베로나 11:28</span><span class="al-m">이어서 11:50 RV 3758 → 폰테 가르데나 · PNR GHMA2N</span></span>
-          <span class="al-go">사진</span>
-        </button>
-        <div class="almap"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Milano+Centrale+railway+station">🗺 밀라노 중앙역 지도</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Verona+Porta+Nuova+railway+station">🗺 베로나 역 지도</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Ponte+Gardena-Laion+railway+station">🗺 폰테 가르데나역 지도</a></div>
-      </div>
-      <div class="alrow">
-        <a class="al" href="https://drive.google.com/file/d/1t_2mSUSGcdPTo608S1nzJaoQy58cO3Gd/view?usp=drivesdk" target="_blank" rel="noopener" style="text-decoration:none">
-          <span class="al-w"><b>12/22</b><i>오후</i></span>
-          <span class="al-b"><span class="al-t">🏨 오르티세이 아파트먼츠 솔라리아</span><span class="al-m">스마트 체크인 631E61530B · <span class="paytag">💳 현장 카드 €936</span></span></span>
-          <span class="al-go">확인서 ›</span>
-        </a>
-        <div class="almap"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Apartments+Solaria%2C+Streda+Resciesa+84%2C+Ortisei">🗺 숙소 지도</a></div>
-      </div>
-      <div class="alrow">
-        <button type="button" class="al" data-img="tickets/guestpass.png" data-label="발 가르데나 게스트 패스 QR">
-          <span class="al-w"><b>12/22</b><i>~26일</i></span>
-          <span class="al-b"><span class="al-t">🚌 돌로미테 무료 버스 패스</span><span class="al-m">숙박 기간 버스·지역열차 무료 · 기사에게 QR</span></span>
-          <span class="al-go">QR</span>
-        </button>
-        <div class="almap"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&amp;query=Ortisei%2C+Val+Gardena">🗺 오르티세이 지도</a></div>
-      </div>
-      <div class="alrow">
-        <button type="button" class="al" data-img="tickets/tt-fr9723.png" data-label="트레니탈리아 원본 (R 16039 + FR 9723)">
-          <span class="al-w"><b>12/26</b><i>10:31</i></span>
-          <span class="al-b"><span class="al-t">🚆 R 16039 볼차노 → 베로나 12:19</span><span class="al-m">이어서 13:00 FR 9723 → 메스트레 14:00 · PNR GHFVLN</span></span>
-          <span class="al-go">사진</span>
-        </button>
-        <div class="almap"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Bolzano%2FBozen+railway+station">🗺 볼차노역 지도</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Verona+Porta+Nuova+railway+station">🗺 베로나 역 지도</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Venezia+Mestre+railway+station">🗺 메스트레역 지도</a></div>
-      </div>
-      <div class="alrow">
-        <a class="al" href="https://drive.google.com/file/d/1dJkH84xxDAIpb-LeIaD9N3YwJkfgIA8Z/view?usp=drivesdk" target="_blank" rel="noopener" style="text-decoration:none">
-          <span class="al-w"><b>12/26</b><i>14:00</i></span>
-          <span class="al-b"><span class="al-t">🏨 베네치아 라 베네치아 스테이션</span><span class="al-m">메스트레 · 20분 전 전화 Mahadi +39 329 239 9053</span></span>
-          <span class="al-go">확인서 ›</span>
-        </a>
-        <div class="almap"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=La+Venezia+Station+Residence%2C+Via+Monte+San+Michele+51%2C+Mestre">🗺 숙소 지도</a></div>
-      </div>
-      <div class="alrow">
-        <button type="button" class="al" data-img="tickets/tt-fr9401.png" data-label="트레니탈리아 원본 (FR 9401)">
-          <span class="al-w"><b>12/29</b><i>05:38</i></span>
-          <span class="al-b"><span class="al-t">🚆 FR 9401 메스트레 → 피렌체 07:39</span><span class="al-m">새벽 기차 · 05:10 숙소 출발 · PNR GFB6KN</span></span>
-          <span class="al-go">사진</span>
-        </button>
-        <div class="almap"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Venezia+Mestre+railway+station">🗺 메스트레역 지도</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Firenze+Santa+Maria+Novella+railway+station">🗺 피렌체 SMN역 지도</a></div>
-      </div>
-      <div class="alrow">
-        <a class="al" href="https://drive.google.com/file/d/1jkL7qLe6pTikW1cFdigio1n5z3BVCUlq/view?usp=drivesdk" target="_blank" rel="noopener" style="text-decoration:none">
-          <span class="al-w"><b>12/29</b><i>15:00~</i></span>
-          <span class="al-b"><span class="al-t">🏨 피렌체 27 aprile bed and car</span><span class="al-m">아침 도착 — 도착 1시간 전 +39 055 872 2120 전화 필수</span></span>
-          <span class="al-go">확인서 ›</span>
-        </a>
-        <div class="almap"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=27+Aprile%2C+Via+27+Aprile+2%2C+Firenze">🗺 숙소 지도</a></div>
-      </div>
-      <div class="alrow">
-        <button type="button" class="al" data-img="tickets/tt-fr9591.png" data-label="트레니탈리아 원본 (FR 9591)">
-          <span class="al-w"><b>12/31</b><i>07:05</i></span>
-          <span class="al-b"><span class="al-t">🚆 FR 9591 피렌체 → 로마 08:38</span><span class="al-m">PNR GF6755 · 06:40 숙소 출발</span></span>
-          <span class="al-go">사진</span>
-        </button>
-        <div class="almap"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Firenze+Santa+Maria+Novella+railway+station">🗺 피렌체 SMN역 지도</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Roma+Termini+railway+station">🗺 로마 테르미니역 지도</a></div>
-      </div>
-      <div class="alrow">
-        <a class="al" href="https://drive.google.com/file/d/1jt05JcVcvuOivOIAC6b02QMM7fusVItx/view?usp=drivesdk" target="_blank" rel="noopener" style="text-decoration:none">
-          <span class="al-w"><b>12/31</b><i>13:00</i></span>
-          <span class="al-b"><span class="al-t">🏨 로마 메룰라나 스타</span><span class="al-m">비아 메룰라나 240 · 여권 + 체크인 번호 8261024046670935</span></span>
-          <span class="al-go">확인서 ›</span>
-        </a>
-        <div class="almap"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Merulana+Star%2C+Via+Merulana+240%2C+Roma">🗺 숙소 지도</a></div>
-      </div>
-      <div class="alrow">
-        <button type="button" class="al" data-img="tickets/fr2673.png" data-label="라이언에어 예약 확인 원본 (FR 2673)">
-          <span class="al-w"><b>1/2</b><i>10:25</i></span>
-          <span class="al-b"><span class="al-t">✈ FR 2673 로마 참피노 → 런던 스탠스테드</span><span class="al-m">12:05 도착 · PNR A2Q8FM · 좌석 22B · 탑승권은 앱</span></span>
-          <span class="al-go">사진</span>
-        </button>
-        <div class="almap"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Rome+Ciampino+Airport">🗺 참피노 공항 지도</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=London+Stansted+Airport">🗺 스탠스테드 공항 지도</a></div>
-      </div>
-      <div class="alrow">
-        <button type="button" class="al" data-img="tickets/tl-0102.png" data-label="트레인라인 1/2 원본 (스탠스테드 → 토트넘 헤일)">
-          <span class="al-w"><b>1/2</b><i>13:11</i></span>
-          <span class="al-b"><span class="al-t">🚆 스탠스테드 → 토트넘 헤일 13:45</span><span class="al-m">마운트피쳇에 서는 열차 · 3명</span></span>
-          <span class="al-go">사진</span>
-        </button>
-        <div class="almap"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=London+Stansted+Airport">🗺 스탠스테드 공항 지도</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Tottenham+Hale+station">🗺 토트넘 헤일역 지도</a></div>
-      </div>
-      <div class="alrow">
-        <a class="al" href="https://drive.google.com/file/d/1hMP12z2blZa-TCLI0k2-Cd6pDTcP-0bG/view?usp=drivesdk" target="_blank" rel="noopener" style="text-decoration:none">
-          <span class="al-w"><b>1/2</b><i>15:00</i></span>
-          <span class="al-b"><span class="al-t">🏨 클래펌 숙소 체크인</span><span class="al-m">7 Oaklands Place · 도어락 번호는 숙소 메시지 · Sarah +44 7887 718048</span></span>
-          <span class="al-go">확인서 ›</span>
-        </a>
-        <div class="almap"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=7+Oaklands+Place%2C+Lambeth%2C+London+SW4+7BY">🗺 숙소 지도</a></div>
-      </div>
-      <div class="alrow">
-        <button type="button" class="al" data-img="tickets/tl-0104a.png" data-label="트레인라인 1/4 가는 표 · 최은경 님 (TTCEFREQNFT · 일반 성인 £14.70)">
-          <span class="al-w"><b>1/4</b><i>09:12</i></span>
-          <span class="al-b"><span class="al-t">🚆 클래펌 정션 → 사우샘프턴 10:22</span><span class="al-m">지정 열차 · 내 표 일반 성인 £14.70</span></span>
-          <span class="al-go">사진</span>
-        </button>
-        <div class="almap"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Clapham+Junction+railway+station">🗺 클래펌 정션역 지도</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Southampton+Central+railway+station">🗺 사우샘프턴 역 지도</a></div>
-      </div>
-      <div class="alrow">
-        <button type="button" class="al" data-img="tickets/tl-0104b.png" data-label="트레인라인 1/4 오는 표 · 최은경 님 (TTCEFQ5BZMM · £10.10)">
-          <span class="al-w"><b>1/4</b><i>21:00</i></span>
-          <span class="al-b"><span class="al-t">🚆 사우샘프턴 → 클래펌 정션 22:15</span><span class="al-m">두 분만 · 내 표 £10.10</span></span>
-          <span class="al-go">사진</span>
-        </button>
-        <div class="almap"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Southampton+Central+railway+station">🗺 사우샘프턴 역 지도</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Clapham+Junction+railway+station">🗺 클래펌 정션역 지도</a></div>
-      </div>
-      <div class="alrow">
-        <button type="button" class="al" data-img="tickets/phantom-j20.png" data-label="오페라의 유령 티켓 · Grand Circle J20">
-          <span class="al-w"><b>1/6</b><i>14:30</i></span>
-          <span class="al-b"><span class="al-t">🎭 오페라의 유령</span><span class="al-m">그랜드 서클 J19·J20 · 13:50까지 도착 · 26344B-6FYNQ6YHXP</span></span>
-          <span class="al-go">QR</span>
-        </button>
-        <div class="almap"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=His+Majesty%27s+Theatre%2C+57+Haymarket%2C+London+SW1Y+4QL">🗺 극장 지도</a></div>
-      </div>
-      <div class="alrow">
-        <button type="button" class="al" data-img="tickets/ke.png" data-label="대한항공 e-티켓 원본 (KE 927 · KE 910)">
-          <span class="al-w"><b>1/10</b><i>17:40</i></span>
-          <span class="al-b"><span class="al-t">✈ KE 910 히드로 T4 → 인천</span><span class="al-m">1/11 15:10 도착 · PNR FKAVXZ · 위탁 1개</span></span>
-          <span class="al-go">사진</span>
-        </button>
-        <div class="almap"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=London+Heathrow+Airport+Terminal+4">🗺 히드로 T4 지도</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Incheon+International+Airport+Terminal+2">🗺 인천공항 T2 지도</a></div>
-      </div>
+      </section>
+      <section class="daygrp">
+        <h4 class="day-hd"><span class="dh-d">12/21 <i>월</i></span><span class="dh-t">베르니나선 당일치기</span></h4>
+        <div class="alltk">
+          <div class="alrow">
+            <button type="button" class="al" data-img="tickets/rhb.png" data-label="베르니나 왕복 원본 (3명)">
+              <span class="al-w"><b>하루</b></span>
+              <span class="al-b"><span class="al-t">🚞 베르니나선 티라노 ↔ 생모리츠</span><span class="al-m">3명 왕복 · 날짜 지정 · 역에서 시간 확인</span></span>
+              <span class="al-go">사진</span>
+            </button>
+            <div class="almap"><span class="al-lab">지도</span><div class="mps"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Tirano+railway+station">🗺 티라노역 지도</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=St.+Moritz+railway+station">🗺 생모리츠역 지도</a></div></div>
+          </div>
+        </div>
+      </section>
+      <section class="daygrp">
+        <h4 class="day-hd"><span class="dh-d">12/22 <i>화</i></span><span class="dh-t">오르티세이로 · 돌로미테 4박</span></h4>
+        <div class="alltk">
+          <div class="alrow">
+            <div class="al al-static">
+              <span class="al-w"><b>06:10</b></span>
+              <span class="al-b"><span class="al-t">🚆 티라노 → 밀라노 08:41</span><span class="al-m">첫차 · 표는 역에서 사요 · 05:50 숙소 출발</span></span>
+              <span class="al-go">현장 발권</span>
+            </div>
+            <div class="almap"><span class="al-lab">지도</span><div class="mps"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Tirano+railway+station">🗺 티라노역 지도</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Milano+Centrale+railway+station">🗺 밀라노 중앙역 지도</a></div></div>
+          </div>
+          <div class="alrow">
+            <button type="button" class="al" data-img="tickets/tt-ec41.png" data-label="트레니탈리아 원본 (EC 41 + RV 3758)">
+              <span class="al-w"><b>10:04</b></span>
+              <span class="al-b"><span class="al-t">🚆 EC 41 밀라노 → 베로나 11:28</span><span class="al-m">이어서 11:50 RV 3758 → 폰테 가르데나 · PNR GHMA2N</span></span>
+              <span class="al-go">사진</span>
+            </button>
+            <div class="almap"><span class="al-lab">지도</span><div class="mps"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Milano+Centrale+railway+station">🗺 밀라노 중앙역 지도</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Verona+Porta+Nuova+railway+station">🗺 베로나 역 지도</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Ponte+Gardena-Laion+railway+station">🗺 폰테 가르데나역 지도</a></div></div>
+          </div>
+          <div class="alrow">
+            <a class="al" href="https://drive.google.com/file/d/1t_2mSUSGcdPTo608S1nzJaoQy58cO3Gd/view?usp=drivesdk" target="_blank" rel="noopener" style="text-decoration:none">
+              <span class="al-w"><b>오후</b></span>
+              <span class="al-b"><span class="al-t">🏨 오르티세이 아파트먼츠 솔라리아</span><span class="al-m">스마트 체크인 631E61530B · <span class="paytag">💳 현장 카드 €936</span></span></span>
+              <span class="al-go">확인서 ›</span>
+            </a>
+            <div class="almap"><span class="al-lab">지도</span><div class="mps"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Apartments+Solaria%2C+Streda+Resciesa+84%2C+Ortisei">🗺 숙소 지도</a></div></div>
+          </div>
+          <div class="alrow">
+            <button type="button" class="al" data-img="tickets/guestpass.png" data-label="발 가르데나 게스트 패스 QR">
+              <span class="al-w"><b>~26일</b></span>
+              <span class="al-b"><span class="al-t">🚌 돌로미테 무료 버스 패스</span><span class="al-m">숙박 기간 버스·지역열차 무료 · 기사에게 QR</span></span>
+              <span class="al-go">QR</span>
+            </button>
+            <div class="almap"><span class="al-lab">지도</span><div class="mps"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&amp;query=Ortisei%2C+Val+Gardena">🗺 오르티세이 지도</a></div></div>
+          </div>
+        </div>
+      </section>
+      <section class="daygrp">
+        <h4 class="day-hd"><span class="dh-d">12/26 <i>토</i></span><span class="dh-t">베네치아로</span></h4>
+        <div class="alltk">
+          <div class="alrow">
+            <button type="button" class="al" data-img="tickets/tt-fr9723.png" data-label="트레니탈리아 원본 (R 16039 + FR 9723)">
+              <span class="al-w"><b>10:31</b></span>
+              <span class="al-b"><span class="al-t">🚆 R 16039 볼차노 → 베로나 12:19</span><span class="al-m">이어서 13:00 FR 9723 → 메스트레 14:00 · PNR GHFVLN</span></span>
+              <span class="al-go">사진</span>
+            </button>
+            <div class="almap"><span class="al-lab">지도</span><div class="mps"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Bolzano%2FBozen+railway+station">🗺 볼차노역 지도</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Verona+Porta+Nuova+railway+station">🗺 베로나 역 지도</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Venezia+Mestre+railway+station">🗺 메스트레역 지도</a></div></div>
+          </div>
+          <div class="alrow">
+            <a class="al" href="https://drive.google.com/file/d/1dJkH84xxDAIpb-LeIaD9N3YwJkfgIA8Z/view?usp=drivesdk" target="_blank" rel="noopener" style="text-decoration:none">
+              <span class="al-w"><b>14:00</b></span>
+              <span class="al-b"><span class="al-t">🏨 베네치아 라 베네치아 스테이션</span><span class="al-m">메스트레 · 20분 전 전화 Mahadi +39 329 239 9053</span></span>
+              <span class="al-go">확인서 ›</span>
+            </a>
+            <div class="almap"><span class="al-lab">지도</span><div class="mps"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=La+Venezia+Station+Residence%2C+Via+Monte+San+Michele+51%2C+Mestre">🗺 숙소 지도</a></div></div>
+          </div>
+        </div>
+      </section>
+      <section class="daygrp">
+        <h4 class="day-hd"><span class="dh-d">12/29 <i>화</i></span><span class="dh-t">피렌체로</span></h4>
+        <div class="alltk">
+          <div class="alrow">
+            <button type="button" class="al" data-img="tickets/tt-fr9401.png" data-label="트레니탈리아 원본 (FR 9401)">
+              <span class="al-w"><b>05:38</b></span>
+              <span class="al-b"><span class="al-t">🚆 FR 9401 메스트레 → 피렌체 07:39</span><span class="al-m">새벽 기차 · 05:10 숙소 출발 · PNR GFB6KN</span></span>
+              <span class="al-go">사진</span>
+            </button>
+            <div class="almap"><span class="al-lab">지도</span><div class="mps"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Venezia+Mestre+railway+station">🗺 메스트레역 지도</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Firenze+Santa+Maria+Novella+railway+station">🗺 피렌체 SMN역 지도</a></div></div>
+          </div>
+          <div class="alrow">
+            <a class="al" href="https://drive.google.com/file/d/1jkL7qLe6pTikW1cFdigio1n5z3BVCUlq/view?usp=drivesdk" target="_blank" rel="noopener" style="text-decoration:none">
+              <span class="al-w"><b>15:00~</b></span>
+              <span class="al-b"><span class="al-t">🏨 피렌체 27 aprile bed and car</span><span class="al-m">아침 도착 — 도착 1시간 전 +39 055 872 2120 전화 필수</span></span>
+              <span class="al-go">확인서 ›</span>
+            </a>
+            <div class="almap"><span class="al-lab">지도</span><div class="mps"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=27+Aprile%2C+Via+27+Aprile+2%2C+Firenze">🗺 숙소 지도</a></div></div>
+          </div>
+        </div>
+      </section>
+      <section class="daygrp">
+        <h4 class="day-hd"><span class="dh-d">12/31 <i>목</i></span><span class="dh-t">로마로 · 새해</span></h4>
+        <div class="alltk">
+          <div class="alrow">
+            <button type="button" class="al" data-img="tickets/tt-fr9591.png" data-label="트레니탈리아 원본 (FR 9591)">
+              <span class="al-w"><b>07:05</b></span>
+              <span class="al-b"><span class="al-t">🚆 FR 9591 피렌체 → 로마 08:38</span><span class="al-m">PNR GF6755 · 06:40 숙소 출발</span></span>
+              <span class="al-go">사진</span>
+            </button>
+            <div class="almap"><span class="al-lab">지도</span><div class="mps"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Firenze+Santa+Maria+Novella+railway+station">🗺 피렌체 SMN역 지도</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Roma+Termini+railway+station">🗺 로마 테르미니역 지도</a></div></div>
+          </div>
+          <div class="alrow">
+            <a class="al" href="https://drive.google.com/file/d/1jt05JcVcvuOivOIAC6b02QMM7fusVItx/view?usp=drivesdk" target="_blank" rel="noopener" style="text-decoration:none">
+              <span class="al-w"><b>13:00</b></span>
+              <span class="al-b"><span class="al-t">🏨 로마 메룰라나 스타</span><span class="al-m">비아 메룰라나 240 · 여권 + 체크인 번호 8261024046670935</span></span>
+              <span class="al-go">확인서 ›</span>
+            </a>
+            <div class="almap"><span class="al-lab">지도</span><div class="mps"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Merulana+Star%2C+Via+Merulana+240%2C+Roma">🗺 숙소 지도</a></div></div>
+          </div>
+        </div>
+      </section>
+      <section class="daygrp">
+        <h4 class="day-hd"><span class="dh-d">1/2 <i>토</i></span><span class="dh-t">런던으로</span></h4>
+        <div class="alltk">
+          <div class="alrow">
+            <button type="button" class="al" data-img="tickets/fr2673.png" data-label="라이언에어 예약 확인 원본 (FR 2673)">
+              <span class="al-w"><b>10:25</b></span>
+              <span class="al-b"><span class="al-t">✈ FR 2673 로마 참피노 → 런던 스탠스테드</span><span class="al-m">12:05 도착 · PNR A2Q8FM · 좌석 22B · 탑승권은 앱</span></span>
+              <span class="al-go">사진</span>
+            </button>
+            <div class="almap"><span class="al-lab">지도</span><div class="mps"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Rome+Ciampino+Airport">🗺 참피노 공항 지도</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=London+Stansted+Airport">🗺 스탠스테드 공항 지도</a></div></div>
+          </div>
+          <div class="alrow">
+            <button type="button" class="al" data-img="tickets/tl-0102.png" data-label="트레인라인 1/2 원본 (스탠스테드 → 토트넘 헤일)">
+              <span class="al-w"><b>13:11</b></span>
+              <span class="al-b"><span class="al-t">🚆 스탠스테드 → 토트넘 헤일 13:45</span><span class="al-m">마운트피쳇에 서는 열차 · 3명</span></span>
+              <span class="al-go">사진</span>
+            </button>
+            <div class="almap"><span class="al-lab">지도</span><div class="mps"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=London+Stansted+Airport">🗺 스탠스테드 공항 지도</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Tottenham+Hale+station">🗺 토트넘 헤일역 지도</a></div></div>
+          </div>
+          <div class="alrow">
+            <a class="al" href="https://drive.google.com/file/d/1hMP12z2blZa-TCLI0k2-Cd6pDTcP-0bG/view?usp=drivesdk" target="_blank" rel="noopener" style="text-decoration:none">
+              <span class="al-w"><b>15:00</b></span>
+              <span class="al-b"><span class="al-t">🏨 클래펌 숙소 체크인</span><span class="al-m">7 Oaklands Place · 도어락 번호는 숙소 메시지 · Sarah +44 7887 718048</span></span>
+              <span class="al-go">확인서 ›</span>
+            </a>
+            <div class="almap"><span class="al-lab">지도</span><div class="mps"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=7+Oaklands+Place%2C+Lambeth%2C+London+SW4+7BY">🗺 숙소 지도</a></div></div>
+          </div>
+        </div>
+      </section>
+      <section class="daygrp">
+        <h4 class="day-hd"><span class="dh-d">1/4 <i>월</i></span><span class="dh-t">사우샘프턴 다녀오기</span></h4>
+        <div class="alltk">
+          <div class="alrow">
+            <button type="button" class="al" data-img="tickets/tl-0104a.png" data-label="트레인라인 1/4 가는 표 · 최은경 님 (TTCEFREQNFT · 일반 성인 £14.70)">
+              <span class="al-w"><b>09:12</b></span>
+              <span class="al-b"><span class="al-t">🚆 클래펌 정션 → 사우샘프턴 10:22</span><span class="al-m">지정 열차 · 내 표 일반 성인 £14.70</span></span>
+              <span class="al-go">사진</span>
+            </button>
+            <div class="almap"><span class="al-lab">지도</span><div class="mps"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Clapham+Junction+railway+station">🗺 클래펌 정션역 지도</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Southampton+Central+railway+station">🗺 사우샘프턴 역 지도</a></div></div>
+          </div>
+          <div class="alrow">
+            <button type="button" class="al" data-img="tickets/tl-0104b.png" data-label="트레인라인 1/4 오는 표 · 최은경 님 (TTCEFQ5BZMM · £10.10)">
+              <span class="al-w"><b>21:00</b></span>
+              <span class="al-b"><span class="al-t">🚆 사우샘프턴 → 클래펌 정션 22:15</span><span class="al-m">두 분만 · 내 표 £10.10</span></span>
+              <span class="al-go">사진</span>
+            </button>
+            <div class="almap"><span class="al-lab">지도</span><div class="mps"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Southampton+Central+railway+station">🗺 사우샘프턴 역 지도</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Clapham+Junction+railway+station">🗺 클래펌 정션역 지도</a></div></div>
+          </div>
+        </div>
+      </section>
+      <section class="daygrp">
+        <h4 class="day-hd"><span class="dh-d">1/6 <i>수</i></span><span class="dh-t">오페라의 유령</span></h4>
+        <div class="alltk">
+          <div class="alrow">
+            <button type="button" class="al" data-img="tickets/phantom-j20.png" data-label="오페라의 유령 티켓 · Grand Circle J20">
+              <span class="al-w"><b>14:30</b></span>
+              <span class="al-b"><span class="al-t">🎭 오페라의 유령</span><span class="al-m">그랜드 서클 J19·J20 · 13:50까지 도착 · 26344B-6FYNQ6YHXP</span></span>
+              <span class="al-go">QR</span>
+            </button>
+            <div class="almap"><span class="al-lab">지도</span><div class="mps"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=His+Majesty%27s+Theatre%2C+57+Haymarket%2C+London+SW1Y+4QL">🗺 극장 지도</a></div></div>
+          </div>
+        </div>
+      </section>
+      <section class="daygrp">
+        <h4 class="day-hd"><span class="dh-d">1/10 <i>일</i></span><span class="dh-t">두 분 출국</span></h4>
+        <div class="alltk">
+          <div class="alrow">
+            <button type="button" class="al" data-img="tickets/ke.png" data-label="대한항공 e-티켓 원본 (KE 927 · KE 910)">
+              <span class="al-w"><b>17:40</b></span>
+              <span class="al-b"><span class="al-t">✈ KE 910 히드로 T4 → 인천</span><span class="al-m">1/11 15:10 도착 · PNR FKAVXZ · 위탁 1개</span></span>
+              <span class="al-go">사진</span>
+            </button>
+            <div class="almap"><span class="al-lab">지도</span><div class="mps"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=London+Heathrow+Airport+Terminal+4">🗺 히드로 T4 지도</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Incheon+International+Airport+Terminal+2">🗺 인천공항 T2 지도</a></div></div>
+          </div>
+        </div>
+      </section>
     </div>
 
     <div class="pager"><button class="next" data-goto="1">밀라노부터 보기 →</button></div>
