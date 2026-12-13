@@ -276,6 +276,23 @@
   }
   .tcard .tn b{color:var(--ticket-ink)}
 
+  /* ---------- 지도 링크 ---------- */
+  .mapbtn{
+    display:inline-flex;align-items:center;gap:5px;text-decoration:none;
+    font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo",system-ui,sans-serif;
+    font-size:.8rem;font-weight:800;line-height:1.2;letter-spacing:.01em;
+    padding:7px 12px;border-radius:999px;white-space:nowrap;
+    border:1px solid var(--line-2);background:var(--paper-2);color:var(--terra);
+  }
+  .mapbtn:active{opacity:.65}
+  .mapbtn.inline{margin-left:7px;vertical-align:middle;font-size:.78rem;padding:5px 10px}
+  .mapline{display:flex;flex-wrap:wrap;gap:6px}
+  .bp > .mapline{padding:10px 18px 16px}
+  .tcard > .mapline{padding:9px 0 0}
+  .bp .mapbtn,.tcard .mapbtn{
+    border-color:var(--bp-line);background:rgba(255,255,255,.09);color:var(--ticket-ink);
+  }
+
   .trlist{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
   .tr{display:flex;gap:10px;padding:10px 13px;border-bottom:1px dashed var(--line)}
   .tr:last-child{border-bottom:0}
@@ -656,6 +673,7 @@
       </div>
       <div class="bp-sub">대한항공 · 항공권 1802253249142 · 좌석은 체크인할 때 정해져요<br><b>09:45까지 인천공항 T2에 도착</b>하세요</div>
       <button class="tkview" data-img="tickets/ke.png" data-label="대한항공 e-티켓 원본 (KE 927 · KE 910)">원본 티켓 보기</button>
+      <div class="mapline"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Incheon+International+Airport+Terminal+2">🗺 인천공항 T2</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Milan+Malpensa+Airport+Terminal+1">🗺 말펜사 T1</a></div>
     </article>
 
     <!-- 12/20 밀라노 → 티라노 (현장 발권) -->
@@ -671,6 +689,7 @@
         <div><span class="lab">표</span><span class="val">역에서 사요</span></div>
       </div>
       <div class="tn">다음 기차는 16:19 → 18:52예요. 티라노 열쇠는 <b>20:00까지</b> 받아야 해요.</div>
+      <div class="mapline"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Milano+Centrale+railway+station">🗺 밀라노 중앙역</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Tirano+railway+station">🗺 티라노역</a></div>
     </article>
 
     <!-- 12/21 베르니나 왕복 -->
@@ -687,6 +706,7 @@
       </div>
       <div class="tn">하루 동안 아무 기차나 타도 돼요 — 역에서 시간을 확인하세요. 국경을 넘으니 <b>여권 실물</b>을 챙기세요.</div>
       <button class="tkview" data-img="tickets/rhb.png" data-label="베르니나 왕복 원본 (3명)">원본 티켓 보기</button>
+      <div class="mapline"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Tirano+railway+station">🗺 티라노역</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=St.+Moritz+railway+station">🗺 생모리츠역</a></div>
     </article>
 
     <!-- 12/22 06:10 티라노 → 밀라노 (현장 발권) -->
@@ -702,6 +722,7 @@
         <div><span class="lab">숙소 출발</span><span class="val">05:50</span></div>
       </div>
       <div class="tn">밀라노에 내려서 <b>10:04 EC 41</b>로 갈아타요.</div>
+      <div class="mapline"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Tirano+railway+station">🗺 티라노역</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Milano+Centrale+railway+station">🗺 밀라노 중앙역</a></div>
     </article>
 
     <!-- 12/22 EC 41 + RV 3758 -->
@@ -729,6 +750,7 @@
       </div>
       <div class="bp-sub">이어서 <b>11:50 베로나 → 폰테 가르데나</b> 기차(자유석)로 갈아타요</div>
       <button class="tkview" data-img="tickets/tt-ec41.png" data-label="트레니탈리아 원본 (EC 41 + RV 3758)">원본 티켓 보기</button>
+      <div class="mapline"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Milano+Centrale+railway+station">🗺 밀라노 중앙역</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Verona+Porta+Nuova+railway+station">🗺 베로나 역</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Ponte+Gardena-Laion+railway+station">🗺 폰테 가르데나역</a></div>
     </article>
 
     <!-- 돌로미테 무료 버스 패스 (12/22~26) -->
@@ -764,6 +786,7 @@
       </div>
       <div class="bp-sub">그 전에 <b>볼차노 10:31 → 베로나 12:19</b> 기차를 타고 와요</div>
       <button class="tkview" data-img="tickets/tt-fr9723.png" data-label="트레니탈리아 원본 (R 16039 + FR 9723)">원본 티켓 보기</button>
+      <div class="mapline"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Bolzano%2FBozen+railway+station">🗺 볼차노역</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Verona+Porta+Nuova+railway+station">🗺 베로나 역</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Venezia+Mestre+railway+station">🗺 메스트레역</a></div>
     </article>
 
     <!-- 12/29 메스트레 → 피렌체 -->
@@ -791,6 +814,7 @@
       </div>
       <div class="bp-sub"><b>새벽 기차예요 — 05:10에 숙소를 나서세요</b></div>
       <button class="tkview" data-img="tickets/tt-fr9401.png" data-label="트레니탈리아 원본 (FR 9401)">원본 티켓 보기</button>
+      <div class="mapline"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Venezia+Mestre+railway+station">🗺 메스트레역</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Firenze+Santa+Maria+Novella+railway+station">🗺 피렌체 SMN역</a></div>
     </article>
 
     <!-- 12/31 피렌체 → 로마 -->
@@ -818,6 +842,7 @@
       </div>
       <div class="bp-sub"><b>06:40에 숙소를 나서면 넉넉해요</b></div>
       <button class="tkview" data-img="tickets/tt-fr9591.png" data-label="트레니탈리아 원본 (FR 9591)">원본 티켓 보기</button>
+      <div class="mapline"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Firenze+Santa+Maria+Novella+railway+station">🗺 피렌체 SMN역</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Roma+Termini+railway+station">🗺 로마 테르미니역</a></div>
     </article>
 
     <!-- 1/2 로마 → 런던 -->
@@ -845,6 +870,7 @@
       </div>
       <div class="bp-sub">라이언에어 · 위탁 20kg 1개 · 기내 가방 2개(우선 탑승) · <b>탑승권은 라이언에어 앱에서만</b> 나와요<br><b>08:20까지 참피노 공항에 도착</b>하세요</div>
       <button class="tkview" data-img="tickets/fr2673.png" data-label="라이언에어 예약 확인 원본 (FR 2673)">원본 티켓 보기</button>
+      <div class="mapline"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Rome+Ciampino+Airport">🗺 참피노 공항</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=London+Stansted+Airport">🗺 스탠스테드 공항</a></div>
     </article>
 
     <!-- 1/2 스탠스테드 → 토트넘 헤일 -->
@@ -861,6 +887,7 @@
       </div>
       <div class="tn"><b>마운트피쳇에 서는 열차</b>여야 해요 — 13:11 · 14:11 · 15:11 중에 타면 됩니다.</div>
       <button class="tkview" data-img="tickets/tl-0102.png" data-label="트레인라인 1/2 원본 (스탠스테드 → 토트넘 헤일)">원본 티켓 보기</button>
+      <div class="mapline"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=London+Stansted+Airport">🗺 스탠스테드 공항</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Tottenham+Hale+station">🗺 토트넘 헤일역</a></div>
     </article>
 
     <!-- 1/4 클래펌 → 사우샘프턴 -->
@@ -877,6 +904,7 @@
       </div>
       <div class="tn">동영이와 함께 사우샘프턴 대학교 캠퍼스 투어를 가는 날이에요. 세 분 표가 따로 발권됐고, 이 책자의 표는 <b>최혜영 님 것(일반 성인 · £14.70)</b>이에요 — 09:12 열차를 꼭 지켜 주세요.</div>
       <button class="tkview" data-img="tickets/tl-0104a.png" data-label="트레인라인 1/4 가는 표 · 최혜영 님 (TTCEFREQNFR · 일반 성인 £14.70)">원본 티켓 보기</button>
+      <div class="mapline"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Clapham+Junction+railway+station">🗺 클래펌 정션역</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Southampton+Central+railway+station">🗺 사우샘프턴 역</a></div>
     </article>
 
     <!-- 1/4 사우샘프턴 → 클래펌 -->
@@ -893,6 +921,7 @@
       </div>
       <div class="tn">지정 열차라 시간을 꼭 지켜 주세요. 런던 숙소로 돌아오는 길이에요.</div>
       <button class="tkview" data-img="tickets/tl-0104b.png" data-label="트레인라인 1/4 오는 표 · 최혜영 님 (TTCEFQ5BZMK · £10.10)">원본 티켓 보기</button>
+      <div class="mapline"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Southampton+Central+railway+station">🗺 사우샘프턴 역</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Clapham+Junction+railway+station">🗺 클래펌 정션역</a></div>
     </article>
 
     <!-- 1/6 오페라의 유령 -->
@@ -941,6 +970,7 @@
       </div>
       <div class="bp-sub">대한항공 · 항공권 1802253249142 · <b>14:30까지 T4에 도착</b>하세요</div>
       <button class="tkview" data-img="tickets/ke.png" data-label="대한항공 e-티켓 원본 (KE 927 · KE 910)">원본 티켓 보기</button>
+      <div class="mapline"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=London+Heathrow+Airport+Terminal+4">🗺 히드로 T4</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Incheon+International+Airport+Terminal+2">🗺 인천공항 T2</a></div>
     </article>
 
     <div class="tipbox">
@@ -1079,7 +1109,8 @@
 
     <div class="stay">
       <div class="row"><div class="k">숙소</div><div class="v"><b>호텔 터미널 (Hotel Terminal)</b></div></div>
-      <div class="row"><div class="k">주소</div><div class="v addr">Via Ponte Seveso 38, 20125 Milano</div></div>
+      <div class="row"><div class="k">주소</div><div class="v addr">Via Ponte Seveso 38, 20125 Milano<a class="mapbtn inline" href="https://www.google.com/maps/search/?api=1&query=Hotel+Terminal%2C+Via+Ponte+Seveso+38%2C+Milano">🗺 숙소 지도</a></div></div>
+      <div class="row"><div class="k">지도</div><div class="v"><div class="mapline"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Milano+Centrale+railway+station">🗺 밀라노 중앙역</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Milan+Malpensa+Airport+Terminal+1">🗺 말펜사 T1</a></div></div></div>
       <div class="row"><div class="k">전화</div><div class="v">+39 02 6671 1381</div></div>
       <div class="row"><div class="k">체크인</div><div class="v">12/19 14:00부터 · 리셉션에서 <b>여권과 체크인 번호 716883215</b>를 보여주세요</div></div>
       <div class="row"><div class="k">체크아웃</div><div class="v">12/20 11:30 · 중앙역까지 걸어서 5분</div></div>
@@ -1140,7 +1171,8 @@
 
     <div class="stay">
       <div class="row"><div class="k">숙소</div><div class="v"><b>베르니나 뷰 B (Bernina View B)</b> · 아파트 한 채</div></div>
-      <div class="row"><div class="k">주소</div><div class="v addr">Viale Italia 101, 23037 Tirano</div></div>
+      <div class="row"><div class="k">주소</div><div class="v addr">Viale Italia 101, 23037 Tirano<a class="mapbtn inline" href="https://www.google.com/maps/search/?api=1&query=Bernina+View+B%2C+Viale+Italia+101%2C+Tirano">🗺 숙소 지도</a></div></div>
+      <div class="row"><div class="k">지도</div><div class="v"><div class="mapline"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Tirano+railway+station">🗺 티라노역</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=St.+Moritz+railway+station">🗺 생모리츠역</a></div></div></div>
       <div class="row"><div class="k">체크인</div><div class="v">12/20 15:00부터<br>열쇠는 <b>역 앞 ‘마르지 바(Margy Bar)’</b>에서 저녁 8시까지 받아요</div></div>
       <div class="row"><div class="k">8시 넘으면</div><div class="v">호스트에게 바로 전화 <b>+39 331 304 4730</b></div></div>
       <div class="row"><div class="k">체크아웃</div><div class="v">12/22 11:00</div></div>
@@ -1199,7 +1231,8 @@
 
     <div class="stay">
       <div class="row"><div class="k">숙소</div><div class="v"><b>아파트먼츠 솔라리아 (Apartments Solaria)</b> · 부엌 있는 아파트</div></div>
-      <div class="row"><div class="k">주소</div><div class="v addr">Streda Resciesa 84, 39046 Ortisei (Val Gardena)</div></div>
+      <div class="row"><div class="k">주소</div><div class="v addr">Streda Resciesa 84, 39046 Ortisei (Val Gardena)<a class="mapbtn inline" href="https://www.google.com/maps/search/?api=1&query=Apartments+Solaria%2C+Streda+Resciesa+84%2C+Ortisei">🗺 숙소 지도</a></div></div>
+      <div class="row"><div class="k">지도</div><div class="v"><div class="mapline"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Ponte+Gardena-Laion+railway+station">🗺 폰테 가르데나역</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Bolzano%2FBozen+railway+station">🗺 볼차노역</a></div></div></div>
       <div class="row"><div class="k">체크인</div><div class="v">12/22 오후 · 스마트 체크인 완료 (번호 <b>631E61530B</b>) · 도착하면 호스트에게 연락</div></div>
       <div class="row"><div class="k">호스트</div><div class="v">Michael·Lara <b>+39 349 731 6449</b> · info@sal-solaria.it</div></div>
       <div class="row"><div class="k">결제</div><div class="v">도착하면 동영이 카드로 <b>€900 + 관광세 €36 = €936</b> <span class="paytag">💳 현장 결제</span> (선금·보증금 없음)</div></div>
@@ -1269,7 +1302,8 @@
 
     <div class="stay">
       <div class="row"><div class="k">숙소</div><div class="v"><b>라 베네치아 스테이션 레지던스</b> · 트리플룸(공용 욕실)</div></div>
-      <div class="row"><div class="k">주소</div><div class="v addr">Via Monte San Michele 51, 내부 4호, 2층 · 30171 Mestre</div></div>
+      <div class="row"><div class="k">주소</div><div class="v addr">Via Monte San Michele 51, 내부 4호, 2층 · 30171 Mestre<a class="mapbtn inline" href="https://www.google.com/maps/search/?api=1&query=La+Venezia+Station+Residence%2C+Via+Monte+San+Michele+51%2C+Mestre">🗺 숙소 지도</a></div></div>
+      <div class="row"><div class="k">지도</div><div class="v"><div class="mapline"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Venezia+Mestre+railway+station">🗺 메스트레역</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Venezia+Santa+Lucia+railway+station">🗺 산타 루치아역</a></div></div></div>
       <div class="row"><div class="k">체크인</div><div class="v">12/26 14:00–23:00 · <b>도착 20분 전에 숙소로 연락</b> (직원이 문 앞에서 맞이해요)</div></div>
       <div class="row"><div class="k">호스트</div><div class="v">Mahadi <b>+39 329 239 9053</b> · 직원 상주 10:00–23:00</div></div>
       <div class="row"><div class="k">현장 결제</div><div class="v">세금·봉사료 <b>£30 정도</b>를 숙소에서 (숙박비는 이미 결제됨)</div></div>
@@ -1327,7 +1361,8 @@
 
     <div class="stay">
       <div class="row"><div class="k">숙소</div><div class="v"><b>27 aprile bed and car</b> — 엄마가 예약한 숙소</div></div>
-      <div class="row"><div class="k">주소</div><div class="v addr">Via 27 Aprile 2, San Marco, 50100 Firenze</div></div>
+      <div class="row"><div class="k">주소</div><div class="v addr">Via 27 Aprile 2, San Marco, 50100 Firenze<a class="mapbtn inline" href="https://www.google.com/maps/search/?api=1&query=27+Aprile%2C+Via+27+Aprile+2%2C+Firenze">🗺 숙소 지도</a></div></div>
+      <div class="row"><div class="k">지도</div><div class="v"><div class="mapline"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Firenze+Santa+Maria+Novella+railway+station">🗺 피렌체 SMN역</a></div></div></div>
       <div class="row"><div class="k">전화</div><div class="v"><b>+39 055 872 2120</b> — 리셉션이 없어서 <b>도착 1시간 전에 꼭 전화</b>해야 문을 열어 줘요</div></div>
       <div class="row"><div class="k">체크인</div><div class="v">12/29 15:00–19:00 · 07:39 도착이라 먼저 전화해 <b>짐 보관</b>을 부탁하고 오후에 다시 전화해 체크인</div></div>
       <div class="row"><div class="k">결제</div><div class="v"><b>€207</b> (숙박 €171 + 도시세 €36) · 현장에서 현금을 요구할 수 있어 <b>현금이나 카드</b>를 준비</div></div>
@@ -1384,7 +1419,8 @@
 
     <div class="stay">
       <div class="row"><div class="k">숙소</div><div class="v"><b>메룰라나 스타 (Merulana Star)</b> · 트리플룸</div></div>
-      <div class="row"><div class="k">주소</div><div class="v addr">Via Merulana 240, Rione Monti, 00185 Roma</div></div>
+      <div class="row"><div class="k">주소</div><div class="v addr">Via Merulana 240, Rione Monti, 00185 Roma<a class="mapbtn inline" href="https://www.google.com/maps/search/?api=1&query=Merulana+Star%2C+Via+Merulana+240%2C+Roma">🗺 숙소 지도</a></div></div>
+      <div class="row"><div class="k">지도</div><div class="v"><div class="mapline"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Roma+Termini+railway+station">🗺 로마 테르미니역</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Rome+Ciampino+Airport">🗺 참피노 공항</a></div></div></div>
       <div class="row"><div class="k">전화</div><div class="v">+39 06 6401 7594</div></div>
       <div class="row"><div class="k">체크인</div><div class="v">12/31 13:00–15:00 · <b>여권과 체크인 번호 8261024046670935</b>를 보여주세요 · 그전에 도착하면 짐을 맡겨 주세요</div></div>
       <div class="row"><div class="k">결제</div><div class="v">숙박비는 이미 결제됨 (현장 결제 없음)</div></div>
@@ -1496,7 +1532,8 @@
 
     <div class="stay">
       <div class="row"><div class="k">숙소</div><div class="v"><b>Central London – Zone 2 En-suite Room</b> · 전용 욕실, 주방·세탁기 공용</div></div>
-      <div class="row"><div class="k">주소</div><div class="v addr">7 Oaklands Place, Lambeth, London SW4 7BY</div></div>
+      <div class="row"><div class="k">주소</div><div class="v addr">7 Oaklands Place, Lambeth, London SW4 7BY<a class="mapbtn inline" href="https://www.google.com/maps/search/?api=1&query=7+Oaklands+Place%2C+Lambeth%2C+London+SW4+7BY">🗺 숙소 지도</a></div></div>
+      <div class="row"><div class="k">지도</div><div class="v"><div class="mapline"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=London+Stansted+Airport">🗺 스탠스테드 공항</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Tottenham+Hale+station">🗺 토트넘 헤일역</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Clapham+Junction+railway+station">🗺 클래펌 정션역</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=London+Heathrow+Airport+Terminal+4">🗺 히드로 T4</a></div></div></div>
       <div class="row"><div class="k">체크인</div><div class="v">1/2 15:00–23:00 · <b>스마트 도어락</b> — 번호는 체크인 전에 숙소가 메시지로 알려줘요</div></div>
       <div class="row"><div class="k">연락처</div><div class="v">Sarah <b>+44 7887 718048</b> (WhatsApp) · Rick +44 7404 707541 (평일 08–16시) · Eduardo +351 920 597 832 (16시–자정)</div></div>
       <div class="row"><div class="k">결제</div><div class="v">£490 미리 결제 완료 (현장 결제 없음)</div></div>

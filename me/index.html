@@ -202,6 +202,30 @@
   }
   h3.sec::after{content:"";flex:1 1 auto;height:1px;background:var(--line)}
 
+  /* ---------- 지도 링크 ---------- */
+  .mapbtn{
+    display:inline-flex;align-items:center;gap:4px;text-decoration:none;
+    font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo",system-ui,sans-serif;
+    font-size:.73rem;font-weight:800;line-height:1.15;letter-spacing:.01em;
+    padding:5px 10px;border-radius:999px;white-space:nowrap;
+    border:1px solid var(--line);background:var(--card);color:var(--acc);
+  }
+  .mapbtn:active{opacity:.6}
+  .mapbtn.inline{margin-left:7px;vertical-align:middle;font-size:.71rem;padding:4px 9px}
+  .mapline{display:flex;flex-wrap:wrap;gap:6px}
+  .tcacts{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end;margin:-3px 0 11px}
+  .lr{display:flex;align-items:stretch;border-bottom:1px dashed var(--line)}
+  .lr:last-child{border-bottom:0}
+  .lr>.row{flex:1 1 auto;min-width:0;border-bottom:0}
+  .lr>.rmap{
+    flex:0 0 auto;display:flex;align-items:center;gap:3px;margin:8px 7px 8px 0;padding:0 10px;
+    border-radius:999px;border:1px solid var(--line);background:var(--paper-2);
+    color:var(--acc);text-decoration:none;font-size:.72rem;font-weight:800;white-space:nowrap;
+  }
+  .lr>.rmap:active{opacity:.6}
+  .docmap{margin:9px 0 3px}
+  .docblk .mapbtn{border-color:rgba(255,255,255,.22);background:rgba(255,255,255,.08);color:#fff}
+
   /* ---------- compact ticket ---------- */
   .tc{
     display:block;width:100%;text-align:left;cursor:pointer;
@@ -481,6 +505,7 @@
       </span>
       <span class="tc-meta"><b>12/17 목</b><span class="mono">KDLNKRP</span><span>좌석 18E · 기내가방만</span><span class="go">탑승권 ›</span></span>
     </button>
+    <div class="mapline tcacts"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=London+Gatwick+Airport">🗺 개트윅 공항</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Milan+Malpensa+Airport+Terminal+2">🗺 말펜사 T2</a></div>
 
     <button class="tc" data-doc="fr2673" data-dt="2027-01-02T10:25:00">
       <span class="tc-top"><span class="tc-kind">✈ Ryanair · 편도</span><span class="tc-code">FR 2673</span></span>
@@ -491,6 +516,7 @@
       </span>
       <span class="tc-meta"><b>1/2 토</b><span class="mono">TBZU6U</span><span>22C · 20kg 1개</span><span class="go">원본 ›</span></span>
     </button>
+    <div class="mapline tcacts"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Rome+Ciampino+Airport">🗺 참피노 공항</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=London+Stansted+Airport">🗺 스탠스테드 공항</a></div>
 
     <h3 class="sec">기차</h3>
 
@@ -503,6 +529,7 @@
       </span>
       <span class="tc-meta"><b>12/17 목</b><span>26-30 RC · £14.65</span><span class="go">원본 ›</span></span>
     </button>
+    <div class="mapline tcacts"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Southampton+Central+railway+station">🗺 사우샘프턴 역</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Gatwick+Airport+railway+station">🗺 개트윅 공항역</a></div>
 
     <button class="tc" data-doc="t1222" data-dt="2026-12-22T10:04:00">
       <span class="tc-top"><span class="tc-kind">🚆 Trenitalia · 밀라노 → 발 가르데나</span><span class="tc-code">EC 41</span></span>
@@ -513,6 +540,7 @@
       </span>
       <span class="tc-meta"><b>12/22 화</b><span class="mono">GHMA2N</span><span>베로나 환승</span><span class="go">원본 ›</span></span>
     </button>
+    <div class="mapline tcacts"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Milano+Centrale+railway+station">🗺 밀라노 중앙역</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Ponte+Gardena-Laion+railway+station">🗺 폰테 가르데나역</a></div>
 
     <button class="tc" data-doc="t1226" data-dt="2026-12-26T10:31:00">
       <span class="tc-top"><span class="tc-kind">🚆 Trenitalia · 볼차노 → 베네치아</span><span class="tc-code">R 16039</span></span>
@@ -523,6 +551,7 @@
       </span>
       <span class="tc-meta"><b>12/26 토</b><span class="mono">GHFVLN</span><span>베로나 환승</span><span class="go">원본 ›</span></span>
     </button>
+    <div class="mapline tcacts"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Bolzano%2FBozen+railway+station">🗺 볼차노역</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Venezia+Mestre+railway+station">🗺 메스트레역</a></div>
 
     <button class="tc" data-doc="t1229" data-dt="2026-12-29T05:38:00">
       <span class="tc-top"><span class="tc-kind">🚆 Trenitalia · 메스트레 → 피렌체</span><span class="tc-code">FR 9401</span></span>
@@ -533,6 +562,7 @@
       </span>
       <span class="tc-meta"><b>12/29 화</b><span class="mono">GFB6KN</span><span>새벽 기차</span><span class="go">원본 ›</span></span>
     </button>
+    <div class="mapline tcacts"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Venezia+Mestre+railway+station">🗺 메스트레역</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Firenze+Santa+Maria+Novella+railway+station">🗺 피렌체 SMN역</a></div>
 
     <button class="tc" data-doc="t1231" data-dt="2026-12-31T07:05:00">
       <span class="tc-top"><span class="tc-kind">🚆 Trenitalia · 피렌체 → 로마</span><span class="tc-code">FR 9591</span></span>
@@ -543,6 +573,7 @@
       </span>
       <span class="tc-meta"><b>12/31 목</b><span class="mono">GF6755</span><span>3인 공동</span><span class="go">원본 ›</span></span>
     </button>
+    <div class="mapline tcacts"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Firenze+Santa+Maria+Novella+railway+station">🗺 피렌체 SMN역</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Roma+Termini+railway+station">🗺 로마 테르미니역</a></div>
 
     <button class="tc" data-doc="tl0102" data-dt="2027-01-02T13:11:00">
       <span class="tc-top"><span class="tc-kind">🚆 Trainline · 스탠스테드 → 토트넘 헤일</span><span class="tc-code">GroupSave</span></span>
@@ -553,6 +584,7 @@
       </span>
       <span class="tc-meta"><b>1/2 토</b><span>오프피크 · 매시 :11편만</span><span class="go">원본 ›</span></span>
     </button>
+    <div class="mapline tcacts"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=London+Stansted+Airport">🗺 스탠스테드 공항</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Tottenham+Hale+station">🗺 토트넘 헤일역</a></div>
 
     <button class="tc" data-doc="tl0104a" data-dt="2027-01-04T09:12:00">
       <span class="tc-top"><span class="tc-kind">🚆 Trainline · 클래펌 정션 → 사우샘프턴</span><span class="tc-code">Advance</span></span>
@@ -563,6 +595,7 @@
       </span>
       <span class="tc-meta"><b>1/4 월</b><span>어드밴스 · 지정 열차</span><span class="go">원본 ›</span></span>
     </button>
+    <div class="mapline tcacts"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Clapham+Junction+railway+station">🗺 클래펌 정션역</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Southampton+Central+railway+station">🗺 사우샘프턴 역</a></div>
 
     <h3 class="sec">숙소</h3>
     <div class="paybar">
@@ -575,14 +608,14 @@
       <div class="pb-foot">숙박비 선결제분은 이미 나갔고, 체크인할 때 <b>카드</b>로만 내면 돼요. 12/17 바빌라만 예외 — <b>현금</b> 도시세 €6 + 보증금 €10(체크아웃 환불).</div>
     </div>
     <div class="list">
-      <button class="row" data-doc="babila"><span class="d">12/17</span><span class="b"><span class="t">바빌라 호스텔 &amp; 바 · 도미토리</span><span class="m">밀라노 · 2박 · 혼자</span></span><span class="arw">›</span></button>
-      <button class="row" data-doc="terminal"><span class="d">12/19</span><span class="b"><span class="t">호텔 터미널</span><span class="m">밀라노 · 1박 · 3인<span class="paytag">💳 현장 카드 €21</span></span></span><span class="arw">›</span></button>
-      <button class="row" data-doc="bernina"><span class="d">12/20</span><span class="b"><span class="t">베르니나 뷰 B</span><span class="m">티라노 · 2박</span></span><span class="arw">›</span></button>
-      <button class="row" data-doc="solaria"><span class="d">12/22</span><span class="b"><span class="t">아파트먼트 솔라리아</span><span class="m">오르티세이 · 4박 · 부엌<span class="paytag">💳 현장 카드 €936</span></span></span><span class="arw">›</span></button>
-      <button class="row" data-doc="lavenzia"><span class="d">12/26</span><span class="b"><span class="t">라 베네치아 스테이션 레지던스</span><span class="m">메스트레 · 3박 · 공용 욕실</span></span><span class="arw">›</span></button>
-      <button class="row" data-doc="firenze27"><span class="d">12/29</span><span class="b"><span class="t">27 아프릴레</span><span class="m">피렌체 · 2박 · 전용 욕실</span></span><span class="arw">›</span></button>
-      <button class="row" data-doc="merulana"><span class="d">12/31</span><span class="b"><span class="t">메룰라나 스타</span><span class="m">로마 · 2박 · 전용 욕실</span></span><span class="arw">›</span></button>
-      <button class="row" data-doc="ldn"><span class="d">1/2</span><span class="b"><span class="t">The Crown Hostel &amp; Bar <span class="tag">확정</span></span><span class="m">1/2–1/4 · 나만 · 도착 후 카드결제 ₩80,758<span class="paytag">💳 £46.98</span></span></span><span class="arw">›</span></button>
+      <div class="lr"><button class="row" data-doc="babila"><span class="d">12/17</span><span class="b"><span class="t">바빌라 호스텔 &amp; 바 · 도미토리</span><span class="m">밀라노 · 2박 · 혼자</span></span><span class="arw">›</span></button><a class="rmap" href="https://www.google.com/maps/search/?api=1&query=Babila+Hostel+%26+Bar%2C+Via+Conservatorio+2a%2C+Milano" aria-label="바빌라 호스텔 지도">🗺 지도</a></div>
+      <div class="lr"><button class="row" data-doc="terminal"><span class="d">12/19</span><span class="b"><span class="t">호텔 터미널</span><span class="m">밀라노 · 1박 · 3인<span class="paytag">💳 현장 카드 €21</span></span></span><span class="arw">›</span></button><a class="rmap" href="https://www.google.com/maps/search/?api=1&query=Hotel+Terminal%2C+Via+Ponte+Seveso+38%2C+Milano" aria-label="호텔 터미널 지도">🗺 지도</a></div>
+      <div class="lr"><button class="row" data-doc="bernina"><span class="d">12/20</span><span class="b"><span class="t">베르니나 뷰 B</span><span class="m">티라노 · 2박</span></span><span class="arw">›</span></button><a class="rmap" href="https://www.google.com/maps/search/?api=1&query=Bernina+View+B%2C+Viale+Italia+101%2C+Tirano" aria-label="베르니나 뷰 B 지도">🗺 지도</a></div>
+      <div class="lr"><button class="row" data-doc="solaria"><span class="d">12/22</span><span class="b"><span class="t">아파트먼트 솔라리아</span><span class="m">오르티세이 · 4박 · 부엌<span class="paytag">💳 현장 카드 €936</span></span></span><span class="arw">›</span></button><a class="rmap" href="https://www.google.com/maps/search/?api=1&query=Apartments+Solaria%2C+Streda+Resciesa+84%2C+Ortisei" aria-label="아파트먼트 솔라리아 지도">🗺 지도</a></div>
+      <div class="lr"><button class="row" data-doc="lavenzia"><span class="d">12/26</span><span class="b"><span class="t">라 베네치아 스테이션 레지던스</span><span class="m">메스트레 · 3박 · 공용 욕실</span></span><span class="arw">›</span></button><a class="rmap" href="https://www.google.com/maps/search/?api=1&query=La+Venezia+Station+Residence%2C+Via+Monte+San+Michele+51%2C+Mestre" aria-label="라 베네치아 지도">🗺 지도</a></div>
+      <div class="lr"><button class="row" data-doc="firenze27"><span class="d">12/29</span><span class="b"><span class="t">27 아프릴레</span><span class="m">피렌체 · 2박 · 전용 욕실</span></span><span class="arw">›</span></button><a class="rmap" href="https://www.google.com/maps/search/?api=1&query=27+Aprile%2C+Via+27+Aprile+2%2C+Firenze" aria-label="27 아프릴레 지도">🗺 지도</a></div>
+      <div class="lr"><button class="row" data-doc="merulana"><span class="d">12/31</span><span class="b"><span class="t">메룰라나 스타</span><span class="m">로마 · 2박 · 전용 욕실</span></span><span class="arw">›</span></button><a class="rmap" href="https://www.google.com/maps/search/?api=1&query=Merulana+Star%2C+Via+Merulana+240%2C+Roma" aria-label="메룰라나 스타 지도">🗺 지도</a></div>
+      <div class="lr"><button class="row" data-doc="ldn"><span class="d">1/2</span><span class="b"><span class="t">The Crown Hostel &amp; Bar <span class="tag">확정</span></span><span class="m">1/2–1/4 · 나만 · 도착 후 카드결제 ₩80,758<span class="paytag">💳 £46.98</span></span></span><span class="arw">›</span></button><a class="rmap" href="https://www.google.com/maps/search/?api=1&query=The+Crown+Hostel+%26+Bar%2C+102+Lavender+Hill%2C+London+SW11+5RD" aria-label="The Crown 지도">🗺 지도</a></div>
     </div>
 
     <h3 class="sec">입장권 · 투어</h3>
@@ -591,6 +624,7 @@
       <span class="tc-route"><span class="tc-pt"><b>12:30</b><i>입장</i></span><span class="tc-line"><span>12:00 매표소</span></span><span class="tc-pt to"><b>13:15</b><i>종료</i></span></span>
       <span class="tc-meta"><b>12/18 금</b><span class="mono">W9RLB5WATS</span><span>€25.00 · 나만</span><span class="go">원본 ›</span></span>
     </button>
+    <div class="mapline tcacts"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Cenacolo+Vinciano%2C+Piazza+Santa+Maria+delle+Grazie+2%2C+Milano">🗺 최후의 만찬</a></div>
 
     <button class="tc" data-doc="duomo" data-dt="2026-12-18T14:30:00">
       <span class="tc-top"><span class="tc-kind">🏛️ 두오모 + 테라스 · 계단</span><span class="tc-code">확정</span></span>
@@ -601,12 +635,14 @@
       </span>
       <span class="tc-meta"><b>12/18 금</b><span class="mono">OFD4524178</span><span>€22.00 · 나만</span><span class="go">QR 열기 ›</span></span>
     </button>
+    <div class="mapline tcacts"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Duomo+di+Milano">🗺 밀라노 두오모</a></div>
 
     <button class="tc" data-doc="phantom" data-dt="2027-01-06T14:30:00">
       <span class="tc-top"><span class="tc-kind">🎭 오페라의 유령 · 엄마·이모</span><span class="tc-code">확정</span></span>
       <span class="tc-route"><span class="tc-pt"><b>14:30</b><i>개막</i></span><span class="tc-line"><span>2시간 30분</span></span><span class="tc-pt to"><b>17:00</b><i>종료</i></span></span>
       <span class="tc-meta"><b>1/6 수</b><span class="mono">26344B</span><span>J19·J20 · 2인</span><span class="go">QR 열기 ›</span></span>
     </button>
+    <div class="mapline tcacts"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=His+Majesty%27s+Theatre%2C+57+Haymarket%2C+London+SW1Y+4QL">🗺 히즈 마제스티 극장</a></div>
 
     <h3 class="sec">돌로미테 게스트 패스</h3>
     <button class="tc" data-doc="guestpass">
@@ -795,8 +831,9 @@
     <p class="lede-line">개트윅에서 두 시간. 첫 이틀은 혼자 두오모와 나빌리를, 12/19 저녁부터 엄마·이모와 합류해 중앙역 옆에서 하룻밤.</p>
 
     <div class="staybox">
-      <div class="kv"><div class="k">12/17–19</div><div class="v"><b>바빌라 호스텔 &amp; 바</b> · 8인 혼성 도미토리 1침대<br><span class="addr">Via Conservatorio 2a, 20122 Milano</span></div></div>
-      <div class="kv"><div class="k">12/19–20</div><div class="v"><b>호텔 터미널</b> · 트리플룸<br><span class="addr">Via Ponte Seveso 38, 20125 Milano</span><br>체크인 번호 <b>716883215</b> · 현장 €21</div></div>
+      <div class="kv"><div class="k">12/17–19</div><div class="v"><b>바빌라 호스텔 &amp; 바</b> · 8인 혼성 도미토리 1침대<br><span class="addr">Via Conservatorio 2a, 20122 Milano</span><a class="mapbtn inline" href="https://www.google.com/maps/search/?api=1&query=Babila+Hostel+%26+Bar%2C+Via+Conservatorio+2a%2C+Milano">🗺 숙소 지도</a></div></div>
+      <div class="kv"><div class="k">12/19–20</div><div class="v"><b>호텔 터미널</b> · 트리플룸<br><span class="addr">Via Ponte Seveso 38, 20125 Milano</span><a class="mapbtn inline" href="https://www.google.com/maps/search/?api=1&query=Hotel+Terminal%2C+Via+Ponte+Seveso+38%2C+Milano">🗺 숙소 지도</a><br>체크인 번호 <b>716883215</b> · 현장 €21</div></div>
+      <div class="kv"><div class="k">지도</div><div class="v"><div class="mapline"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Milano+Centrale+railway+station">🗺 밀라노 중앙역</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Milan+Malpensa+Airport+Terminal+2">🗺 말펜사 T2</a></div></div></div>
       <div class="kv"><div class="k">이동</div><div class="v">말펜사 T2 → 카도르나 <b>말펜사 익스프레스</b> 40분(€13) · 중앙역까지 52분</div></div>
     </div>
     <div class="paybar">
@@ -840,7 +877,8 @@
     <p class="lede-line">알프스로 들어가는 관문. 하루는 온전히 베르니나선을 타고 스위스 생모리츠까지 다녀오는 날이에요.</p>
 
     <div class="staybox">
-      <div class="kv"><div class="k">숙소</div><div class="v"><b>베르니나 뷰 B</b> · 아파트 한 채<br><span class="addr">Viale Italia 101, 23037 Tirano</span></div></div>
+      <div class="kv"><div class="k">숙소</div><div class="v"><b>베르니나 뷰 B</b> · 아파트 한 채<br><span class="addr">Viale Italia 101, 23037 Tirano</span><a class="mapbtn inline" href="https://www.google.com/maps/search/?api=1&query=Bernina+View+B%2C+Viale+Italia+101%2C+Tirano">🗺 숙소 지도</a></div></div>
+      <div class="kv"><div class="k">지도</div><div class="v"><div class="mapline"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Tirano+railway+station">🗺 티라노역</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=St.+Moritz+railway+station">🗺 생모리츠역</a></div></div></div>
       <div class="kv"><div class="k">열쇠</div><div class="v">역 앞 <b>마르지 바(Margy Bar)</b>에서 <b>20:00까지</b>. 17:52 도착이면 여유.</div></div>
       <div class="kv"><div class="k">체크아웃</div><div class="v">12/22 05:50 숙소 출발 (06:10 첫차)</div></div>
     </div>
@@ -877,7 +915,8 @@
     <p class="lede-line">이 여행에서 가장 오래 머무는 곳. 부엌이 있는 아파트라 크리스마스 아침도 원하는 대로.</p>
 
     <div class="staybox">
-      <div class="kv"><div class="k">숙소</div><div class="v"><b>아파트먼트 솔라리아</b> (Gusti) · 부엌 포함<br><span class="addr">Streda Resciesa 84, 39046 Ortisei</span></div></div>
+      <div class="kv"><div class="k">숙소</div><div class="v"><b>아파트먼트 솔라리아</b> (Gusti) · 부엌 포함<br><span class="addr">Streda Resciesa 84, 39046 Ortisei</span><a class="mapbtn inline" href="https://www.google.com/maps/search/?api=1&query=Apartments+Solaria%2C+Streda+Resciesa+84%2C+Ortisei">🗺 숙소 지도</a></div></div>
+      <div class="kv"><div class="k">지도</div><div class="v"><div class="mapline"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Ponte+Gardena-Laion+railway+station">🗺 폰테 가르데나역</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Bolzano%2FBozen+railway+station">🗺 볼차노역</a></div></div></div>
       <div class="kv"><div class="k">결제</div><div class="v">도착 시 카드 <b>€900 + 관광세 €36</b> (선금 없음)</div></div>
       <div class="kv"><div class="k">체크인</div><div class="v">스마트 체크인 완료 · 번호 <b>631E61530B</b> — 도착하면 호스트에게 전화해 <b>카드 결제 후 열쇠</b> (+39 349 731 6449)</div></div>
       <div class="kv"><div class="k">이동</div><div class="v">폰테 가르데나 13:47 → <b>350번 버스</b> 약 25분</div></div>
@@ -933,7 +972,8 @@
     <p class="lede-line">잠은 본섬 앞 메스트레에서, 낮은 섬에서. 기차로 10분이면 산타 루치아예요.</p>
 
     <div class="staybox">
-      <div class="kv"><div class="k">숙소</div><div class="v"><b>라 베네치아 스테이션 레지던스</b> · 트리플룸<br><span class="addr">Via Monte San Michele 51, 내부 4호 2층 · 30171 Mestre</span></div></div>
+      <div class="kv"><div class="k">숙소</div><div class="v"><b>라 베네치아 스테이션 레지던스</b> · 트리플룸<br><span class="addr">Via Monte San Michele 51, 내부 4호 2층 · 30171 Mestre</span><a class="mapbtn inline" href="https://www.google.com/maps/search/?api=1&query=La+Venezia+Station+Residence%2C+Via+Monte+San+Michele+51%2C+Mestre">🗺 숙소 지도</a></div></div>
+      <div class="kv"><div class="k">지도</div><div class="v"><div class="mapline"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Venezia+Mestre+railway+station">🗺 메스트레역</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Venezia+Santa+Lucia+railway+station">🗺 산타 루치아역</a></div></div></div>
       <div class="kv"><div class="k">체크인</div><div class="v">12/26 14:00–23:00 · <b>도착 20분 전 숙소로 연락</b> (Mahadi +39 329 239 9053)</div></div>
       <div class="kv"><div class="k">욕실</div><div class="v">공용 욕실 — 호스트가 전용 욕실 만실 회신, <b>이대로 지내기로 확정</b></div></div>
       <div class="kv"><div class="k">체크아웃</div><div class="v">12/29 05:10 숙소 출발</div></div>
@@ -974,7 +1014,8 @@
     <p class="lede-line">07:39에 도착해 이틀. 두오모·우피치·베키오 다리, 그리고 미켈란젤로 광장의 해질녘.</p>
 
     <div class="staybox">
-      <div class="kv"><div class="k">숙소</div><div class="v"><b>27 아프릴레</b> · 트리플룸 전용 욕실<br><span class="addr">Via 27 Aprile 2 · San Marco · 50100 Firenze</span></div></div>
+      <div class="kv"><div class="k">숙소</div><div class="v"><b>27 아프릴레</b> · 트리플룸 전용 욕실<br><span class="addr">Via 27 Aprile 2 · San Marco · 50100 Firenze</span><a class="mapbtn inline" href="https://www.google.com/maps/search/?api=1&query=27+Aprile%2C+Via+27+Aprile+2%2C+Firenze">🗺 숙소 지도</a></div></div>
+      <div class="kv"><div class="k">지도</div><div class="v"><div class="mapline"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Firenze+Santa+Maria+Novella+railway+station">🗺 피렌체 SMN역</a></div></div></div>
       <div class="kv"><div class="k">체크인</div><div class="v">15:00–19:00 · <b>도착 1시간 전 전화 +39 055 872 2120 필수</b></div></div>
       <div class="kv"><div class="k">주의</div><div class="v">리셉션 없음 · <b>엘리베이터 없는 1층 계단</b> · 19시 이후 도착 €15</div></div>
       <div class="kv"><div class="k">결제</div><div class="v">€207 (숙박 €171 + 도시세 €36) · 카드 결제(환불 불가)</div></div>
@@ -1014,7 +1055,8 @@
     <p class="lede-line">12/31 아침 도착. 콜로세움은 이날 오후가 유일하고, 1/1은 박물관이 모두 쉬어요.</p>
 
     <div class="staybox">
-      <div class="kv"><div class="k">숙소</div><div class="v"><b>메룰라나 스타</b> · 트리플룸 전용 욕실<br><span class="addr">Via Merulana 240, Rione Monti, 00185 Roma</span></div></div>
+      <div class="kv"><div class="k">숙소</div><div class="v"><b>메룰라나 스타</b> · 트리플룸 전용 욕실<br><span class="addr">Via Merulana 240, Rione Monti, 00185 Roma</span><a class="mapbtn inline" href="https://www.google.com/maps/search/?api=1&query=Merulana+Star%2C+Via+Merulana+240%2C+Roma">🗺 숙소 지도</a></div></div>
+      <div class="kv"><div class="k">지도</div><div class="v"><div class="mapline"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Roma+Termini+railway+station">🗺 로마 테르미니역</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Rome+Ciampino+Airport">🗺 참피노 공항</a></div></div></div>
       <div class="kv"><div class="k">체크인</div><div class="v">13:00–15:00 · <b>여권 + 체크인 번호 8261024046670935</b> · 그전 도착하면 짐 맡기기</div></div>
       <div class="kv"><div class="k">체크아웃</div><div class="v">1/2 10:30 · 테르미니 도보 10분</div></div>
     </div>
@@ -1061,8 +1103,9 @@
     <p class="note" style="font-size:.8rem;color:var(--muted);margin:.45rem 0 0">인쇄한 확인서나 메일 제시는 필요 없어요. 원문 PDF 두 건은 내 구글 드라이브 「이탈리아·영국 여행 티켓」 폴더에 올려 두었어요.</p>
 
     <div class="staybox">
-      <div class="kv"><div class="k">두 분</div><div class="v"><b>Central London – Zone 2 En-suite</b> · <b>1/2–1/10</b><br><span class="addr">7 Oaklands Place, Lambeth, SW4 7BY</span><br>스마트 도어락 — 번호는 체크인 전 숙소 메시지 · Sarah +44 7887 718048</div></div>
-      <div class="kv"><div class="k">나</div><div class="v"><b>The Crown Hostel &amp; Bar</b> · 도미토리 1침대 · 1/2–1/4 · <b>확정</b><br><span class="addr">102 Lavender Hill, Wandsworth, SW11 5RD</span><br>₩80,285(£46.98) · <b>도착 후 카드결제 (현금 불가)</b> · 체크인 14:00~ / 아웃 11:00</div></div>
+      <div class="kv"><div class="k">두 분</div><div class="v"><b>Central London – Zone 2 En-suite</b> · <b>1/2–1/10</b><br><span class="addr">7 Oaklands Place, Lambeth, SW4 7BY</span><a class="mapbtn inline" href="https://www.google.com/maps/search/?api=1&query=7+Oaklands+Place%2C+Lambeth%2C+London+SW4+7BY">🗺 숙소 지도</a><br>스마트 도어락 — 번호는 체크인 전 숙소 메시지 · Sarah +44 7887 718048</div></div>
+      <div class="kv"><div class="k">나</div><div class="v"><b>The Crown Hostel &amp; Bar</b> · 도미토리 1침대 · 1/2–1/4 · <b>확정</b><br><span class="addr">102 Lavender Hill, Wandsworth, SW11 5RD</span><a class="mapbtn inline" href="https://www.google.com/maps/search/?api=1&query=The+Crown+Hostel+%26+Bar%2C+102+Lavender+Hill%2C+London+SW11+5RD">🗺 숙소 지도</a><br>₩80,285(£46.98) · <b>도착 후 카드결제 (현금 불가)</b> · 체크인 14:00~ / 아웃 11:00</div></div>
+      <div class="kv"><div class="k">지도</div><div class="v"><div class="mapline"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=London+Stansted+Airport">🗺 스탠스테드 공항</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Tottenham+Hale+station">🗺 토트넘 헤일역</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Clapham+Junction+railway+station">🗺 클래펌 정션역</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=London+Heathrow+Airport+Terminal+4">🗺 히드로 T4</a></div></div></div>
       <div class="kv"><div class="k">1/4</div><div class="v">09:12 클래펌 정션 → 10:22 사우샘프턴 (3인) · <b>21:00 두 분만 복귀</b></div></div>
       <div class="kv"><div class="k">1/10</div><div class="v">히드로 T4 17:40 KE910 · 13:30 숙소 출발</div></div>
     </div>
@@ -1263,6 +1306,7 @@
 /* ---------- 문서 데이터 ---------- */
 var DOCS = {
   ej8307:{
+    maps:[["개트윅 공항", "London Gatwick Airport"], ["말펜사 T2", "Milan Malpensa Airport Terminal 2"]],
     t:'easyJet EZY 8307 · 런던 → 밀라노',
     s:'12/17 목 · 예약 KDLNKRP · £34.99',
     rows:[
@@ -1278,6 +1322,7 @@ var DOCS = {
     img:['tickets/ej8307-pass.jpg','tickets/ej8307-booking.jpg']
   },
   fr2673:{
+    maps:[["참피노 공항", "Rome Ciampino Airport"], ["스탠스테드 공항", "London Stansted Airport"]],
     t:'Ryanair FR 2673 · 로마 → 런던',
     s:'1/2 토 · 예약 TBZU6U · 좌석 22C',
     rows:[
@@ -1291,6 +1336,7 @@ var DOCS = {
     note:'라이언에어는 앱 탑승권만 인정해요. 종이로 뽑으면 탑승 거부될 수 있습니다. 출발 전날 앱에서 체크인하세요.'
   },
   t1222:{
+    maps:[["밀라노 중앙역", "Milano Centrale railway station"], ["폰테 가르데나역", "Ponte Gardena-Laion railway station"]],
     t:'12/22 화 · 티라노 → 밀라노 → 베로나 → 폰테 가르데나',
     s:'PNR GHMA2N · EC 41 + RV 3758',
     rows:[
@@ -1304,6 +1350,7 @@ var DOCS = {
     img:['tickets/dongyoung-1222-1.jpg','tickets/dongyoung-1222-2.jpg']
   },
   t1226:{
+    maps:[["볼차노역", "Bolzano/Bozen railway station"], ["메스트레역", "Venezia Mestre railway station"]],
     t:'12/26 토 · 볼차노 → 베로나 → 베네치아 메스트레',
     s:'PNR GHFVLN · R 16039 + FR 9723',
     rows:[
@@ -1316,6 +1363,7 @@ var DOCS = {
     img:['tickets/dongyoung-1226-1.jpg','tickets/dongyoung-1226-2.jpg']
   },
   t1229:{
+    maps:[["메스트레역", "Venezia Mestre railway station"], ["피렌체 SMN역", "Firenze Santa Maria Novella railway station"]],
     t:'12/29 화 · 베네치아 메스트레 → 피렌체',
     s:'PNR GFB6KN · FR 9401 · 새벽 기차',
     rows:[
@@ -1328,6 +1376,7 @@ var DOCS = {
     img:['tickets/dongyoung-1229.jpg']
   },
   t1231:{
+    maps:[["피렌체 SMN역", "Firenze Santa Maria Novella railway station"], ["로마 테르미니역", "Roma Termini railway station"]],
     t:'12/31 목 · 피렌체 → 로마',
     s:'PNR GF6755 · FR 9591 · 3인 공동 발권',
     rows:[
@@ -1340,6 +1389,7 @@ var DOCS = {
     img:['tickets/dongyoung-1231-1.jpg','tickets/dongyoung-1231-2.jpg']
   },
   tl0102:{
+    maps:[["스탠스테드 공항", "London Stansted Airport"], ["토트넘 헤일역", "Tottenham Hale station"]],
     t:'1/2 토 · 스탠스테드 → 토트넘 헤일',
     s:'Trainline · 오프피크 데이 단일권 · 3인',
     rows:[
@@ -1352,6 +1402,7 @@ var DOCS = {
     img:['tickets/trainline-0102.jpg']
   },
   tl1217:{
+    maps:[["사우샘프턴 역", "Southampton Central railway station"], ["개트윅 공항역", "Gatwick Airport railway station"]],
     t:'12/17 목 · 사우샘프턴 센트럴 → 개트윅 공항',
     s:'Trainline · Anytime Day Single · 26-30 Railcard',
     rows:[
@@ -1365,6 +1416,7 @@ var DOCS = {
     img:['tickets/trainline-1217-gatwick.jpg']
   },
   tl0104a:{
+    maps:[["클래펌 정션역", "Clapham Junction railway station"], ["사우샘프턴 역", "Southampton Central railway station"]],
     t:'1/4 월 · 클래펌 정션 → 사우샘프턴',
     s:'Trainline · 26-30 Railcard · 어드밴스',
     rows:[
@@ -1377,6 +1429,7 @@ var DOCS = {
     img:['tickets/trainline-0104a-dongyoung.jpg']
   },
   tl0104b:{
+    maps:[["사우샘프턴 역", "Southampton Central railway station"], ["클래펌 정션역", "Clapham Junction railway station"]],
     t:'1/4 월 · 사우샘프턴 → 클래펌 정션 (두 분)',
     s:'Trainline · 21:00 · 2인',
     rows:[
@@ -1401,6 +1454,7 @@ var DOCS = {
     img:['tickets/guestpass-dongyoung-1.jpg']
   },
   babila:{
+    maps:[["바빌라 호스텔", "Babila Hostel & Bar, Via Conservatorio 2a, Milano"]],
     t:'바빌라 호스텔 &amp; 바',
     s:'밀라노 · 12/17–19 · 2박',
     pdf:'https://drive.google.com/file/d/1IjZd6v28532D5_JlaYIZsnJlBJNyw5hZ/view?usp=drivesdk',
@@ -1419,6 +1473,7 @@ var DOCS = {
     note:'두오모까지 도보 10분, 지하철 산 바빌라역 5분. 자물쇠·슬리퍼·수건·귀마개 챙기기. 조식은 없어서 근처 바에서.'
   },
   terminal:{
+    maps:[["호텔 터미널", "Hotel Terminal, Via Ponte Seveso 38, Milano"]],
     t:'호텔 터미널',
     s:'밀라노 · 12/19–20 · 1박',
     pdf:'https://drive.google.com/file/d/1omrqQfO1lLPogsPCEA7aIL1EI5Cg4GGR/view?usp=drivesdk',
@@ -1435,6 +1490,7 @@ var DOCS = {
     note:'12/19 18:05 말펜사 도착 → 익스프레스로 중앙역 52분 → 호텔. 다음 날 15:19 기차라 14:45에 역으로. 조식은 숙소에서 추가 가능(1인 약 14,840원).'
   },
   bernina:{
+    maps:[["베르니나 뷰 B", "Bernina View B, Viale Italia 101, Tirano"]],
     t:'베르니나 뷰 B',
     s:'티라노 · 12/20–22 · 2박',
     pdf:'https://drive.google.com/file/d/1dB94fgZh-uC9aJNLoNz_K5KBSh5PFfol/view?usp=drivesdk',
@@ -1453,6 +1509,7 @@ var DOCS = {
     img:['tickets/bernina-receipt.png']
   },
   solaria:{
+    maps:[["아파트먼트 솔라리아", "Apartments Solaria, Streda Resciesa 84, Ortisei"]],
     t:'아파트먼트 솔라리아',
     s:'오르티세이 · 12/22–26 · 4박',
     pdf:'https://drive.google.com/file/d/1t_2mSUSGcdPTo608S1nzJaoQy58cO3Gd/view?usp=drivesdk',
@@ -1469,6 +1526,7 @@ var DOCS = {
     note:'부엌이 있으니 12/23에 장보기. 12/24 오후·12/25은 마트가 닫아요. 리모델링은 12/5에 끝났다고 호스트가 확인했습니다.'
   },
   lavenzia:{
+    maps:[["라 베네치아", "La Venezia Station Residence, Via Monte San Michele 51, Mestre"]],
     t:'라 베네치아 스테이션 레지던스',
     s:'메스트레 · 12/26–29 · 3박',
     pdf:'https://drive.google.com/file/d/1dJkH84xxDAIpb-LeIaD9N3YwJkfgIA8Z/view?usp=drivesdk',
@@ -1486,6 +1544,7 @@ var DOCS = {
     img:['tickets/lavenzia-receipt.png']
   },
   firenze27:{
+    maps:[["27 아프릴레", "27 Aprile, Via 27 Aprile 2, Firenze"]],
     t:'27 아프릴레',
     s:'피렌체 · 12/29–31 · 2박',
     pdf:'https://drive.google.com/file/d/1jkL7qLe6pTikW1cFdigio1n5z3BVCUlq/view?usp=drivesdk',
@@ -1501,6 +1560,7 @@ var DOCS = {
     note:'07:39 도착이라 먼저 전화해 짐만 맡기고, 오후에 다시 전화 후 체크인. 취소 불가 요금이에요. 12/31 07:05 기차라 전날 밤에 열쇠 반납 시간을 정해 두세요.'
   },
   merulana:{
+    maps:[["메룰라나 스타", "Merulana Star, Via Merulana 240, Roma"]],
     t:'메룰라나 스타',
     s:'로마 · 12/31–1/2 · 2박',
     pdf:'https://drive.google.com/file/d/1jt05JcVcvuOivOIAC6b02QMM7fusVItx/view?usp=drivesdk',
@@ -1517,6 +1577,7 @@ var DOCS = {
     note:'08:38 도착이라 짐부터 맡기고 콜로세움으로. 1/2 06:50 출발 — 열쇠 반납 방법은 체크인할 때 물어보세요.'
   },
   duomo:{
+    maps:[["밀라노 두오모", "Duomo di Milano"]],
     t:'두오모 + 테라스(계단) · 밀라노',
     s:'2026-12-18(금) 14:30–15:00 입장 · GATE 1 ORANGE',
     rows:[
@@ -1534,6 +1595,7 @@ var DOCS = {
     img:['tickets/duomo-1218.png']
   },
   cenacolo:{
+    maps:[["최후의 만찬", "Cenacolo Vinciano, Piazza Santa Maria delle Grazie 2, Milano"]],
     t:'최후의 만찬 · 영어 가이드 투어',
     s:'12/18(금) 12:30 – 13:15 · Cenacolo Vinciano (밀라노)',
     rows:[
@@ -1550,6 +1612,7 @@ var DOCS = {
     img:['tickets/cenacolo-1218.jpg']
   },
   phantom:{
+    maps:[["히즈 마제스티 극장", "His Majesty's Theatre, 57 Haymarket, London SW1Y 4QL"]],
     t:'오페라의 유령 · 엄마·이모',
     s:'2027-01-06(수) 14:30 – 17:00 · His Majesty\'s Theatre (런던)',
     rows:[
@@ -1567,6 +1630,7 @@ var DOCS = {
     img:['tickets/phantom-j19.png','tickets/phantom-j20.png']
   },
   ldn:{
+    maps:[["클래펌 숙소", "7 Oaklands Place, Lambeth, London SW4 7BY"], ["The Crown", "The Crown Hostel & Bar, 102 Lavender Hill, London SW11 5RD"]],
     t:'런던 숙소',
     s:'1/2–1/10 · 두 분 클래펌 / 나는 1/2–1/4 The Crown',
     pdf:'https://drive.google.com/file/d/1hMP12z2blZa-TCLI0k2-Cd6pDTcP-0bG/view?usp=drivesdk',
@@ -1718,6 +1782,11 @@ function block(doc){
   var h='';
   if(doc.t){ h+='<h5>'+doc.t+'</h5>'; }
   if(doc.s){ h+='<div class="dsub">'+doc.s+'</div>'; }
+  if(doc.maps && doc.maps.length){
+    h+='<div class="mapline docmap">'+doc.maps.map(function(m){
+      return '<a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(m[1])+'">🗺 '+m[0]+'</a>';
+    }).join('')+'</div>';
+  }
   if(doc.pdf){ h+='<p class="dl"><a href="'+doc.pdf+'" target="_blank" rel="noopener">'+(doc.pdfLabel||'예약 확인서 PDF 열기 ›')+'</a></p>'; }
   if(doc.img && doc.img.length){
     doc.img.forEach(function(src){

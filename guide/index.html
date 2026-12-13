@@ -374,8 +374,8 @@ function dirURL(a,b){
 }
 function actsHTML(it){
   var out = [];
-  if(it.map) out.push('<a class="mbtn" href="'+mapURL(it.map)+'" target="_blank" rel="noopener">🗺 지도 열기</a>');
-  if(it.dir) out.push('<a class="mbtn dir" href="'+dirURL(it.dir[0],it.dir[1])+'" target="_blank" rel="noopener">🧭 경로</a>');
+  if(it.map) out.push('<a class="mbtn" href="'+mapURL(it.map)+'">🗺 지도 열기</a>');
+  if(it.dir) out.push('<a class="mbtn dir" href="'+dirURL(it.dir[0],it.dir[1])+'">🧭 경로</a>');
   return out.length ? '<div class="acts">'+out.join("")+'</div>' : "";
 }
 function routeHTML(route){
@@ -522,7 +522,7 @@ function renderNow(){
       '<div class="sn">'+esc(s.name)+'</div>'+
       '<div class="sd">'+esc(s.dates)+' · '+esc(s.city)+' · '+esc(s.from)+'</div>'+
       '<div class="sw">'+esc(s.last)+' <b>'+esc(s.total)+'</b></div></div>'+
-      '<a class="sm" href="'+mapURL(s.map)+'" target="_blank" rel="noopener" aria-label="'+esc(s.name)+' 지도">🗺</a></div>');
+      '<a class="sm" href="'+mapURL(s.map)+'" aria-label="'+esc(s.name)+' 지도">🗺</a></div>');
   });
   h.push('</div></section>');
 
