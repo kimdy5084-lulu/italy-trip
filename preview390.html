@@ -13,9 +13,11 @@ iframe{width:390px;height:844px;border:0;background:#fff}
 <script>
 var q = new URLSearchParams(location.search);
 var y = parseInt(q.get('y')||'0',10);
+var to = q.get('to');
 document.getElementById('fr').addEventListener('load', function(){
   var d = this.contentDocument, w = this.contentWindow;
   try{
+    if(to){ var t = d.getElementById(to); if(t){ y = t.getBoundingClientRect().top + w.scrollY - 6; } }
     w.scrollTo(0, y);
     var vw = d.documentElement.clientWidth;
     var over = [];
@@ -48,6 +50,7 @@ document.getElementById('fr').addEventListener('load', function(){
       'dateColW[max]=' + Math.max.apply(null,wcol),
       'over=' + over.length + (over.length ? '\n  ' + over.slice(0,10).join('\n  ') : ''),
       'scrollY=' + Math.round(w.scrollY) + '/' + d.documentElement.scrollHeight,
+      'secTop=' + Math.round(d.getElementById('allTickets').getBoundingClientRect().top + w.scrollY),
       'h3h=' + Math.round(d.querySelector('.bigsec').getBoundingClientRect().height)
     ].join('\n');
     document.getElementById('m').textContent = out;
