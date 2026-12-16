@@ -485,6 +485,7 @@
     <div class="bar-inner">
       <div class="tabs" role="tablist">
         <button class="tab" role="tab" id="tb-0" aria-controls="p-0" aria-selected="true">내 표</button>
+        <button class="tab" role="tab" id="tb-guide" aria-controls="p-guide" aria-selected="false">가이드</button>
         <button class="tab" role="tab" id="tb-1" aria-controls="p-1" aria-selected="false">밀라노</button>
         <button class="tab" role="tab" id="tb-2" aria-controls="p-2" aria-selected="false">티라노</button>
         <button class="tab" role="tab" id="tb-3" aria-controls="p-3" aria-selected="false">돌로미테</button>
@@ -1113,10 +1114,22 @@
       </section>
     </div>
 
-    <div class="pager"><button class="next" data-goto="1">밀라노부터 보기 →</button></div>
+    <div class="pager"><button class="next" data-goto="1">가이드 →</button></div>
   </section>
 
   <!-- ================= 1. 밀라노 ================= -->
+  <!-- ================= 가이드 ================= -->
+  <section class="panel" role="tabpanel" id="p-guide" aria-labelledby="tb-guide" hidden>
+    <div class="chapter"><span class="idx">Guide</span><h2>가이드</h2></div>
+    <p class="when"><span class="chip">링크 2개</span> 누르면 새 페이지가 열려요</p>
+    <h3 class="sec">여행 도우미</h3>
+    <div class="mapline tcacts"><a class="mapbtn" href="https://kimdy5084-lulu.github.io/italy-trip/app/">🗺 이탈리아 여행 미니앱</a></div>
+    <p class="when">날짜별로 지도 보면서 몇 번에서 몇 번으로 어떻게 가는지 따라가는 미니앱이에요.</p>
+    <div class="mapline tcacts"><a class="mapbtn" href="https://kimdy5084-lulu.github.io/italy-trip/guide/">📖 주머니 가이드</a></div>
+    <p class="when">도시·상황별로 비상 연락, 병원, 바로 쓰는 문장, 규칙을 찾아보는 가이드예요.</p>
+    <div class="pager"><button data-goto="0">← 내 표</button><button class="next" data-goto="2">밀라노 →</button></div>
+  </section>
+
   <section class="panel" role="tabpanel" id="p-1" aria-labelledby="tb-1" hidden>
     <div class="chapter"><span class="idx">01</span><h2>밀라노<em>Milano</em></h2></div>
     <p class="when"><span class="chip">12/17 목 – 12/20 일</span><span class="chip ghost">3박</span>혼자 이틀, 가족과 하루</p>
@@ -1159,7 +1172,7 @@
       <p>12/20은 15:19 기차라 <b>14:30까지 호텔</b>. 중앙역까지 도보 5분이라 여유 있고, 일요일이라 미사 시간에 성당 입장이 잠깐 막혀요 — 이날은 표가 없으니 광장·갈레리아 위주로 보면 됩니다.</p>
     </div>
 
-    <div class="pager"><button data-goto="0">← 내 표</button><button class="next" data-goto="2">티라노 →</button></div>
+    <div class="pager"><button data-goto="1">← 가이드</button><button class="next" data-goto="3">티라노 →</button></div>
   </section>
 
   <!-- ================= 2. 티라노 ================= -->
@@ -1197,7 +1210,7 @@
       <p>베르니나 표는 좌석 지정이 없어요. 파노라마 차량(베르니나 익스프레스)은 별도 예약이라, 지금 표로는 <b>일반 지역 열차</b>를 타면 됩니다. 창가 자리는 알프 그륌 구간에서 왼쪽.</p>
     </div>
 
-    <div class="pager"><button data-goto="1">← 밀라노</button><button class="next" data-goto="3">돌로미테 →</button></div>
+    <div class="pager"><button data-goto="2">← 밀라노</button><button class="next" data-goto="4">돌로미테 →</button></div>
   </section>
 
   <!-- ================= 3. 돌로미테 ================= -->
@@ -1254,7 +1267,7 @@
       <p>게스트 패스 QR은 폰에 저장. 버스 350·471, 볼차노행 지역열차까지 무료예요.</p>
     </div>
 
-    <div class="pager"><button data-goto="2">← 티라노</button><button class="next" data-goto="4">베네치아 →</button></div>
+    <div class="pager"><button data-goto="3">← 티라노</button><button class="next" data-goto="5">베네치아 →</button></div>
   </section>
 
   <!-- ================= 4. 베네치아 ================= -->
@@ -1296,7 +1309,7 @@
       <p>비 오면 광장에 물이 고이는 아쿠아 알타. 미끄럽지 않은 신발, 얇은 방수 신발커버가 있으면 좋아요.</p>
     </div>
 
-    <div class="pager"><button data-goto="3">← 돌로미테</button><button class="next" data-goto="5">피렌체 →</button></div>
+    <div class="pager"><button data-goto="4">← 돌로미테</button><button class="next" data-goto="6">피렌체 →</button></div>
   </section>
 
   <!-- ================= 5. 피렌체 ================= -->
@@ -1337,7 +1350,7 @@
       <p>12/31 새벽 06:40 출발 — 전날 밤에 택시 예약하거나, 20분 거리라 걸어도 됩니다. 짐은 전날 다 싸두기.</p>
     </div>
 
-    <div class="pager"><button data-goto="4">← 베네치아</button><button class="next" data-goto="6">로마 →</button></div>
+    <div class="pager"><button data-goto="5">← 베네치아</button><button class="next" data-goto="7">로마 →</button></div>
   </section>
 
   <!-- ================= 6. 로마 ================= -->
@@ -1377,7 +1390,7 @@
       <p>1/2 공항버스는 테르미니에서 07:10 (Schiaffini). 온라인 €8 / 현장 €9, 아무 편이나 타면 됩니다. 한 편 앞 버스(06:40 전후)를 타도 좋아요.</p>
     </div>
 
-    <div class="pager"><button data-goto="5">← 피렌체</button><button class="next" data-goto="7">런던 →</button></div>
+    <div class="pager"><button data-goto="6">← 피렌체</button><button class="next" data-goto="8">런던 →</button></div>
   </section>
 
   <!-- ================= 7. 런던 ================= -->
@@ -1445,7 +1458,7 @@
       <p><b>현장 결제는 파운드</b>라 그날 환율·카드 수수료에 따라 원화는 조금 달라질 수 있어요. 카드는 미리 승인(pre-authorisation)이 잡힐 수 있으니 잔액 여유를 두면 좋아요.</p>
     </div>
 
-    <div class="pager"><button data-goto="6">← 로마</button><button class="next" data-goto="8">체크리스트 →</button></div>
+    <div class="pager"><button data-goto="7">← 로마</button><button class="next" data-goto="9">체크리스트 →</button></div>
   </section>
 
   <!-- ================= 8. 체크 ================= -->
@@ -1506,7 +1519,7 @@
       원본은 노션 <a href="https://app.notion.com/p/3efc7509fa5f8021afa0cdc6a0fbb5a5" style="color:var(--acc)">「이탈리아 + 영국 여행」</a> 페이지예요. 바뀐 게 있으면 표·숙소를 이 페이지에서 바로 고쳐 드릴게요. 화면 맨 위 탭에서 도시를 오가며 보세요.
     </p>
 
-    <div class="pager"><button data-goto="7">← 런던</button><button class="next" data-goto="9">비용 →</button></div>
+    <div class="pager"><button data-goto="8">← 런던</button><button class="next" data-goto="10">비용 →</button></div>
   </section>
 
   <!-- ================= 9. 비용 ================= -->
@@ -1543,7 +1556,7 @@
 
     <p class="endnote">12/13까지 확인된 결제 내역이에요. 결제 전이거나 금액이 확정되지 않은 항목은 계산서 아래 ‘확인 필요’에 따로 표시해 두었습니다. 항목을 누르면 예약번호·결제 수단·환율 계산이 펼쳐져요.</p>
 
-    <div class="pager"><button data-goto="8">← 체크</button><button data-goto="0">내 표로 ↑</button></div>
+    <div class="pager"><button data-goto="9">← 체크</button><button data-goto="0">내 표로 ↑</button></div>
   </section>
 
 </div>
