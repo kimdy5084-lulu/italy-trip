@@ -626,6 +626,14 @@
     border:1px solid var(--line);background:var(--paper-2);color:var(--ink-soft);
   }
 </style>
+<style>
+.guide-card{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line-2);border-radius:16px;box-shadow:var(--shadow);padding:16px 18px;margin:12px 0;position:relative}
+.guide-card:before,.guide-card:after{content:"";position:absolute;top:50%;width:18px;height:18px;border-radius:50%;background:var(--paper);border:1px solid var(--line-2);transform:translateY(-50%)}
+.guide-card:before{left:-10px}.guide-card:after{right:-10px}
+.guide-ic{flex:0 0 auto;width:46px;height:46px;border-radius:13px;background:var(--acc);color:var(--on-acc);display:flex;align-items:center;justify-content:center;font-size:1.35rem}
+.guide-tx{flex:1 1 auto;min-width:0}.guide-tx b{display:block;font-size:1.06rem;line-height:1.25}.guide-tx span{display:block;margin-top:3px;font-size:.88rem;line-height:1.4;color:var(--ink-2)}
+.guide-go{flex:0 0 auto;color:var(--acc);font-weight:800;font-size:.9rem;white-space:nowrap}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -652,6 +660,7 @@
     <div class="bar-inner">
       <div class="tabs" role="tablist">
         <button class="tab" role="tab" id="tb-0" aria-controls="p-0" aria-selected="true">내 표</button>
+        <button class="tab" role="tab" id="tb-guide" aria-controls="p-guide" aria-selected="false">가이드</button>
         <button class="tab" role="tab" id="tb-1" aria-controls="p-1" aria-selected="false">밀라노</button>
         <button class="tab" role="tab" id="tb-2" aria-controls="p-2" aria-selected="false">티라노</button>
         <button class="tab" role="tab" id="tb-3" aria-controls="p-3" aria-selected="false">돌로미테</button>
@@ -1271,10 +1280,20 @@
       </section>
     </div>
 
-    <div class="pager"><button class="next" data-goto="1">밀라노부터 보기 →</button></div>
+    <div class="pager"><button class="next" data-goto="1">가이드 →</button></div>
   </section>
 
   <!-- ============ 01 밀라노 ============ -->
+  <!-- ================= 가이드 ================= -->
+  <section class="panel" role="tabpanel" id="p-guide" aria-labelledby="tb-guide" hidden>
+    <div class="chapter"><span class="idx">Guide</span><h2>가이드</h2></div>
+    <p class="when"><span class="chip">링크 2개</span> 누르면 새 페이지가 열려요</p>
+    <h3 class="sec">여행 도우미</h3>
+    <a class="guide-card" href="https://kimdy5084-lulu.github.io/italy-trip/app/"><span class="guide-ic">🗺</span><span class="guide-tx"><b>이탈리아 여행 미니앱</b><span>날짜별 지도와 이동 방법</span></span><span class="guide-go">열기 ›</span></a>
+    <a class="guide-card" href="https://kimdy5084-lulu.github.io/italy-trip/guide/"><span class="guide-ic">📖</span><span class="guide-tx"><b>주머니 가이드</b><span>비상 연락 · 병원 · 바로 쓰는 문장</span></span><span class="guide-go">열기 ›</span></a>
+    <div class="pager"><button data-goto="0">← 내 표</button><button class="next" data-goto="2">밀라노 →</button></div>
+  </section>
+
   <section class="panel" role="tabpanel" id="p-1" aria-labelledby="tb-1" hidden>
     <div class="chapter"><span class="num">01</span><h2>밀라노<span class="lat">Milano</span></h2></div>
     <p class="when badges"><span class="badge">12월 19일 (토) – 20일 (일)</span><span class="badge night">1박</span>이탈리아 여행의 첫 밤</p>
@@ -1332,7 +1351,7 @@
 
     <div class="pager">
       <button data-goto="0">← 내 표</button>
-      <button class="next" data-goto="2">티라노 →</button>
+      <button class="next" data-goto="3">티라노 →</button>
     </div>
   </section>
 
@@ -1391,8 +1410,8 @@
     </div>
 
     <div class="pager">
-      <button data-goto="1">← 밀라노</button>
-      <button class="next" data-goto="3">돌로미테 →</button>
+      <button data-goto="2">← 밀라노</button>
+      <button class="next" data-goto="4">돌로미테 →</button>
     </div>
   </section>
 
@@ -1462,8 +1481,8 @@
     </div>
 
     <div class="pager">
-      <button data-goto="2">← 티라노</button>
-      <button class="next" data-goto="4">베네치아 →</button>
+      <button data-goto="3">← 티라노</button>
+      <button class="next" data-goto="5">베네치아 →</button>
     </div>
   </section>
 
@@ -1521,8 +1540,8 @@
     </div>
 
     <div class="pager">
-      <button data-goto="3">← 돌로미테</button>
-      <button class="next" data-goto="5">피렌체 →</button>
+      <button data-goto="4">← 돌로미테</button>
+      <button class="next" data-goto="6">피렌체 →</button>
     </div>
   </section>
 
@@ -1598,8 +1617,8 @@
     </div>
 
     <div class="pager">
-      <button data-goto="4">← 베네치아</button>
-      <button class="next" data-goto="6">로마 →</button>
+      <button data-goto="5">← 베네치아</button>
+      <button class="next" data-goto="7">로마 →</button>
     </div>
   </section>
 
@@ -1657,8 +1676,8 @@
     </div>
 
     <div class="pager">
-      <button data-goto="5">← 피렌체</button>
-      <button class="next" data-goto="7">런던 →</button>
+      <button data-goto="6">← 피렌체</button>
+      <button class="next" data-goto="8">런던 →</button>
     </div>
   </section>
 
@@ -1833,8 +1852,8 @@
     </div>
 
     <div class="pager">
-      <button data-goto="6">← 로마</button>
-      <button class="next" data-goto="8">여행 팁 →</button>
+      <button data-goto="7">← 로마</button>
+      <button class="next" data-goto="9">여행 팁 →</button>
     </div>
   </section>
 
@@ -1878,8 +1897,8 @@
     <p class="sign">— 동영이</p>
 
     <div class="pager">
-      <button data-goto="7">← 런던</button>
-      <button class="next" data-goto="9">비용 →</button>
+      <button data-goto="8">← 런던</button>
+      <button class="next" data-goto="10">비용 →</button>
     </div>
   </section>
 
@@ -1913,7 +1932,7 @@
     </p>
 
     <div class="pager">
-      <button data-goto="8">← 여행 팁</button>
+      <button data-goto="9">← 여행 팁</button>
       <button data-goto="0">내 표로 ↑</button>
     </div>
   </section>

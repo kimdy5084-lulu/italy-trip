@@ -459,6 +459,14 @@
   }
   .mapchip:active{opacity:.6}
 </style>
+<style>
+.guide-card{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line-2);border-radius:16px;box-shadow:var(--shadow);padding:16px 18px;margin:12px 0;position:relative}
+.guide-card:before,.guide-card:after{content:"";position:absolute;top:50%;width:18px;height:18px;border-radius:50%;background:var(--paper);border:1px solid var(--line-2);transform:translateY(-50%)}
+.guide-card:before{left:-10px}.guide-card:after{right:-10px}
+.guide-ic{flex:0 0 auto;width:46px;height:46px;border-radius:13px;background:var(--acc);color:var(--on-acc);display:flex;align-items:center;justify-content:center;font-size:1.35rem}
+.guide-tx{flex:1 1 auto;min-width:0}.guide-tx b{display:block;font-size:1.06rem;line-height:1.25}.guide-tx span{display:block;margin-top:3px;font-size:.88rem;line-height:1.4;color:var(--ink-2)}
+.guide-go{flex:0 0 auto;color:var(--acc);font-weight:800;font-size:.9rem;white-space:nowrap}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -1123,10 +1131,8 @@
     <div class="chapter"><span class="idx">Guide</span><h2>가이드</h2></div>
     <p class="when"><span class="chip">링크 2개</span> 누르면 새 페이지가 열려요</p>
     <h3 class="sec">여행 도우미</h3>
-    <div class="mapline tcacts"><a class="mapbtn" href="https://kimdy5084-lulu.github.io/italy-trip/app/">🗺 이탈리아 여행 미니앱</a></div>
-    <p class="when">날짜별로 지도 보면서 몇 번에서 몇 번으로 어떻게 가는지 따라가는 미니앱이에요.</p>
-    <div class="mapline tcacts"><a class="mapbtn" href="https://kimdy5084-lulu.github.io/italy-trip/guide/">📖 주머니 가이드</a></div>
-    <p class="when">도시·상황별로 비상 연락, 병원, 바로 쓰는 문장, 규칙을 찾아보는 가이드예요.</p>
+    <a class="guide-card" href="https://kimdy5084-lulu.github.io/italy-trip/app/"><span class="guide-ic">🗺</span><span class="guide-tx"><b>이탈리아 여행 미니앱</b><span>날짜별 지도와 이동 방법</span></span><span class="guide-go">열기 ›</span></a>
+    <a class="guide-card" href="https://kimdy5084-lulu.github.io/italy-trip/guide/"><span class="guide-ic">📖</span><span class="guide-tx"><b>주머니 가이드</b><span>비상 연락 · 병원 · 바로 쓰는 문장</span></span><span class="guide-go">열기 ›</span></a>
     <div class="pager"><button data-goto="0">← 내 표</button><button class="next" data-goto="2">밀라노 →</button></div>
   </section>
 
