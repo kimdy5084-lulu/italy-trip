@@ -38,7 +38,7 @@
       var y = q.get('y');
       var to = q.get('to');
       if(to){ var t = d.getElementById(to); if(t){ y = t.getBoundingClientRect().top + w.scrollY - 6; } }
-      if(y){ setTimeout(function(){ w.scrollTo(0, parseInt(y,10)); }, 60); }
+      if(y){ setTimeout(function(){ w.scrollTo(0, parseInt(y,10)); }, 1000); }
     }catch(e){}
   });
   f.src = u;
