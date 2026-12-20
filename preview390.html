@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>390px preview</title>
+<style>
+  html,body{margin:0;padding:0;background:#666;font-family:sans-serif}
+  #bar{padding:6px 10px;color:#fff;font-size:13px}
+  #bar a{color:#ffd;margin-right:10px}
+  iframe.f{width:390px;height:844px;border:0;background:#fff;display:block}
+</style>
+</head>
+<body>
+<div id="bar">
+  <a href="?u=app/">app</a><a href="?u=me/">me</a><a href="?u=mom/">mom</a><a href="?u=aunt/">aunt</a>
+  <a href="?u=app/&tab=12/21">app 12/21</a>
+  <a href="?u=me/&to=alltickets">me tickets</a>
+  <a href="?u=me/&to=p-2">me tirano</a>
+  <a href="?u=mom/&to=alltickets">mom tickets</a>
+  <a href="?u=aunt/&to=alltickets">aunt tickets</a>
+</div>
+<iframe class="f" id="f"></iframe>
+<script>
+(function(){
+  var q = new URLSearchParams(location.search);
+  var f = document.getElementById('f');
+  var u = q.get('u') || 'app/';
+  f.addEventListener('load', function(){
+    try{
+      var w = f.contentWindow, d = f.contentDocument;
+      var tab = q.get('tab');
+      if(tab){
+        var btns = d.querySelectorAll('[role="tab"]');
+        for(var i=0;i<btns.length;i++){
+          if(btns[i].textContent.indexOf(tab) !== -1){ btns[i].click(); break; }
+        }
+      }
+      var y = q.get('y');
+      var to = q.get('to');
+      if(to){ var t = d.getElementById(to); if(t){ y = t.getBoundingClientRect().top + w.scrollY - 6; } }
+      if(y){ setTimeout(function(){ w.scrollTo(0, parseInt(y,10)); }, 60); }
+    }catch(e){}
+  });
+  f.src = u;
+})();
+</script>
+</body>
+</html>
