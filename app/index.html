@@ -88,6 +88,10 @@ h1 .it{font-family:Archivo,sans-serif;color:var(--accent);letter-spacing:.01em}
 .ab button[aria-pressed="true"]{border-color:var(--accent2);background:var(--sel)}
 .abdetail{margin-top:10px;background:var(--choicebg);border-radius:12px;padding:11px 13px;
   font-size:14px;line-height:1.65}
+.tix{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.tix a{display:inline-flex;align-items:center;gap:6px;min-height:42px;padding:8px 14px;border-radius:999px;
+  background:var(--okbg);color:var(--ok);border:1.5px solid var(--ok);text-decoration:none;font-weight:800;font-size:14px}
+.tix a:active{opacity:.75}
 section.box{margin-top:26px;background:var(--card);border:1px solid var(--line);
   border-radius:18px;box-shadow:var(--shadow);padding:18px 18px 8px}
 section.box h2{margin:0 0 6px;font-size:19px;font-weight:900}
@@ -137,7 +141,7 @@ section.box a{color:var(--rec);font-weight:700}
 
 <section class="box">
   <h2>아직 정해야 할 것 · 미확인 목록</h2>
-  <p class="src"><b>최근 확정:</b> 12/21 베르니나 — RhB 주문 <b>1900450758</b>(3인 왕복 CHF 225)이 <b>일반 지역열차(Regio) 왕복권</b>(SBB Ticket + Bernina Regio)으로 확정됐어요. 추천대로 08:58 출발·14:48 복귀 지역열차를 타면 되고, 여권 실물을 지참하세요.</p>
+  <p class="src"><b>최근 확정:</b> 12/21 베르니나 — RhB 주문 <b>1900450758</b>(3인 왕복 CHF 225)이 <b>일반 지역열차(Regio) 왕복 승차권</b>으로 확정됐고, <b>복귀편 좌석 예약</b>도 끝났어요: <b>열차 4637 · 생모리츠 13:48 → 티라노 16:23 · 2등석 2호차 21·22·28번</b>(예약번호 3051569-1). 가는 편은 08:58 티라노발(11:11 도착) 지역열차를 추천해요. 여권 실물을 지참하세요.</p>
   <ul>
     <li><b>12/17 밤:</b> 두오모 크리스마스 콘서트 무료표는 매진이라 감시 중이에요. 표가 생기면 콘서트, 아니면 브레라 야간개장 €3(약 ₩4,300)이 대안이에요.</li>
     <li><b>12/19 마중:</b> 공항으로 갈지(A), 첸트랄레역에서 만날지(B) 아직 미정이에요. 12/19 카드에서 비교해 보세요.</li>
@@ -162,6 +166,7 @@ section.box a{color:var(--rec);font-weight:700}
     <li>밀라노 대중교통 요금 — <a href="https://tour.milan.it/milan/useful-tips/milan-s-public-transit-system" target="_blank" rel="noopener">밀라노 관광 안내 · 대중교통</a></li>
     <li>베네치아 수상버스 1번 노선·요금 — <a href="https://visit.venice.it/plan-your-trip/venice-vaporetto-line-1" target="_blank" rel="noopener">ACTV 1번 정류장·75분권 €9.50</a></li>
     <li>로마 트램 8번 — <a href="https://www.rome.info/transport/public-transport/tram/" target="_blank" rel="noopener">트램 8번 Piazza Venezia–Trastevere</a></li>
+    <li>12/21 베르니나 복귀편의 열차·시각·좌석은 RhB <b>좌석 예약 확인서(3051569-1, 2026-11-28 발행)</b> 원문 기준이에요 — 이 확인서는 승차권이 아니라 좌석 예약만의 확인서라 탈 때 왕복 승차권과 함께 보여주세요.</li>
     <li>지도 핀 좌표는 12/16에 실제 주소·역 위치 기준으로 전수 재검증했어요. 티라노역·생모리츠역·베로나역처럼 어긋나 있던 핀은 실제 역 위치로 고쳤고, Bernina View 숙소 주소도 Viale Italia 101로 바로잡았어요.</li>
     <li>런던 지하철 요금은 2026년 TfL 요금(1–2존 비혼잡 £3.10, 하루 상한 £8.90, 버스 £1.85) 기준 대략값이에요. 컨택리스 카드나 휴대폰을 탈 때와 내릴 때 같은 카드로 태그하세요.</li>
     <li>영국 구간(1/2–1/10) 핀 좌표도 실제 장소·역 위치 기준으로 확인했어요. 박물관·시장 운영 시간과 근위병 교대식 날짜는 당일 다시 확인하세요.</li>
@@ -345,21 +350,26 @@ var DAYS = [
     46.21664,10.16549,"Viale Italia 101, 23037 Tirano","walking","")
 ]},
 { id:"1221", tab:"12/21", dow:"월 · 베르니나", title:"12/21(월) 베르니나 철도 — 티라노 ↔ 생모리츠",
-  desc:"눈 덮인 알프스를 넘는 날이에요. 일반 지역열차(Regio) 왕복권이 확정돼 있고, 추천은 08:58 출발, 14:48 복귀예요. 일몰이 약 16:35라 늦은 열차는 고지대를 어둠 속에서 지나요.",
+  desc:"눈 덮인 알프스를 넘는 날이에요. 일반 지역열차(Regio) 왕복 승차권이 확정돼 있고, 복귀편은 좌석 예약까지 끝났어요 — 열차 4637, 생모리츠 13:48 → 티라노 16:23, 2등석 2호차 21·22·28번. 가는 편은 08:58 티라노발(11:11 도착)을 추천해요.",
   zoom:9, center:{lat:46.36,lng:10.0}, stops:[
   P("08:58","rec","티라노역 출발 (추천 지역열차)","Stazione di Tirano → St. Moritz",
-    "RhB 주문 1900450758(3인 왕복 CHF 225)이 일반 지역열차(Regio) 왕복권이에요. 08:58 지역열차 탑승이 확정이에요.","열차 약 2시간 13분",
+    "RhB 주문 1900450758(3인 왕복 CHF 225)이 일반 지역열차(Regio) 왕복 승차권이에요. 가는 편은 지정 열차가 없어 아무 지역열차나 탈 수 있고, 08:58 출발이 점심·산책 시간을 넉넉히 남겨요.","열차 약 2시간 13분",
     "여권 실물을 꼭 챙기세요. 국경을 넘는 스위스 구간이라 검사가 있을 수 있어요.",
     46.21549,10.16697,"Piazza delle Stazioni, Tirano","transit",
     "08:58 지역열차를 타면 11:11 생모리츠역 도착이에요. 창가 자리를 잡고, 브루시오 나선교와 알프 그륌 구간에서는 카메라를 준비하세요."),
-  P("11:11","rec","생모리츠 도착 · 점심과 산책","St. Moritz, Schweiz",
-    "호수와 마을 산책, 점심을 먹고 돌아오는 일정이에요. 매우 추우니 방한을 단단히 하세요.","약 3시간 30분",
-    "복귀 열차 14:48을 놓치면 다음 열차는 고지대를 어둠 속에서 지나요. 14:30까지 역으로 돌아오세요.",
-    46.49770,9.84693,"Bahnhof St. Moritz, Schweiz","walking",
-    "생모리츠 시내에서 역까지 도보 약 10분, 14:30까지 역에 도착하세요. 14:48 지역열차를 타면 티라노역에 약 17:00 도착하고, 숙소에서 도보 약 5분이에요. 일몰(약 16:35) 전에 고지대 풍경을 볼 수 있는 마지막 좋은 시간대예요.",
+  P("11:11","rec","생모리츠 도착 · 점심과 산책","St. Moritz Dorf, Schweiz",
+    "호수와 마을 산책, 점심을 먹고 돌아오는 일정이에요. 매우 추우니 방한을 단단히 하세요.","약 2시간 20분",
+    "복귀는 13:48 열차 4637로 좌석까지 예약돼 있어 이 열차를 타야 해요. 13:30까지 생모리츠역으로 돌아오세요.",
+    46.49600,9.83950,"Via Maistra, 7500 St. Moritz, Schweiz","walking",
+    "생모리츠 마을에서 역까지 도보 약 10분이에요. 13:30까지 역에 도착해 13:48 열차를 타면 티라노역에 16:23 도착하고, 숙소까지 도보 약 5분이에요.",
     "스위스 물가가 비싸요. 점심은 간단히, 가격은 메뉴판을 먼저 확인하세요"),
-  P("약 17:00","ok","티라노 복귀 · 숙소","Bernina View B, Tirano",
-    "숙소에서 쉬고 저녁을 드세요. 내일은 05:50에 숙소를 나서는 새벽 출발이에요.","숙박",
+  P("13:48","ok","복귀 열차 4637 · 좌석 예약 (2등석 2호차 21·22·28번)","Bahnhof St. Moritz → Stazione di Tirano",
+    "복귀편은 좌석 예약까지 확정됐어요. 생모리츠 13:48 출발 → 티라노 16:23 도착, 일반 지역열차(Regio) 열차 4637, 2등석 2호차 좌석 21·22·28번(3인), 예약번호 3051569-1이에요.","열차 약 2시간 35분",
+    "좌석 예약 확인서는 승차권이 아니에요 — 검표 때 왕복 승차권(QR)과 함께 보여주세요. 변경·환불 불가.",
+    46.49770,9.84693,"Bahnhof St. Moritz, 7500 St. Moritz, Schweiz","transit",
+    "13:48에 출발하면 16:23 티라노역 도착이에요. 고지대 구간을 낮에 지나고, 내려 숙소까지 도보 약 5분이에요."),
+  P("16:23","ok","티라노역 도착 → 숙소","Bernina View B, Tirano",
+    "16:23 티라노역에 도착해요. 숙소에서 쉬고 저녁을 드세요. 내일은 05:50에 숙소를 나서는 새벽 출발이에요.","숙박",
     "내일 새벽 열차 표와 짐을 오늘 밤 미리 정리해 두세요.",
     46.21664,10.16549,"Viale Italia 101, 23037 Tirano","walking","")
 ]},
@@ -972,6 +982,17 @@ var DAYS = [
 ]}
 ];
 
+/* 12/21 베르니나 복귀편 좌석 예약 확인서 (RhB 3051569-1) — GitHub에 올린 PNG 미리보기·PDF */
+DAYS.forEach(function(day){
+  if(day.id !== "1221") return;
+  day.stops.forEach(function(s){
+    if(s.t === "13:48") s.tix = [
+      {label:"💺 좌석 예약 확인서 보기", href:"tickets/rhb-seat-1221-3051569.png"},
+      {label:"PDF 열기", href:"tickets/rhb-seat-1221-3051569.pdf"}
+    ];
+  });
+});
+
 var BADGE = {ok:["확정","b-ok"], rec:["추천","b-rec"], choice:["선택","b-choice"], unk:["미확인","b-unk"]};
 var tabsEl = document.getElementById("tabs");
 var timelineEl = document.getElementById("timeline");
@@ -1021,12 +1042,17 @@ function selectDay(i, scroll){
       var nextName = (idx+1 < day.stops.length) ? (idx+2)+"번 "+day.stops[idx+1].ko : "다음 일정";
       html += '<div class="next"><b>'+(idx+1)+'번 → '+esc(nextName)+' 이렇게 가요</b>'+esc(s.next)+'</div>';
     }
+    if (s.tix && s.tix.length) {
+      html += '<div class="tix">' + s.tix.map(function(t){
+        return '<a href="'+esc(t.href)+'" target="_blank" rel="noopener">'+esc(t.label)+'</a>';
+      }).join('') + '</div>';
+    }
     var dirUrl = "https://www.google.com/maps/dir/?api=1&destination="
       + encodeURIComponent(s.it.split(",")[0] + ", " + s.addr)
       + "&travelmode=" + s.mode;
     html += '<a class="dir" target="_blank" rel="noopener" href="'+dirUrl+'">Google Maps 길찾기 →</a>';
     card.innerHTML = html;
-    card.querySelector(".dir").addEventListener("click", function(e){ e.stopPropagation(); });
+    card.querySelectorAll(".dir, .tix a").forEach(function(a){ a.addEventListener("click", function(e){ e.stopPropagation(); }); });
     timelineEl.appendChild(card);
     return card;
   });

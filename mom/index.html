@@ -509,6 +509,8 @@
   .lb-title{flex:1 1 auto;min-width:0;font-size:.98rem;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .lb-x{flex:0 0 auto;width:44px;height:44px;border-radius:50%;border:1px solid rgba(246,239,225,.35);background:transparent;color:#f6efe1;font-size:1.2rem;font-weight:700;cursor:pointer}
   .lb-z{flex:0 0 auto;height:44px;padding:0 14px;border-radius:999px;border:1px solid rgba(246,239,225,.35);background:transparent;color:#f6efe1;font:inherit;font-size:.9rem;font-weight:700;cursor:pointer}
+  .lb-pdf{flex:0 0 auto;height:44px;padding:0 12px;border-radius:999px;border:1px solid rgba(246,239,225,.55);background:rgba(246,239,225,.12);color:#f6efe1;font-size:.86rem;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;white-space:nowrap}
+  .lb-pdf[hidden]{display:none}
   .lb.zoomed .lb-img{width:190%;max-width:none;margin:0}
   .lb-scroll{flex:1 1 auto;overflow:auto;-webkit-overflow-scrolling:touch;padding:12px 10px calc(20px + env(safe-area-inset-bottom))}
   .lb-img{display:block;width:100%;max-width:980px;margin:0 auto;background:#fff;border-radius:6px;box-shadow:0 10px 30px rgba(0,0,0,.5)}
@@ -726,20 +728,21 @@
       <div class="mapline"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Milano+Centrale+railway+station">🗺 밀라노 중앙역 지도</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Tirano+railway+station">🗺 티라노역 지도</a></div>
     </article>
 
-    <!-- 12/21 베르니나 왕복 -->
-    <article class="tcard" data-dt="2026-12-21T00:00:00">
-      <div class="tk-top"><span class="tk-kind">기차 · 날짜 지정 왕복</span><span class="tk-code">12/21 (월) 하루</span></div>
+    <!-- 12/21 베르니나 왕복 + 복귀편 좌석 예약 (12/20 추가) -->
+    <article class="tcard" data-dt="2026-12-21T13:48:00">
+      <div class="tk-top"><span class="tk-kind">기차 · 복귀 좌석 예약 확정</span><span class="tk-code">열차 4637</span></div>
       <div class="flight">
-        <div class="pt"><div class="t">티라노</div><div class="c">왕복</div></div>
+        <div class="pt"><div class="t">생모리츠</div><div class="c">13:48</div></div>
         <div class="arrow">🚞</div>
-        <div class="pt"><div class="t">생모리츠</div><div class="c">스위스</div></div>
+        <div class="pt"><div class="t">티라노</div><div class="c">16:23</div></div>
       </div>
       <div class="tk-line">
-        <div><span class="lab">인원</span><span class="val">3명 왕복</span></div>
-        <div><span class="lab">유효</span><span class="val">12/21 하루</span></div>
+        <div><span class="lab">날짜</span><span class="val">12/21 (월)</span></div>
+        <div><span class="lab">좌석</span><span class="val">2호차 21·22·28번</span></div>
       </div>
-      <div class="tn">하루 동안 아무 기차나 타도 돼요 — 역에서 시간을 확인하세요. 국경을 넘으니 <b>여권 실물</b>을 챙기세요.</div>
-      <button class="tkview" data-img="tickets/rhb.png" data-label="베르니나 왕복 원본 (3명)">원본 티켓 보기</button>
+      <div class="tn">복귀는 <b>13:48 열차 4637</b>(2등석 2호차 · 좌석 21·22·28번 · 예약 3051569-1)로 자리가 잡혀 있어요. <b>13:30까지 생모리츠역</b>으로 돌아오세요. 가는 편은 왕복 승차권으로 그날 지역 기차 아무거나 탈 수 있고, 08:58 티라노발(11:11 생모리츠 도착)을 타면 좋아요. 검표 때 <b>승차권 QR과 좌석 예약 확인서</b>를 함께 보여주세요.</div>
+      <button class="tkview" data-img="tickets/rhb-seat-1221-3051569.png" data-pdf="tickets/rhb-seat-1221-3051569.pdf" data-label="베르니나 복귀편 좌석 예약 확인서 · 열차 4637 · 2호차 21·22·28번">좌석 예약 확인서 보기</button>
+      <button class="tkview" data-img="tickets/rhb.png" data-label="베르니나 왕복 승차권 원본 (3명)">왕복 승차권 보기</button>
       <div class="mapline"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Tirano+railway+station">🗺 티라노역 지도</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=St.+Moritz+railway+station">🗺 생모리츠역 지도</a></div>
     </article>
 
@@ -1032,7 +1035,7 @@
       <p>대한항공은 카운터에서 여권만 내면 돼요. 예약번호 <b>FKAVXZ</b>로도 찾을 수 있어요.</p>
       <p>라이언에어는 종이 탑승권을 받지 않아요. 출발 전에 앱에서 체크인하고 QR을 띄워 두세요.</p>
       <p>이탈리아 기차는 차 안에서 <b>PNR</b>을 보여주면 돼요. 역 개찰구 QR은 동영이 표를 띄워 드려요.</p>
-      <p>12/21 베르니나 열차는 날짜가 정해진 왕복표예요. 역에서 표에 적힌 시간을 한 번 확인하고 타세요.</p>
+      <p>12/21 베르니나 복귀 열차는 <b>13:48 생모리츠 출발(열차 4637)</b>로 좌석까지 예약돼 있어요 — 2등석 2호차 21·22·28번. 13:30까지 생모리츠역에 돌아오세요. 가는 편은 왕복 승차권으로 아무 지역 기차나 탈 수 있고, 08:58 티라노발을 타면 11:11에 도착해요.</p>
       <p><b>1/6 오페라의 유령</b>은 휴대폰 QR을 스캔해 들어가요. 종이 표는 없어요. 14:30 시작이니 <b>13:50까지</b> 극장에 도착하세요.</p>
     </div>
 
@@ -1085,12 +1088,19 @@
         <h4 class="day-hd"><span class="dh-d">12/21 <i>월</i></span><span class="dh-t">베르니나선 당일치기</span></h4>
         <div class="alltk">
           <div class="alrow">
-            <button type="button" class="al" data-img="tickets/rhb.png" data-label="베르니나 왕복 원본 (3명)">
-              <span class="al-w"><b>하루</b></span>
-              <span class="al-b"><span class="al-t">🚞 베르니나선 티라노 ↔ 생모리츠</span><span class="al-m">3명 왕복 · 날짜 지정 · 역에서 시간 확인</span></span>
-              <span class="al-go">사진</span>
+            <button type="button" class="al" data-img="tickets/rhb-seat-1221-3051569.png" data-pdf="tickets/rhb-seat-1221-3051569.pdf" data-label="베르니나 복귀편 좌석 예약 확인서 · 열차 4637 · 2호차 21·22·28번 · 예약 3051569-1">
+              <span class="al-w"><b>13:48</b></span>
+              <span class="al-b"><span class="al-t">🚞 베르니나선 복귀 — 생모리츠 → 티라노 16:23</span><span class="al-m">열차 4637 · 2등석 2호차 좌석 21·22·28번 · 예약 3051569-1 · 13:30까지 역으로</span></span>
+              <span class="al-go">좌석 예약</span>
             </button>
             <div class="almap"><span class="al-lab">지도</span><div class="mps"><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Tirano+railway+station">🗺 티라노역 지도</a><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=St.+Moritz+railway+station">🗺 생모리츠역 지도</a></div></div>
+          </div>
+          <div class="alrow">
+            <button type="button" class="al" data-img="tickets/rhb.png" data-label="베르니나 왕복 승차권 원본 (3명)">
+              <span class="al-w"><b>하루</b></span>
+              <span class="al-b"><span class="al-t">🚞 베르니나선 왕복 승차권 (가는 편 08:58 추천)</span><span class="al-m">3명 각자 하루 유효 · 08:58 티라노발 → 11:11 생모리츠 · 여권 실물</span></span>
+              <span class="al-go">사진</span>
+            </button>
           </div>
         </div>
       </section>
@@ -1375,7 +1385,7 @@
     </div>
     <div class="move">
       <div class="row"><div class="k">오는 길</div><div class="v">12/20 <b>15:19 밀라노 중앙역 → 티라노 17:52</b> (직통) · 역 앞 <b>마르지 바에서 20:00까지 열쇠</b> 수령</div></div>
-      <div class="row"><div class="k">12/21</div><div class="v"><b>베르니나선 왕복</b> 티라노 ↔ 생모리츠 · 3명 표 발권 완료 · 날짜가 정해진 표 (역에서 시간 확인)</div></div>
+      <div class="row"><div class="k">12/21</div><div class="v"><b>베르니나선 왕복 + 복귀 좌석 예약</b> · 가는 편은 08:58 티라노발(11:11 도착) 추천 · <b>복귀 13:48 생모리츠발(열차 4637) → 16:23 티라노</b> · 2등석 2호차 21·22·28번</div></div>
       <div class="row"><div class="k">12/22</div><div class="v">05:50 숙소 출발 → <b>06:10 기차</b> → 밀라노 08:41 (돌로미테로 이어짐)</div></div>
     </div>
 
@@ -1405,7 +1415,7 @@
     <div class="tipbox">
       <h4>이 도시에서</h4>
       <p>스위스는 유로가 아니라 프랑(CHF)을 써요. 카드 결제가 잘 되지만, 여권은 꼭 챙기세요 — 국경을 넘습니다.</p>
-      <p>산 위는 서울 한겨울보다 춥고 해가 16:40쯤 지므로, 9~10시에 출발해 15시 전후로 돌아오는 일정이 좋아요. 장갑·모자 필수.</p>
+      <p>산 위는 서울 한겨울보다 춥고 해가 16:40쯤 지므로, <b>08:58</b> 기차로 올라가 점심·산책을 하고 <b>13:48 복귀 열차</b>로 내려오는 일정이에요. 장갑·모자 필수.</p>
       <p>12/22는 06:10 기차라 05:50에 숙소를 나서요. 전날 밤에 아침거리를 미리 사 두세요.</p>
     </div>
 
@@ -1940,7 +1950,7 @@
 </div>
 
 <div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="원본 티켓">
-  <div class="lb-bar"><span class="lb-title" id="lb-title">원본 티켓</span><button class="lb-z" id="lb-z" aria-label="확대">확대</button><button class="lb-x" id="lb-x" aria-label="닫기">✕</button></div>
+  <div class="lb-bar"><span class="lb-title" id="lb-title">원본 티켓</span><a class="lb-pdf" id="lb-pdf" href="#" target="_blank" rel="noopener" hidden>PDF 열기</a><button class="lb-z" id="lb-z" aria-label="확대">확대</button><button class="lb-x" id="lb-x" aria-label="닫기">✕</button></div>
   <div class="lb-scroll" id="lb-scroll"><img class="lb-img" id="lb-img" alt="원본 티켓 이미지"></div>
   <div class="lb-hint">‘확대’를 누르면 더 크게 볼 수 있어요 · 바깥을 탭하거나 ✕ 로 닫기</div>
 </div>
@@ -2020,19 +2030,22 @@
   var lb=document.getElementById('lb'), img=document.getElementById('lb-img'),
       title=document.getElementById('lb-title'), scroll=document.getElementById('lb-scroll');
   if(!lb || !img) return;
-  function open(src,label){
+  var pdf=document.getElementById('lb-pdf');
+  function open(src,label,pdfhref){
     img.src=src; img.alt=label||'원본 티켓';
     title.textContent=label||'원본 티켓';
+    if(pdf){ if(pdfhref){ pdf.href=pdfhref; pdf.hidden=false; } else { pdf.hidden=true; pdf.removeAttribute('href'); } }
     scroll.scrollTop=0; lb.hidden=false; lb.classList.remove('zoomed');
     document.body.style.overflow='hidden';
   }
   function close(){
     lb.hidden=true; img.removeAttribute('src');
+    if(pdf){ pdf.hidden=true; pdf.removeAttribute('href'); }
     document.body.style.overflow='';
   }
   document.addEventListener('click', function(e){
     var b=e.target.closest ? e.target.closest('[data-img]') : null;
-    if(b){ e.preventDefault(); open(b.getAttribute('data-img'), b.getAttribute('data-label')); return; }
+    if(b){ e.preventDefault(); open(b.getAttribute('data-img'), b.getAttribute('data-label'), b.getAttribute('data-pdf')); return; }
     if(e.target===lb || e.target===scroll){ close(); }
   });
   document.getElementById('lb-x').addEventListener('click', close);
