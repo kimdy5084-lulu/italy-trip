@@ -467,6 +467,7 @@
 .guide-tx{flex:1 1 auto;min-width:0}.guide-tx b{display:block;font-size:1.06rem;line-height:1.25}.guide-tx span{display:block;margin-top:3px;font-size:.88rem;line-height:1.4;color:var(--ink-2)}
 .guide-go{flex:0 0 auto;color:var(--acc);font-weight:800;font-size:.9rem;white-space:nowrap}
 </style>
+<!-- TODAY-HUB-CSS:START -->
 <style>
   /* ---------- 오늘 (12/22) ---------- */
   .today{margin:16px 0 2px}
@@ -486,6 +487,7 @@
   .today .ts-m{display:block;font-size:.78rem;color:var(--ink-2);line-height:1.58;margin-top:3px;overflow-wrap:anywhere}
   .today .ts-m b{font-weight:800;color:var(--ink)}
   .today .ts-m .mono{font-family:"JetBrains Mono",monospace;letter-spacing:.02em}
+  .today .ts-m .nw{white-space:nowrap}
   .today .ts-acts{display:flex;flex-wrap:wrap;gap:5px;margin-top:7px}
   .today .tbtn{display:inline-flex;align-items:center;justify-content:center;gap:4px;appearance:none;border:1px solid var(--acc);background:var(--acc-soft);color:var(--acc);font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo",system-ui,sans-serif;font-weight:800;font-size:.76rem;line-height:1.15;letter-spacing:.01em;min-height:34px;padding:5px 11px;border-radius:8px;text-decoration:none;white-space:nowrap;cursor:pointer}
   .today .tbtn:active{opacity:.65}
@@ -504,6 +506,7 @@
   .today .gp-btns{display:flex;gap:5px;flex:0 0 auto}
   .docblk .kv .v a{color:#8fe0c8;font-weight:700;text-decoration:underline}
 </style>
+<!-- TODAY-HUB-CSS:END -->
 </head>
 <body>
 <div class="wrap">
@@ -526,8 +529,8 @@
     </div>
   </header>
 
-  <!-- ================= 오늘 · 12/22 (화) ================= -->
-  <section class="today" id="today" aria-labelledby="today-title">
+  <!-- TODAY-HUB:START -->
+  <section class="today" id="today-hub" data-date="2026-12-22" aria-labelledby="today-title">
     <div class="today-hd">
       <span class="today-badge">오늘</span>
       <h2 id="today-title">12/22 (화) · 티라노 → 오르티세이</h2>
@@ -574,7 +577,7 @@
           <span class="ts-time">14:00<small>~19:00</small></span>
           <div class="ts-body">
             <span class="ts-t">🏨 Apartments Solaria Dolomites 체크인</span>
-            <span class="ts-m">Str. Resciesa 84/86, Ortisei · 스마트 체크인 <b class="mono">631E61530B</b><br><span class="paytag" style="margin-left:0">💳 현장 카드 결제</span> <b>€936.00</b> (객실 €900 + 도시세 €36) · 호스트 Michael·Lara <b class="mono">+39 349 731 6449</b></span>
+            <span class="ts-m">Str. Resciesa 84/86, Ortisei · 스마트 체크인 <b class="mono">631E61530B</b><br><span class="paytag" style="margin-left:0">💳 현장 카드 결제</span> <b>€936.00</b> (객실 €900 + 도시세 €36) · 호스트 Michael·Lara <b class="mono nw">+39 349 731 6449</b></span>
             <div class="ts-acts">
               <button type="button" class="tbtn me" data-doc="solaria">🏨 확인서 · PDF</button>
               <a class="tbtn ghost" href="tel:+393497316449">📞 전화</a>
@@ -601,6 +604,7 @@
       </div>
     </div>
   </section>
+  <!-- TODAY-HUB:END -->
 
   <nav class="bar" aria-label="목차">
     <div class="bar-inner">

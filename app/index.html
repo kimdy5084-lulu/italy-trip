@@ -106,6 +106,7 @@ section.box a{color:var(--rec);font-weight:700}
 @media (max-width:560px){ .ab{grid-template-columns:1fr} #map{height:38vh;min-height:270px} }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
+<!-- TODAY-HUB-CSS:START -->
 <style>
 /* ---------- 오늘 (12/22) ---------- */
 .today{margin:14px 0 2px}
@@ -124,6 +125,7 @@ section.box a{color:var(--rec);font-weight:700}
 .today .td-m{display:block;font-size:13.5px;color:var(--sub);line-height:1.6;margin-top:2px;overflow-wrap:anywhere}
 .today .td-m b{color:var(--ink);font-weight:800}
 .today .td-m .mono{font-family:Archivo,monospace;letter-spacing:.02em}
+.today .td-m .nw{white-space:nowrap}
 .today .td-pay{display:inline-block;font-size:12px;font-weight:900;color:#fff;background:var(--accent);border-radius:6px;padding:1px 7px;margin-right:3px;vertical-align:1px;white-space:nowrap}
 .today .td-acts{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
 .today .td-btn{display:inline-flex;align-items:center;justify-content:center;gap:4px;min-height:36px;padding:5px 12px;border-radius:9px;border:1.5px solid var(--accent);background:var(--card);color:var(--accent);font:inherit;font-size:13px;font-weight:800;line-height:1.15;text-decoration:none;white-space:nowrap;cursor:pointer}
@@ -144,6 +146,7 @@ section.box a{color:var(--rec);font-weight:700}
 .today .td-btn.gp{background:var(--ok);border-color:var(--ok);color:#fff}
 .today .td-btn.gp2{border-color:var(--ok);color:var(--ok);background:var(--card)}
 </style>
+<!-- TODAY-HUB-CSS:END -->
 </head>
 <body>
 <div class="wrap">
@@ -166,8 +169,8 @@ section.box a{color:var(--rec);font-weight:700}
   </div>
 </header>
 
-<!-- ================= 오늘 · 12/22 (화) ================= -->
-<section class="today" id="today" aria-labelledby="today-title">
+<!-- TODAY-HUB:START -->
+<section class="today" id="today-hub" data-date="2026-12-22" aria-labelledby="today-title">
   <div class="td-hd"><span class="td-badge">오늘</span><h2 id="today-title">12/22 (화) · 티라노 → 오르티세이</h2></div>
   <p class="td-sub">오늘 필요한 표·확인서·버스 QR을 한곳에 모았어요. 누르면 새 탭에서 바로 열려요.</p>
   <div class="td-card">
@@ -211,7 +214,7 @@ section.box a{color:var(--rec);font-weight:700}
         <span class="td-time">14:00<small>~19:00</small></span>
         <div class="td-body">
           <span class="td-t">🏨 Apartments Solaria Dolomites 체크인</span>
-          <span class="td-m">Str. Resciesa 84/86, Ortisei · 스마트 체크인 <b class="mono">631E61530B</b><br><span class="td-pay">💳 현장 카드 결제</span><b>€936.00</b> (객실 €900 + 도시세 €36) · 호스트 Michael·Lara <b class="mono">+39 349 731 6449</b></span>
+          <span class="td-m">Str. Resciesa 84/86, Ortisei · 스마트 체크인 <b class="mono">631E61530B</b><br><span class="td-pay">💳 현장 카드 결제</span><b>€936.00</b> (객실 €900 + 도시세 €36) · 호스트 Michael·Lara <b class="mono nw">+39 349 731 6449</b></span>
           <div class="td-acts">
             <a class="td-btn me" target="_blank" rel="noopener" href="tickets/solaria-1222.png">🏨 확인서 미리보기</a>
             <a class="td-btn" target="_blank" rel="noopener" href="tickets/solaria-1222.pdf">PDF 열기</a>
@@ -239,6 +242,7 @@ section.box a{color:var(--rec);font-weight:700}
     </div>
   </div>
 </section>
+<!-- TODAY-HUB:END -->
 
 <nav class="tabs" role="tablist" aria-label="날짜 선택" id="tabs"></nav>
 
