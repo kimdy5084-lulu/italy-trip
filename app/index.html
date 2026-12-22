@@ -106,6 +106,44 @@ section.box a{color:var(--rec);font-weight:700}
 @media (max-width:560px){ .ab{grid-template-columns:1fr} #map{height:38vh;min-height:270px} }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
+<style>
+/* ---------- 오늘 (12/22) ---------- */
+.today{margin:14px 0 2px}
+.today .td-hd{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0 2px 3px}
+.today .td-badge{display:inline-flex;align-items:center;background:var(--accent);color:#fff;font-weight:900;font-size:12.5px;letter-spacing:.02em;padding:3px 9px;border-radius:7px;white-space:nowrap}
+.today .td-hd h2{margin:0;font-size:19px;font-weight:900;line-height:1.3;letter-spacing:-.01em}
+.today .td-sub{margin:0 2px 9px;font-size:13px;color:var(--sub);line-height:1.55}
+.today .td-card{background:var(--card);border:2px solid var(--accent);border-radius:18px;box-shadow:var(--shadow);overflow:hidden}
+.today .td-list{list-style:none;margin:0;padding:0}
+.today .td-step{display:flex;gap:10px;padding:12px 13px;border-top:1px dashed var(--line)}
+.today .td-step:first-child{border-top:0}
+.today .td-time{flex:0 0 54px;font-family:Archivo,sans-serif;font-weight:800;font-size:15px;color:var(--accent);letter-spacing:.01em;line-height:1.15;padding-top:1px;white-space:nowrap}
+.today .td-time small{display:block;font-family:"Noto Sans KR",sans-serif;font-size:11px;font-weight:700;color:var(--sub);margin-top:2px;letter-spacing:0;white-space:normal}
+.today .td-body{flex:1 1 auto;min-width:0}
+.today .td-t{display:block;font-size:15px;font-weight:900;line-height:1.4;letter-spacing:-.01em}
+.today .td-m{display:block;font-size:13.5px;color:var(--sub);line-height:1.6;margin-top:2px;overflow-wrap:anywhere}
+.today .td-m b{color:var(--ink);font-weight:800}
+.today .td-m .mono{font-family:Archivo,monospace;letter-spacing:.02em}
+.today .td-pay{display:inline-block;font-size:12px;font-weight:900;color:#fff;background:var(--accent);border-radius:6px;padding:1px 7px;margin-right:3px;vertical-align:1px;white-space:nowrap}
+.today .td-acts{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.today .td-btn{display:inline-flex;align-items:center;justify-content:center;gap:4px;min-height:36px;padding:5px 12px;border-radius:9px;border:1.5px solid var(--accent);background:var(--card);color:var(--accent);font:inherit;font-size:13px;font-weight:800;line-height:1.15;text-decoration:none;white-space:nowrap;cursor:pointer}
+.today .td-btn:active{opacity:.7}
+.today .td-btn.me{background:var(--accent);color:#fff}
+.today .td-btn.ghost{border-color:var(--line);background:var(--bg);color:var(--ink)}
+.today .td-gp{border-top:2px solid var(--accent);background:var(--okbg);padding:12px 13px 12px}
+.today .gp-hd{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:15px;font-weight:900;line-height:1.3}
+.today .gp-period{margin-left:auto;font-size:11.5px;font-weight:800;color:var(--sub);white-space:nowrap}
+.today .gp-how{margin:5px 0 4px;font-size:12.5px;line-height:1.55;color:var(--ink)}
+.today .gp-how b{font-weight:900}
+.today .gp-how .gp-no{color:var(--accent);font-weight:800}
+.today .gp-row{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding:7px 0}
+.today .gp-row + .gp-row{border-top:1px dashed rgba(120,120,120,.4)}
+.today .gp-nm{flex:1 1 96px;min-width:0;font-size:13.5px;font-weight:800;line-height:1.3}
+.today .gp-nm small{display:block;font-size:11.5px;font-weight:700;color:var(--sub);margin-top:1px}
+.today .gp-btns{display:flex;gap:5px;flex:0 0 auto}
+.today .td-btn.gp{background:var(--ok);border-color:var(--ok);color:#fff}
+.today .td-btn.gp2{border-color:var(--ok);color:var(--ok);background:var(--card)}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -127,6 +165,80 @@ section.box a{color:var(--rec);font-weight:700}
     <span style="white-space:nowrap"><span class="badge b-unk">미확인</span> 아직 확인 안 됨</span>
   </div>
 </header>
+
+<!-- ================= 오늘 · 12/22 (화) ================= -->
+<section class="today" id="today" aria-labelledby="today-title">
+  <div class="td-hd"><span class="td-badge">오늘</span><h2 id="today-title">12/22 (화) · 티라노 → 오르티세이</h2></div>
+  <p class="td-sub">오늘 필요한 표·확인서·버스 QR을 한곳에 모았어요. 누르면 새 탭에서 바로 열려요.</p>
+  <div class="td-card">
+    <ol class="td-list">
+      <li class="td-step">
+        <span class="td-time">06:10<small>티라노</small></span>
+        <div class="td-body">
+          <span class="td-t">🚆 티라노 → 밀라노 중앙역 08:41 · RE 2815</span>
+          <span class="td-m">Trenord · <b>현장 발권</b> · Ricaricami 충전 <b>€13 × 3 = €39</b> · 타기 전 펀칭·태그</span>
+          <div class="td-acts"><a class="td-btn ghost" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Tirano%20railway%20station">🗺 티라노역</a><a class="td-btn ghost" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Milano%20Centrale%20railway%20station">🗺 밀라노 중앙역</a></div>
+        </div>
+      </li>
+      <li class="td-step">
+        <span class="td-time">10:04<small>밀라노</small></span>
+        <div class="td-body">
+          <span class="td-t">🚆 밀라노 중앙역 → 베로나 포르타 누오바 11:28 · EC 41</span>
+          <span class="td-m">PNR <b class="mono">GHMA2N</b> · 5호차 <b>34 · 35 · 36</b> (이모 34 · 엄마 35 · 나 36) · 2등석</span>
+          <div class="td-acts">
+            <a class="td-btn me" target="_blank" rel="noopener" href="tickets/ec41-1222-dongyoung.pdf">🎫 동영 PDF</a>
+            <a class="td-btn" target="_blank" rel="noopener" href="tickets/ec41-1222-mom.pdf">🎫 엄마 PDF</a>
+            <a class="td-btn" target="_blank" rel="noopener" href="tickets/ec41-1222-aunt.pdf">🎫 이모 PDF</a>
+          </div>
+        </div>
+      </li>
+      <li class="td-step">
+        <span class="td-time">11:50<small>베로나</small></span>
+        <div class="td-body">
+          <span class="td-t">🚆 베로나 포르타 누오바 → 폰테 가르데나-Laion 13:47 · RV 3758</span>
+          <span class="td-m">Regionale Veloce · 자유석 · 베로나 <b>22분 환승</b> · 위 표 <b>2쪽</b>(EC 41 + RV 3758)</span>
+        </div>
+      </li>
+      <li class="td-step">
+        <span class="td-time">13:50<small>전후</small></span>
+        <div class="td-body">
+          <span class="td-t">🚌 폰테 가르데나역 → 오르티세이 Sarteur 14:22 · 350번 버스</span>
+          <span class="td-m">역 앞 350번 버스 약 25분 · <b>Guest Pass QR 스캔 = 무료</b></span>
+          <div class="td-acts"><a class="td-btn" href="#today-guestpass">🚌 게스트 패스 QR 보기</a></div>
+        </div>
+      </li>
+      <li class="td-step">
+        <span class="td-time">14:00<small>~19:00</small></span>
+        <div class="td-body">
+          <span class="td-t">🏨 Apartments Solaria Dolomites 체크인</span>
+          <span class="td-m">Str. Resciesa 84/86, Ortisei · 스마트 체크인 <b class="mono">631E61530B</b><br><span class="td-pay">💳 현장 카드 결제</span><b>€936.00</b> (객실 €900 + 도시세 €36) · 호스트 Michael·Lara <b class="mono">+39 349 731 6449</b></span>
+          <div class="td-acts">
+            <a class="td-btn me" target="_blank" rel="noopener" href="tickets/solaria-1222.png">🏨 확인서 미리보기</a>
+            <a class="td-btn" target="_blank" rel="noopener" href="tickets/solaria-1222.pdf">PDF 열기</a>
+            <a class="td-btn ghost" href="tel:+393497316449">📞 전화</a>
+            <a class="td-btn ghost" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Apartments%20Solaria%2C%20Streda%20Resciesa%2084%2C%20Ortisei">🗺 지도</a>
+          </div>
+        </div>
+      </li>
+    </ol>
+    <div class="td-gp" id="today-guestpass">
+      <div class="gp-hd">🚌 Südtirol / Val Gardena Guest Pass<span class="gp-period">12/22 00:00 ~ 12/26 23:59</span></div>
+      <p class="gp-how">버스 탈 때마다 <b>파란 단말기에 QR 스캔</b> → <b>OK + 소리</b> 확인.<br><span class="gp-no">남티롤 시내버스·지역열차 무료 · 케이블카·곤돌라, 장거리열차(EC/FR/Italo), 야간버스 제외</span></p>
+      <div class="gp-row">
+        <span class="gp-nm">김동영 (동영)<small>DongYoung Kim</small></span>
+        <span class="gp-btns"><a class="td-btn gp" target="_blank" rel="noopener" href="https://card-mobile-identification.feratel.com/v1/sgp01/mobile?m=9VcVmur0p9BnmiF4ihvv6YwDR822T5gFMXSnUMZjwoeNLvq61cgUsbW3cijBZYUxkNHoxVA6ASjHizIt8pUfqw">📱 모바일 QR</a><a class="td-btn gp2" target="_blank" rel="noopener" href="https://card-software-sgp.feratel.com/CCInterfaceServlet/getBulkPDF?c=MMQJqMCYvhnWxGQpiw-HISQJTy9pwimDtFDPDnIzBR3Hd2TBaLwBwnKsqixHAVlPHCsdsmzkjBScg4go7xUaP1TbG5Zo7bexeSXgGNuet9j1XJxEWt306zNovrWYYJt6JBTwHi9N2Nfa3wnAu0q0igGboCvO5IJPjTdz45r7K_o">PDF</a></span>
+      </div>
+      <div class="gp-row">
+        <span class="gp-nm">최혜영 (엄마)<small>HyeYoung Choi</small></span>
+        <span class="gp-btns"><a class="td-btn gp" target="_blank" rel="noopener" href="https://card-mobile-identification.feratel.com/v1/sgp01/mobile?m=jNwznahcLopeZYyjy-TUHek4kkVDdl5gUDoKzSvGhUGoyWIWepHX1S-NPq7Rkh1KkNHoxVA6ASjHizIt8pUfqw">📱 모바일 QR</a><a class="td-btn gp2" target="_blank" rel="noopener" href="https://card-software-sgp.feratel.com/CCInterfaceServlet/getBulkPDF?c=3vzbdvlZCKP-YDsOS86fvFDHvsCg2arNOo842RZnBELXQ_LuNMcU0S5kXmopxzTOHCsdsmzkjBScg4go7xUaP1TbG5Zo7bexeSXgGNuet9j1XJxEWt306zNovrWYYJt6JBTwHi9N2Nfa3wnAu0q0igGboCvO5IJPjTdz45r7K_o">PDF</a></span>
+      </div>
+      <div class="gp-row">
+        <span class="gp-nm">최은경 (이모)<small>Eunkyung Choi</small></span>
+        <span class="gp-btns"><a class="td-btn gp" target="_blank" rel="noopener" href="https://card-mobile-identification.feratel.com/v1/sgp01/mobile?m=cvSew-qb-IGspLWHItGxkr15PdDutKt99WikavRrmgiM9bgrdO18jzBiI6kt-_VVkNHoxVA6ASjHizIt8pUfqw">📱 모바일 QR</a><a class="td-btn gp2" target="_blank" rel="noopener" href="https://card-software-sgp.feratel.com/CCInterfaceServlet/getBulkPDF?c=uh2mOkiSNZ_JJywn44cmorIoQcTs35ObqcrvI2u8uQjT12UfRf18IGFIWolXWnPhHCsdsmzkjBScg4go7xUaP1TbG5Zo7bexeSXgGNuet9j1XJxEWt306zNovrWYYJt6JBTwHi9N2Nfa3wnAu0q0igGboCvO5IJPjTdz45r7K_o">PDF</a></span>
+      </div>
+    </div>
+  </div>
+</section>
 
 <nav class="tabs" role="tablist" aria-label="날짜 선택" id="tabs"></nav>
 
@@ -378,12 +490,12 @@ var DAYS = [
   zoom:8, center:{lat:45.95,lng:10.6}, stops:[
   P("05:50 출발","ok","숙소에서 티라노역으로","Bernina View B → Stazione di Tirano",
     "06:10 밀라노행 열차를 타야 해요. 표는 현장 구매예요.","도보 이동",
-    "05:50에 숙소를 나서세요. 새벽이라 춥고 어두우니 전날 짐을 다 싸 두세요.",
+    "05:50에 숙소를 나서세요. 새벽이라 춥고 어두우니 전날 짐을 다 싸 두세요. 06:10 RE 2815 — Trenord 현장 발권, Ricaricami 충전 €13×3=€39, 타기 전 펀칭·태그.",
     46.21664,10.16549,"Viale Italia 101, 23037 Tirano","walking",
     "숙소에서 티라노역까지 도보 약 5분이에요. 06:10 밀라노행 열차를 타세요. 약 2시간 31분 걸려 08:41 밀라노 첸트랄레역 도착이에요."),
   P("08:41","ok","밀라노 첸트랄레역 환승","Milano Centrale",
     "다음 열차는 10:04 베로나행 EC41이에요. 환승 시간이 약 1시간 20분 있어요.","환승 대기",
-    "역 안에서 아침을 먹고 플랫폼을 미리 확인하세요. 짐을 두고 다니지 마세요.",
+    "역 안에서 아침을 먹고 플랫폼을 미리 확인하세요. 짐을 두고 다니지 마세요. EC 41 5호차 34·35·36번(이모 34·엄마 35·나 36) · PNR GHMA2N.",
     45.48590,9.20480,"Piazza Duca d'Aosta 1, Milano","transit",
     "10:04 EC41 열차를 타면 11:28 베로나 포르타 누오바역 도착이에요. 좌석이 정해진 열차라 표의 칸·좌석 번호를 확인하세요."),
   P("11:28","ok","베로나 포르타 누오바역 환승","Verona Porta Nuova",
@@ -391,14 +503,14 @@ var DAYS = [
     "자유석 열차예요. 세 분이 함께 앉으려면 일찍 타세요.",
     45.43126,10.98807,"Piazzale Porta Nuova, Verona","transit",
     "11:50 열차를 타면 폰테 가르데나역에 도착해요. 역 앞에서 오르티세이행 버스로 갈아타세요. 게스트패스가 12/22–26 유효해요."),
-  P("오후","ok","폰테 가르데나역 → 버스 환승","Ponte Gardena / Waidbruck",
-    "여기서 버스로 갈아타 오르티세이로 들어가요. 눈 소나기가 올 수 있는 날이에요.","버스 약 50분",
-    "버스 행선지가 Ortisei인지 확인하고 타세요. 게스트패스를 보여 주세요.",
+  P("13:50 전후","ok","폰테 가르데나역 → 버스 환승","Ponte Gardena / Waidbruck",
+    "350번 버스로 오르티세이 Sarteur까지 약 32분(14:22 도착). 눈 소나기가 올 수 있는 날이에요.","버스 약 32분",
+    "350번 버스 탈 때 파란 단말기에 게스트 패스 QR 스캔(OK+소리 확인) — 무료.",
     46.60107,11.53314,"Via Stazione, Laion","transit",
     "버스를 타고 오르티세이 시내에 내리면 숙소까지 도보 약 10분이에요. 짐이 많으면 천천히, 눈길 미끄럼에 주의하세요."),
-  P("오후","ok","Apartments Solaria 셀프 체크인","Apartments Solaria, Ortisei",
-    "돌로미테 4박 숙소예요. 관광세 €36("+KRW(36)+")이 따로 있어요.","숙박",
-    "셀프 체크인 안내를 미리 확인하세요. 게스트패스(12/22–26)로 버스를 탈 수 있어요.",
+  P("14:00–19:00","ok","Apartments Solaria 셀프 체크인","Apartments Solaria, Ortisei",
+    "돌로미테 4박 숙소예요. 스마트 체크인 631E61530B · 도착하면 호스트에게 연락해 카드로 €936("+KRW(936)+")을 내요 — 객실 €900 + 도시세 €36.","숙박",
+    "호스트 Michael·Lara +39 349 731 6449 · 14:00–19:00 도착 예정으로 접수돼 있어요.",
     46.57921,11.66738,"Streda Resciesa 86, 39046 Ortisei","walking",
     "짐을 풀고 시내까지 도보 약 10분 나가 저녁을 드세요. 내일은 날씨가 맑으면 세체다 케이블카를 타는 날이에요.")
 ]},
@@ -989,6 +1101,28 @@ DAYS.forEach(function(day){
     if(s.t === "13:48") s.tix = [
       {label:"💺 좌석 예약 확인서 보기", href:"tickets/rhb-seat-1221-3051569.png"},
       {label:"PDF 열기", href:"tickets/rhb-seat-1221-3051569.pdf"}
+    ];
+  });
+});
+
+/* 12/22 오늘 필요한 표 — EC 41·RV 3758 PDF 3인, 솔라리아 확인서, 게스트 패스 QR */
+DAYS.forEach(function(day){
+  if(day.id !== "1222") return;
+  day.stops.forEach(function(s){
+    if(s.t === "08:41") s.tix = [
+      {label:"🎫 EC 41 · RV 3758 표 (동영) PDF", href:"tickets/ec41-1222-dongyoung.pdf"},
+      {label:"🎫 표 (엄마) PDF", href:"tickets/ec41-1222-mom.pdf"},
+      {label:"🎫 표 (이모) PDF", href:"tickets/ec41-1222-aunt.pdf"}
+    ];
+    if(s.t === "13:50 전후") s.tix = [
+      {label:"📱 동영 버스 QR", href:"https://card-mobile-identification.feratel.com/v1/sgp01/mobile?m=9VcVmur0p9BnmiF4ihvv6YwDR822T5gFMXSnUMZjwoeNLvq61cgUsbW3cijBZYUxkNHoxVA6ASjHizIt8pUfqw"},
+      {label:"📱 엄마 버스 QR", href:"https://card-mobile-identification.feratel.com/v1/sgp01/mobile?m=jNwznahcLopeZYyjy-TUHek4kkVDdl5gUDoKzSvGhUGoyWIWepHX1S-NPq7Rkh1KkNHoxVA6ASjHizIt8pUfqw"},
+      {label:"📱 이모 버스 QR", href:"https://card-mobile-identification.feratel.com/v1/sgp01/mobile?m=cvSew-qb-IGspLWHItGxkr15PdDutKt99WikavRrmgiM9bgrdO18jzBiI6kt-_VVkNHoxVA6ASjHizIt8pUfqw"},
+      {label:"게스트 패스 PDF", href:"https://card-software-sgp.feratel.com/CCInterfaceServlet/getBulkPDF?c=MMQJqMCYvhnWxGQpiw-HISQJTy9pwimDtFDPDnIzBR3Hd2TBaLwBwnKsqixHAVlPHCsdsmzkjBScg4go7xUaP1TbG5Zo7bexeSXgGNuet9j1XJxEWt306zNovrWYYJt6JBTwHi9N2Nfa3wnAu0q0igGboCvO5IJPjTdz45r7K_o"}
+    ];
+    if(s.t === "14:00–19:00") s.tix = [
+      {label:"🏨 확인서 미리보기", href:"tickets/solaria-1222.png"},
+      {label:"PDF 열기", href:"tickets/solaria-1222.pdf"}
     ];
   });
 });
