@@ -569,6 +569,17 @@
       </div>
       <ol class="today-list">
         <li class="today-step">
+          <span class="ts-time">07:30<small>~23:59</small></span>
+          <div class="ts-body">
+            <span class="ts-t">🎿 ITASnow 스키보험 (김동영 1인 · 당일)</span>
+            <span class="ts-m">증서 <b>NC014/0001856</b> · 증권 M16979583 · 배상책임(인명 €250,000 / 대물 €15,000) + 응급의료비 €300 · €3.50 결제. 슬로프 검문 시 증서 PDF 제시.</span>
+            <div class="ts-acts">
+              <a class="tbtn me" href="https://drive.google.com/file/d/1out8ZpLaVncH9d2ihWGX7XX3BXnZmdnr/view?usp=drivesdk" target="_blank" rel="noopener">📄 증서 PDF 열기</a>
+              <button class="tbtn ghost" type="button" data-doc="skiInsurance">보장·연락처</button>
+            </div>
+          </div>
+        </li>
+        <li class="today-step">
           <span class="ts-time">08:15<small>~09:00</small></span>
           <div class="ts-body">
             <span class="ts-t">🚡 케이블카 첫차 (오전 맑을 때 탑승 추천)</span>
@@ -810,6 +821,15 @@
     </button>
 
     <h3 class="sec">여행자 보험</h3>
+    <button class="tc" data-doc="skiInsurance">
+      <span class="tc-top"><span class="tc-kind">🎿 ITASnow 스키보험 · 12/23 당일 (내꺼)</span><span class="tc-code">NC014/0001856</span></span>
+      <span class="tc-route">
+        <span class="tc-pt"><b>07:30</b><i>12/23 시작</i></span>
+        <span class="tc-line"><span>당일</span></span>
+        <span class="tc-pt to"><b>23:59</b><i>12/23 끝</i></span>
+      </span>
+      <span class="tc-meta" style="flex-wrap:wrap;row-gap:4px"><b>배상 €250,000</b><span>의료비 €300</span><span>€3.50 결제</span><span class="go">증서 PDF 열기 ›</span></span>
+    </button>
     <button class="tc" data-doc="insurance">
       <span class="tc-top"><span class="tc-kind">🛡️ SafetyWing · Nomad Insurance Essential</span><span class="tc-code">NI-0082759800</span></span>
       <span class="tc-route">
@@ -2184,6 +2204,27 @@ var ETA = {
 Object.keys(ETA).forEach(function(k){ DOCS[k]=ETA[k]; });
 
 /* 여행자 보험 — SafetyWing 메일 1a264a9e5724c796 (2026-12-11) */
+/* 스키보험 — ITASnow 메일 1a2a19a388638ef3 (2026-12-23) */
+DOCS.skiInsurance = {
+  t:'ITASnow 스키보험 · Peak Sport Adventure',
+  s:'증서 NC014/0001856 · 증권 M16979583 · 2026-12-23 07:30~23:59 · 김동영 1인',
+  pdf:'https://drive.google.com/file/d/1out8ZpLaVncH9d2ihWGX7XX3BXnZmdnr/view?usp=drivesdk',
+  pdfLabel:'원본 증서 PDF 열기 (구글 드라이브) ›',
+  rows:[
+    ['증서·증권','<b>NC014/0001856</b> · Policy <b>M16979583</b>'],
+    ['기간','<b>2026.12.23(수) 07:30 – 23:59</b> (당일 1일)'],
+    ['보험료','<b>€3.50</b> (결제 완료)'],
+    ['배상책임','인명(사망·상해) <b>€250,000</b>(자기부담 10%) · 대물 <b>€15,000</b>(자기부담 €500)'],
+    ['의료·응급','응급·의료비 환급 <b>€300</b> (자기부담 없음)'],
+    ['사고 시','타 스키어·보더와 충돌해 부상·파손이 생기거나 스키패스 환불 청구 시 <b>슬로프 구조대·경찰 사고 보고서 필수</b>'],
+    ['청구 방법','<b>itasnow.it</b> → MAKE A CLAIM (온라인 청구 개인 코드는 12/23 메일 본문 보관)'],
+    ['고객센터','<b>+39 0461 344025</b> · <b>assistenza.itasnow@gruppoitas.it</b> (월~목 08:00–12:30/14:00–17:00, 금~일·공휴일 08:00–19:00)'],
+    ['진행 조회','<b>+39 0461 896301</b> (월~토 07:00–22:00)'],
+    ['원본 PDF','<a href="https://drive.google.com/file/d/1out8ZpLaVncH9d2ihWGX7XX3BXnZmdnr/view?usp=drivesdk" target="_blank" rel="noopener" style="color:var(--acc);font-weight:700;text-decoration:underline">ITASnow 증서 PDF 열기 ›</a> <span style="color:var(--muted)">(내 드라이브 「이탈리아·영국 여행 티켓」 · 공개 저장소에는 생년월일 보호를 위해 미업로드)</span>']
+  ],
+  note:'생년월일·이메일·클레임 코드 보호를 위해 원본 증서 PDF는 비공개 구글 드라이브에 올려 두고 여기서 바로 열리게 연결했어요. 슬로프 검문 시 PDF를 보여 주세요.'
+};
+
 DOCS.insurance = {
   t:'SafetyWing 여행자 보험 · Nomad Insurance Essential',
   s:'플랜 NI-0082759800 · 2026-12-17 ~ 2027-01-02 · 김동영 1인',
