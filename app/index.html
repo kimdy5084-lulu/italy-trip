@@ -145,20 +145,28 @@ section.box a{color:var(--rec);font-weight:700}
 .today .gp-btns{display:flex;gap:5px;flex:0 0 auto}
 .today .td-btn.gp{background:var(--ok);border-color:var(--ok);color:#fff}
 .today .td-btn.gp2{border-color:var(--ok);color:var(--ok);background:var(--card)}
-/* Pink highlight for Guest Pass */
-.today .td-gp{background:#ffe4ef;border-bottom:2.5px solid #e11d74}
+/* Pink highlight for Guest Pass — light pink card ALWAYS uses dark text (light + dark mode) */
+.today .td-gp{background:#ffe4ef;border-bottom:2.5px solid #e11d74;color:#3f1428}
+.today .td-gp div,.today .td-gp p,.today .td-gp li,.today .td-gp ul,.today .td-gp ol,.today .td-gp span,.today .td-gp strong,.today .td-gp b,.today .td-gp small,.today .td-gp code,.today .td-gp a{color:#3f1428}
 .today .td-gp .gp-hd{color:#9d174d}
-.today .td-gp .gp-period{color:#be185d}
+.today .td-gp .gp-period{color:#a1154f}
 .today .td-gp .gp-how{color:#4a1d31}
 .today .td-gp .gp-how b{color:#2e0f1d}
-.today .td-gp .gp-how .gp-no{color:#be185d}
+.today .td-gp .gp-how .gp-no{color:#a1154f}
 .today .td-gp .gp-row + .gp-row{border-top:1px dashed rgba(225,29,116,.32)}
 .today .td-gp .gp-nm{color:#3f1428}
 .today .td-gp .gp-nm small{color:#9d174d}
-.today .td-gp .td-btn{background:#fff;border-color:#e11d74;color:#be185d}
+.today .td-gp .gp-btns > span:not([class]){color:#2e0f1d;background:#fff;border:1px solid #e11d74;border-radius:7px;padding:3px 8px;line-height:1.35;display:inline-block}
+.today .td-gp .td-btn{background:#fff;border-color:#e11d74;color:#a1154f}
 .today .td-gp .td-btn.gp,.today .td-gp .td-btn.me{background:#e11d74;border-color:#e11d74;color:#fff}
-.today .td-gp .td-btn.gp2{background:#fff;border-color:#e11d74;color:#be185d}
+.today .td-gp .td-btn.gp2{background:#fff;border-color:#e11d74;color:#a1154f}
 .today .td-gp .td-btn.ghost{background:#fff0f6;border-color:#f9a8d4;color:#9d174d}
+/* Dark mode: keep the light-pink card dark-text (above) and lift red time/button text on the dark card */
+@media (prefers-color-scheme: dark){
+  .today .td-time{color:#ff9fb0}
+  .today .td-btn{color:#ff9fb0;border-color:#ff9fb0}
+  .today .td-btn.me{background:#d81b39;border-color:#d81b39;color:#fff}
+}
 
 </style>
 <!-- TODAY-HUB-CSS:END -->

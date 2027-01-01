@@ -475,7 +475,8 @@
   .today .today-badge{display:inline-flex;align-items:center;background:var(--rust);color:#fff6f1;font-family:"Barlow Condensed","Pretendard",sans-serif;font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;padding:3px 9px;border-radius:6px;white-space:nowrap}
   @media (prefers-color-scheme: dark){.today .today-badge{color:#20100a}}
   .today .today-hd h2{font-family:"Hahmlet","Pretendard",serif;font-size:1.3rem;font-weight:800;line-height:1.25;letter-spacing:-.02em}
-  .today .today-sub{margin:2px 0 9px;font-size:.84rem;color:var(--muted);line-height:1.55}
+  .today .today-sub{margin:2px 0 9px;font-size:.84rem;color:#566159;line-height:1.55}
+  @media (prefers-color-scheme: dark){.today .today-sub{color:var(--muted)}}
   .today .today-card{background:var(--card);border:2px solid var(--acc);border-radius:16px;box-shadow:var(--shadow);overflow:hidden}
   .today .today-list{list-style:none;margin:0;padding:0}
   .today .today-step{display:flex;gap:10px;padding:12px 13px 11px;border-top:1px dashed var(--line)}
@@ -504,17 +505,19 @@
   .today .gp-nm{flex:1 1 96px;min-width:0;font-size:.84rem;font-weight:800;line-height:1.3}
   .today .gp-nm small{display:block;font-size:.68rem;font-weight:700;color:var(--muted);margin-top:1px}
   .today .gp-btns{display:flex;gap:5px;flex:0 0 auto}
-/* Pink highlight for Guest Pass */
-.today .today-gp{background:#ffe4ef;border-bottom:2.5px solid #e11d74}
+/* Pink highlight for Guest Pass — light pink card ALWAYS uses dark text (light + dark mode) */
+.today .today-gp{background:#ffe4ef;border-bottom:2.5px solid #e11d74;color:#3f1428}
+.today .today-gp div,.today .today-gp p,.today .today-gp li,.today .today-gp ul,.today .today-gp ol,.today .today-gp span,.today .today-gp strong,.today .today-gp b,.today .today-gp small,.today .today-gp code,.today .today-gp a{color:#3f1428}
 .today .today-gp .gp-hd{color:#9d174d}
-.today .today-gp .gp-period{color:#be185d}
+.today .today-gp .gp-period{color:#a1154f}
 .today .today-gp .gp-how{color:#4a1d31}
 .today .today-gp .gp-how b{color:#2e0f1d}
-.today .today-gp .gp-how .gp-no{color:#be185d}
+.today .today-gp .gp-how .gp-no{color:#a1154f}
 .today .today-gp .gp-row + .gp-row{border-top:1px dashed rgba(225,29,116,.32)}
 .today .today-gp .gp-nm{color:#3f1428}
 .today .today-gp .gp-nm small{color:#9d174d}
-.today .today-gp .tbtn{background:#fff;border-color:#e11d74;color:#be185d}
+.today .today-gp .gp-btns > span:not([class]){color:#2e0f1d;background:#fff;border:1px solid #e11d74;border-radius:7px;padding:2px 8px;line-height:1.35;display:inline-block}
+.today .today-gp .tbtn{background:#fff;border-color:#e11d74;color:#a1154f}
 .today .today-gp .tbtn.me{background:#e11d74;border-color:#e11d74;color:#fff}
 .today .today-gp .tbtn.ghost{background:#fff0f6;border-color:#f9a8d4;color:#9d174d}
 
